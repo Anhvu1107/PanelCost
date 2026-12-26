@@ -1,0 +1,1278 @@
+<canvas id="0:1" name="Desktop • PanelCost" x="0" y="0" width="0" height="0">
+  <frame id="1:24" name="01  /  Tổng quan báo giá" x="160" y="160" width="1440" height="980">
+    <frame id="1:72" name="Thanh điều hướng" x="0" y="0" width="232" height="980">
+      <rounded-rectangle id="1:32" name="Nền" x="0" y="0" width="232" height="980" />
+      <rounded-rectangle id="1:33" name="Nền" x="34.32000732421875" y="31" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:34" name="Nền" x="30.160003662109375" y="40.279998779296875" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:35" name="Nền" x="26" y="49.55999755859375" width="23.68000030517578" height="6.079999923706055" />
+      <text id="1:36" name="PanelCost" x="69" y="29" width="121" height="29" />
+      <text id="1:37" name="XƯỞNG VŨ ĐẠT" x="26" y="104" width="94" height="15" />
+      <frame id="1:38" name="Tổng quan" x="15" y="141" width="202" height="46">
+        <rounded-rectangle id="1:39" name="Nền" x="16" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:40" name="Nền" x="27" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:41" name="Nền" x="16" y="25" width="7" height="7" />
+        <rounded-rectangle id="1:42" name="Nền" x="27" y="25" width="7" height="7" />
+        <text id="1:43" name="Tổng quan" x="48" y="13" width="77" height="18" />
+      </frame>
+      <frame id="1:44" name="Báo giá" x="15" y="196" width="202" height="46">
+        <rounded-rectangle id="1:45" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:46" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:47" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:48" name="Nền" x="20" y="29" width="6" height="1" />
+        <text id="1:49" name="Báo giá" x="48" y="13" width="54" height="18" />
+      </frame>
+      <frame id="1:50" name="Bảng giá vật tư" x="15" y="251" width="202" height="46">
+        <rounded-rectangle id="1:51" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:52" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:53" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:54" name="Nền" x="20" y="29" width="6" height="1" />
+        <rounded-rectangle id="1:55" name="Nền" x="24" y="15" width="1" height="17" />
+        <text id="1:56" name="Bảng giá vật tư" x="48" y="13" width="109" height="18" />
+      </frame>
+      <frame id="1:57" name="Kho vật tư" x="15" y="306" width="202" height="46">
+        <rounded-rectangle id="1:58" name="Nền" x="16" y="17" width="18" height="15" />
+        <rounded-rectangle id="1:59" name="Nền" x="16" y="21" width="18" height="1" />
+        <rounded-rectangle id="1:60" name="Nền" x="23" y="24" width="5" height="2" />
+        <text id="1:61" name="Kho vật tư" x="48" y="13" width="75" height="18" />
+      </frame>
+      <frame id="1:62" name="Đối chiếu chi phí" x="15" y="361" width="202" height="46">
+        <rounded-rectangle id="1:63" name="Nền" x="16" y="25" width="4" height="7" />
+        <rounded-rectangle id="1:64" name="Nền" x="22" y="16" width="4" height="16" />
+        <rounded-rectangle id="1:65" name="Nền" x="28" y="21" width="4" height="11" />
+        <text id="1:66" name="Đối chiếu chi phí" x="48" y="13" width="120" height="18" />
+      </frame>
+      <rounded-rectangle id="1:67" name="Đường phân cách" x="25" y="875" width="180" height="1" />
+      <frame id="1:68" name="Nhãn • AV" x="25" y="898" width="40" height="40">
+        <text id="1:69" name="AV" x="10" y="11.5" width="20" height="17" />
+      </frame>
+      <text id="1:70" name="Anh Vũ" x="76" y="897" width="53" height="18" />
+      <text id="1:71" name="Quản lý" x="76" y="920" width="47" height="16" />
+    </frame>
+    <frame id="1:81" name="Thanh công cụ" x="232" y="0" width="1208" height="72">
+      <rounded-rectangle id="1:73" name="Nền" x="232" y="0" width="1208" height="72" />
+      <rounded-rectangle id="1:74" name="Đường phân cách" x="232" y="71" width="1208" height="1" />
+      <text id="1:75" name="Không gian làm việc" x="270" y="27" width="135" height="17" />
+      <text id="1:76" name="/" x="430" y="25" width="6" height="20" />
+      <text id="1:77" name="Tổng quan" x="451" y="27" width="72" height="17" />
+      <frame id="1:78" name="Nhãn • Dữ liệu mẫu" x="1122" y="21" width="114" height="29">
+        <text id="1:79" name="Dữ liệu mẫu" x="19.5" y="6.5" width="75" height="16" />
+      </frame>
+      <text id="1:80" name="18/01/2027" x="1324" y="27" width="76" height="17" />
+    </frame>
+    <frame id="1:86" name="Tiêu đề" x="272" y="105" width="1128" height="69">
+      <text id="1:82" name="Báo giá cần xem lại" x="272" y="105" width="287" height="38" />
+      <text id="1:83" name="Bảng giá tôn mới có hiệu lực từ 18/01/2027. Xưởng đặt ngưỡng 12% " x="273" y="154" width="704" height="20" />
+      <frame id="1:84" name="Nút • +   Tạo báo giá" x="1205" y="111" width="195" height="44">
+        <text id="1:85" name="+   Tạo báo giá" x="45" y="13" width="105" height="18" />
+      </frame>
+    </frame>
+    <frame id="1:87" name="Chỉ số trong ngày" x="272" y="209" width="1128" height="132">
+      <frame id="1:88" name="Đang chờ khách xác nhận" x="0" y="0" width="362" height="132">
+        <text id="1:89" name="Đang chờ khách xác nhận" x="23" y="19" width="185" height="18" />
+        <text id="1:90" name="5 báo giá" x="23" y="44" width="133" height="37" />
+        <text id="1:91" name="Cùng sử dụng tôn 0,45 mm" x="23" y="88" width="181" height="17" />
+      </frame>
+      <frame id="1:92" name="Cần quản lý duyệt lại" x="383" y="0" width="362" height="132">
+        <text id="1:93" name="Cần quản lý duyệt lại" x="23" y="19" width="150" height="18" />
+        <text id="1:94" name="2 báo giá" x="23" y="44" width="133" height="37" />
+        <text id="1:95" name="Biên dự kiến thấp hơn 12%" x="23" y="88" width="175" height="17" />
+      </frame>
+      <frame id="1:96" name="Chi phí tăng ở 2 đơn cần duyệt" x="766" y="0" width="362" height="132">
+        <text id="1:97" name="Chi phí tăng ở 2 đơn cần duyệt" x="23" y="19" width="219" height="18" />
+        <text id="1:98" name="2.320.000 đ" x="23" y="44" width="182" height="37" />
+        <text id="1:99" name="Chỉ tính lượng chưa giữ giá" x="23" y="88" width="177" height="17" />
+      </frame>
+    </frame>
+    <frame id="1:158" name="Danh sách báo giá" x="272" y="366" width="1128" height="463">
+      <rounded-rectangle id="1:100" name="Nền" x="272" y="366" width="1128" height="463" />
+      <text id="1:101" name="Ảnh hưởng của bảng giá mới" x="296" y="393" width="276" height="24" />
+      <frame id="1:102" name="Nhãn • Tôn 0,45 mm" x="1226" y="391" width="144" height="29">
+        <text id="1:103" name="Tôn 0,45 mm" x="30.5" y="6.5" width="83" height="16" />
+      </frame>
+      <rounded-rectangle id="1:104" name="Nền" x="273" y="448" width="1126" height="44" />
+      <text id="1:105" name="Mã đơn" x="296" y="462" width="47" height="16" />
+      <text id="1:106" name="Công trình" x="427" y="462" width="67" height="16" />
+      <text id="1:107" name="Giá bán" x="755" y="462" width="48" height="16" />
+      <text id="1:108" name="Biên cũ" x="903" y="462" width="47" height="16" />
+      <text id="1:109" name="Biên mới" x="1039" y="462" width="54" height="16" />
+      <text id="1:110" name="Chi phí tăng" x="1159" y="462" width="76" height="16" />
+      <text id="1:111" name="Trạng thái" x="1261" y="462" width="64" height="16" />
+      <frame id="1:112" name="PC-001 • Xem báo giá" x="273" y="492" width="1126" height="66">
+        <rounded-rectangle id="1:113" name="Đường phân cách" x="23" y="0" width="1078" height="1" />
+        <text id="1:114" name="PC-001" x="23" y="23" width="56" height="18" />
+        <text id="1:115" name="Kho lạnh An Phú" x="154" y="23" width="116" height="18" />
+        <text id="1:116" name="30.000.000 đ" x="434" y="23" width="96" height="18" />
+        <text id="1:117" name="15,00%" x="626" y="23" width="51" height="18" />
+        <text id="1:118" name="9,40%" x="775" y="23" width="45" height="18" />
+        <text id="1:119" name="1.680.000 đ" x="878" y="23" width="84" height="18" />
+        <rounded-rectangle id="1:120" name="Nền" x="988" y="18" width="106" height="29" />
+        <text id="1:121" name="Cần duyệt" x="1008.5" y="24" width="65" height="16" />
+      </frame>
+      <rounded-rectangle id="1:122" name="Đường phân cách" x="296" y="558" width="1078" height="1" />
+      <text id="1:123" name="PC-002" x="296" y="581" width="58" height="18" />
+      <text id="1:124" name="Kho mát Bình An" x="427" y="581" width="118" height="18" />
+      <text id="1:125" name="20.000.000 đ" x="708" y="581" width="95" height="18" />
+      <text id="1:126" name="14,00%" x="899" y="581" width="51" height="18" />
+      <text id="1:127" name="10,80%" x="1042" y="581" width="51" height="18" />
+      <text id="1:128" name="640.000 đ" x="1161" y="581" width="74" height="18" />
+      <frame id="1:129" name="Nhãn • Cần duyệt" x="1261" y="576" width="106" height="29">
+        <text id="1:130" name="Cần duyệt" x="20.5" y="6.5" width="65" height="16" />
+      </frame>
+      <rounded-rectangle id="1:131" name="Đường phân cách" x="296" y="624" width="1078" height="1" />
+      <text id="1:132" name="PC-003" x="296" y="647" width="58" height="18" />
+      <text id="1:133" name="Kho số 3" x="427" y="647" width="63" height="18" />
+      <text id="1:134" name="25.000.000 đ" x="708" y="647" width="95" height="18" />
+      <text id="1:135" name="16,00%" x="899" y="647" width="51" height="18" />
+      <text id="1:136" name="12,80%" x="1042" y="647" width="51" height="18" />
+      <text id="1:137" name="800.000 đ" x="1161" y="647" width="74" height="18" />
+      <frame id="1:138" name="Nhãn • Đạt ngưỡng" x="1261" y="642" width="111" height="29">
+        <text id="1:139" name="Đạt ngưỡng" x="18" y="6.5" width="75" height="16" />
+      </frame>
+      <rounded-rectangle id="1:140" name="Đường phân cách" x="296" y="690" width="1078" height="1" />
+      <text id="1:141" name="PC-004" x="296" y="713" width="58" height="18" />
+      <text id="1:142" name="Xưởng Minh Tâm" x="427" y="713" width="119" height="18" />
+      <text id="1:143" name="40.000.000 đ" x="707" y="713" width="96" height="18" />
+      <text id="1:144" name="18,00%" x="899" y="713" width="51" height="18" />
+      <text id="1:145" name="15,00%" x="1042" y="713" width="51" height="18" />
+      <text id="1:146" name="1.200.000 đ" x="1151" y="713" width="84" height="18" />
+      <frame id="1:147" name="Nhãn • Đạt ngưỡng" x="1261" y="708" width="111" height="29">
+        <text id="1:148" name="Đạt ngưỡng" x="18" y="6.5" width="75" height="16" />
+      </frame>
+      <rounded-rectangle id="1:149" name="Đường phân cách" x="296" y="756" width="1078" height="1" />
+      <text id="1:150" name="PC-005" x="296" y="779" width="58" height="18" />
+      <text id="1:151" name="Kho lạnh Tân Bình" x="427" y="779" width="127" height="18" />
+      <text id="1:152" name="16.000.000 đ" x="710" y="779" width="93" height="18" />
+      <text id="1:153" name="15,00%" x="899" y="779" width="51" height="18" />
+      <text id="1:154" name="15,00%" x="1042" y="779" width="51" height="18" />
+      <text id="1:155" name="0 đ" x="1212" y="779" width="23" height="18" />
+      <frame id="1:156" name="Nhãn • Đã giữ giá" x="1261" y="774" width="106" height="29">
+        <text id="1:157" name="Đã giữ giá" x="21.5" y="6.5" width="63" height="16" />
+      </frame>
+    </frame>
+    <frame id="1:164" name="Thao tác ưu tiên" x="272" y="855" width="1128" height="86">
+      <rounded-rectangle id="1:159" name="Nền" x="272" y="855" width="1128" height="86" />
+      <text id="1:160" name="Ưu tiên PC-001" x="296" y="875" width="126" height="21" />
+      <text id="1:161" name="Giá tôn tăng 8.000 đ/m². Đơn này có mức tăng chi phí lớn nhất tro" x="296" y="903" width="606" height="18" />
+      <frame id="1:162" name="Nút • Xem PC-001   ›" x="1192" y="875" width="180" height="44">
+        <text id="1:163" name="Xem PC-001   ›" x="36" y="13" width="108" height="18" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1:25" name="02  /  Lập báo giá" x="1720" y="160" width="1440" height="980">
+    <frame id="1:205" name="Thanh điều hướng" x="0" y="0" width="232" height="980">
+      <rounded-rectangle id="1:165" name="Nền" x="0" y="0" width="232" height="980" />
+      <rounded-rectangle id="1:166" name="Nền" x="34.3199462890625" y="31" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:167" name="Nền" x="30.1600341796875" y="40.279998779296875" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:168" name="Nền" x="26" y="49.55999755859375" width="23.68000030517578" height="6.079999923706055" />
+      <text id="1:169" name="PanelCost" x="69" y="29" width="121" height="29" />
+      <text id="1:170" name="XƯỞNG VŨ ĐẠT" x="26" y="104" width="94" height="15" />
+      <frame id="1:171" name="Tổng quan" x="15" y="141" width="202" height="46">
+        <rounded-rectangle id="1:172" name="Nền" x="16" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:173" name="Nền" x="27" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:174" name="Nền" x="16" y="25" width="7" height="7" />
+        <rounded-rectangle id="1:175" name="Nền" x="27" y="25" width="7" height="7" />
+        <text id="1:176" name="Tổng quan" x="48" y="13" width="77" height="18" />
+      </frame>
+      <frame id="1:177" name="Báo giá" x="15" y="196" width="202" height="46">
+        <rounded-rectangle id="1:178" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:179" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:180" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:181" name="Nền" x="20" y="29" width="6" height="1" />
+        <text id="1:182" name="Báo giá" x="48" y="13" width="54" height="18" />
+      </frame>
+      <frame id="1:183" name="Bảng giá vật tư" x="15" y="251" width="202" height="46">
+        <rounded-rectangle id="1:184" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:185" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:186" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:187" name="Nền" x="20" y="29" width="6" height="1" />
+        <rounded-rectangle id="1:188" name="Nền" x="24" y="15" width="1" height="17" />
+        <text id="1:189" name="Bảng giá vật tư" x="48" y="13" width="109" height="18" />
+      </frame>
+      <frame id="1:190" name="Kho vật tư" x="15" y="306" width="202" height="46">
+        <rounded-rectangle id="1:191" name="Nền" x="16" y="17" width="18" height="15" />
+        <rounded-rectangle id="1:192" name="Nền" x="16" y="21" width="18" height="1" />
+        <rounded-rectangle id="1:193" name="Nền" x="23" y="24" width="5" height="2" />
+        <text id="1:194" name="Kho vật tư" x="48" y="13" width="75" height="18" />
+      </frame>
+      <frame id="1:195" name="Đối chiếu chi phí" x="15" y="361" width="202" height="46">
+        <rounded-rectangle id="1:196" name="Nền" x="16" y="25" width="4" height="7" />
+        <rounded-rectangle id="1:197" name="Nền" x="22" y="16" width="4" height="16" />
+        <rounded-rectangle id="1:198" name="Nền" x="28" y="21" width="4" height="11" />
+        <text id="1:199" name="Đối chiếu chi phí" x="48" y="13" width="120" height="18" />
+      </frame>
+      <rounded-rectangle id="1:200" name="Đường phân cách" x="25" y="875" width="180" height="1" />
+      <frame id="1:201" name="Nhãn • AV" x="25" y="898" width="40" height="40">
+        <text id="1:202" name="AV" x="10" y="11.5" width="20" height="17" />
+      </frame>
+      <text id="1:203" name="Anh Vũ" x="76" y="897" width="53" height="18" />
+      <text id="1:204" name="Kinh doanh" x="76" y="920" width="70" height="16" />
+    </frame>
+    <frame id="1:214" name="Thanh công cụ" x="232" y="0" width="1208" height="72">
+      <rounded-rectangle id="1:206" name="Nền" x="232" y="0" width="1208" height="72" />
+      <rounded-rectangle id="1:207" name="Đường phân cách" x="232" y="71" width="1208" height="1" />
+      <text id="1:208" name="Không gian làm việc" x="270" y="27" width="135" height="17" />
+      <text id="1:209" name="/" x="430" y="25" width="6" height="20" />
+      <text id="1:210" name="Báo giá" x="451" y="27" width="50" height="17" />
+      <frame id="1:211" name="Nhãn • Dữ liệu mẫu" x="1122" y="21" width="114" height="29">
+        <text id="1:212" name="Dữ liệu mẫu" x="19.5" y="6.5" width="75" height="16" />
+      </frame>
+      <text id="1:213" name="18/01/2027" x="1324" y="27" width="76" height="17" />
+    </frame>
+    <frame id="1:219" name="Tiêu đề" x="272" y="105" width="1128" height="69">
+      <text id="1:215" name="Lập báo giá PC-001" x="272" y="105" width="296" height="38" />
+      <text id="1:216" name="Kho lạnh An Phú, phiên bản 01. Giá chưa bao gồm VAT." x="273" y="154" width="413" height="20" />
+      <frame id="1:217" name="Nút • Lưu và xem tác động" x="1205" y="111" width="195" height="44">
+        <text id="1:218" name="Lưu và xem tác động" x="22" y="13" width="151" height="18" />
+      </frame>
+    </frame>
+    <frame id="1:246" name="Thông số panel" x="272" y="207" width="713" height="300">
+      <rounded-rectangle id="1:220" name="Nền" x="272" y="207" width="713" height="300" />
+      <text id="1:221" name="Quy cách panel" x="296" y="231" width="150" height="24" />
+      <text id="1:222" name="Dòng sản phẩm" x="296" y="282" width="105" height="17" />
+      <frame id="1:223" name="Ô nhập • Panel PU 100 mm" x="296" y="308" width="323" height="46">
+        <text id="1:224" name="Panel PU 100 mm" x="15" y="13" width="134" height="20" />
+        <text id="1:225" name="⌄" x="300" y="14.5" width="8" height="17" />
+      </frame>
+      <text id="1:226" name="Hai mặt tôn" x="640" y="282" width="77" height="17" />
+      <frame id="1:227" name="Ô nhập • Tôn 0,45 mm" x="640" y="308" width="320" height="46">
+        <text id="1:228" name="Tôn 0,45 mm" x="15" y="13" width="101" height="20" />
+        <text id="1:229" name="⌄" x="297" y="14.5" width="8" height="17" />
+      </frame>
+      <text id="1:230" name="Số tấm" x="296" y="383" width="47" height="17" />
+      <frame id="1:231" name="Ô nhập • 50" x="296" y="409" width="152" height="46">
+        <text id="1:232" name="50" x="15" y="13" width="21" height="20" />
+        <text id="1:233" name="tấm" x="111" y="14.5" width="26" height="17" />
+      </frame>
+      <text id="1:234" name="Chiều dài" x="467" y="383" width="63" height="17" />
+      <frame id="1:235" name="Ô nhập • 2.000" x="467" y="409" width="152" height="46">
+        <text id="1:236" name="2.000" x="15" y="13" width="45" height="20" />
+        <text id="1:237" name="mm" x="112" y="14.5" width="25" height="17" />
+      </frame>
+      <text id="1:238" name="Chiều rộng" x="638" y="383" width="73" height="17" />
+      <frame id="1:239" name="Ô nhập • 1.000" x="638" y="409" width="152" height="46">
+        <text id="1:240" name="1.000" x="15" y="13" width="42" height="20" />
+        <text id="1:241" name="mm" x="112" y="14.5" width="25" height="17" />
+      </frame>
+      <text id="1:242" name="Phần chừa" x="809" y="383" width="71" height="17" />
+      <frame id="1:243" name="Ô nhập • 5" x="809" y="409" width="151" height="46">
+        <text id="1:244" name="5" x="15" y="13" width="10" height="20" />
+        <text id="1:245" name="%" x="124" y="14.5" width="12" height="17" />
+      </frame>
+    </frame>
+    <frame id="1:278" name="Định mức ban đầu" x="272" y="531" width="713" height="405">
+      <rounded-rectangle id="1:247" name="Nền" x="272" y="531" width="713" height="405" />
+      <text id="1:248" name="Định mức vật tư và công" x="296" y="557" width="235" height="24" />
+      <frame id="1:249" name="Nhãn • 100 m² panel" x="825" y="555" width="134" height="29">
+        <text id="1:250" name="100 m² panel" x="26" y="6.5" width="82" height="16" />
+      </frame>
+      <rounded-rectangle id="1:251" name="Nền" x="273" y="608" width="711" height="43" />
+      <text id="1:252" name="Khoản mục" x="296" y="621" width="71" height="16" />
+      <text id="1:253" name="Số lượng" x="547" y="621" width="56" height="16" />
+      <text id="1:254" name="Đơn giá" x="715" y="621" width="48" height="16" />
+      <text id="1:255" name="Thành tiền" x="886" y="621" width="68" height="16" />
+      <text id="1:256" name="Tôn hai mặt" x="296" y="668" width="84" height="18" />
+      <text id="1:257" name="210 m²" x="554" y="668" width="49" height="18" />
+      <text id="1:258" name="80.000 đ" x="699" y="668" width="64" height="18" />
+      <text id="1:259" name="16.800.000 đ" x="861" y="668" width="93" height="18" />
+      <rounded-rectangle id="1:260" name="Đường phân cách" x="296" y="704" width="664" height="1" />
+      <text id="1:261" name="Lõi PU" x="296" y="720" width="46" height="18" />
+      <text id="1:262" name="100 m²" x="553" y="720" width="50" height="18" />
+      <text id="1:263" name="65.000 đ" x="699" y="720" width="64" height="18" />
+      <text id="1:264" name="6.500.000 đ" x="868" y="720" width="86" height="18" />
+      <rounded-rectangle id="1:265" name="Đường phân cách" x="296" y="756" width="664" height="1" />
+      <text id="1:266" name="Keo và phụ liệu" x="296" y="772" width="110" height="18" />
+      <text id="1:267" name="1 lô" x="579" y="772" width="24" height="18" />
+      <text id="1:268" name="700.000 đ" x="690" y="772" width="73" height="18" />
+      <text id="1:269" name="700.000 đ" x="881" y="772" width="73" height="18" />
+      <rounded-rectangle id="1:270" name="Đường phân cách" x="296" y="808" width="664" height="1" />
+      <text id="1:271" name="Nhân công" x="296" y="824" width="79" height="18" />
+      <text id="1:272" name="1 đơn" x="564" y="824" width="39" height="18" />
+      <text id="1:273" name="1.500.000 đ" x="679" y="824" width="84" height="18" />
+      <text id="1:274" name="1.500.000 đ" x="870" y="824" width="84" height="18" />
+      <rounded-rectangle id="1:275" name="Đường phân cách" x="296" y="860" width="664" height="1" />
+      <text id="1:276" name="Tổng chi phí trực tiếp" x="296" y="883" width="171" height="21" />
+      <text id="1:277" name="25.500.000 đ" x="845" y="883" width="113" height="21" />
+    </frame>
+    <frame id="1:298" name="Tóm tắt giá bán" x="1009" y="207" width="391" height="557">
+      <rounded-rectangle id="1:279" name="Nền" x="1009" y="207" width="391" height="557" />
+      <text id="1:280" name="Giá bán dự kiến" x="1033" y="231" width="151" height="24" />
+      <text id="1:281" name="Giá bán cả đơn" x="1033" y="282" width="101" height="17" />
+      <frame id="1:282" name="Ô nhập • 30.000.000" x="1033" y="308" width="343" height="46">
+        <text id="1:283" name="30.000.000" x="15" y="13" width="90" height="20" />
+        <text id="1:284" name="đ" x="319" y="14.5" width="9" height="17" />
+      </frame>
+      <text id="1:285" name="Ngưỡng cần duyệt" x="1033" y="383" width="124" height="17" />
+      <frame id="1:286" name="Ô nhập • 12" x="1033" y="409" width="343" height="46">
+        <text id="1:287" name="12" x="15" y="13" width="18" height="20" />
+        <text id="1:288" name="%" x="316" y="14.5" width="12" height="17" />
+      </frame>
+      <rounded-rectangle id="1:289" name="Đường phân cách" x="1033" y="485" width="343" height="1" />
+      <text id="1:290" name="Phần còn lại" x="1033" y="512" width="92" height="20" />
+      <text id="1:291" name="4.500.000 đ" x="1279" y="512" width="97" height="20" />
+      <text id="1:292" name="Tỷ lệ trên giá bán" x="1033" y="557" width="131" height="20" />
+      <text id="1:293" name="15,00%" x="1319" y="557" width="57" height="20" />
+      <rounded-rectangle id="1:294" name="Nền" x="1033" y="612" width="343" height="122" />
+      <text id="1:295" name="Đạt ngưỡng" x="1051" y="633" width="97" height="21" />
+      <text id="1:296" name="Cần 210 m² tôn cho 100 m² panel," x="1051" y="669" width="240" height="18" />
+      <text id="1:297" name="đã tính phần chừa 5%." x="1051" y="693" width="157" height="18" />
+    </frame>
+    <frame id="1:304" name="Ghi chú phiên bản" x="1009" y="787" width="391" height="149">
+      <rounded-rectangle id="1:299" name="Nền" x="1009" y="787" width="391" height="149" />
+      <text id="1:300" name="Lưu phiên bản khi gửi" x="1033" y="810" width="177" height="21" />
+      <text id="1:301" name="Giữ lại đơn giá và định mức ở ngày báo." x="1033" y="846" width="279" height="18" />
+      <text id="1:302" name="Khi giá thay đổi, quản lý duyệt riêng" x="1033" y="872" width="253" height="18" />
+      <text id="1:303" name="trước khi gửi bản mới cho khách." x="1033" y="897" width="231" height="18" />
+    </frame>
+  </frame>
+  <frame id="1:26" name="03  /  Duyệt lại PC-001" x="3280" y="160" width="1440" height="980">
+    <frame id="1:345" name="Thanh điều hướng" x="0" y="0" width="232" height="980">
+      <rounded-rectangle id="1:305" name="Nền" x="0" y="0" width="232" height="980" />
+      <rounded-rectangle id="1:306" name="Nền" x="34.320068359375" y="31" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:307" name="Nền" x="30.159912109375" y="40.279998779296875" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:308" name="Nền" x="26" y="49.55999755859375" width="23.68000030517578" height="6.079999923706055" />
+      <text id="1:309" name="PanelCost" x="69" y="29" width="121" height="29" />
+      <text id="1:310" name="XƯỞNG VŨ ĐẠT" x="26" y="104" width="94" height="15" />
+      <frame id="1:311" name="Tổng quan" x="15" y="141" width="202" height="46">
+        <rounded-rectangle id="1:312" name="Nền" x="16" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:313" name="Nền" x="27" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:314" name="Nền" x="16" y="25" width="7" height="7" />
+        <rounded-rectangle id="1:315" name="Nền" x="27" y="25" width="7" height="7" />
+        <text id="1:316" name="Tổng quan" x="48" y="13" width="77" height="18" />
+      </frame>
+      <frame id="1:317" name="Báo giá" x="15" y="196" width="202" height="46">
+        <rounded-rectangle id="1:318" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:319" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:320" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:321" name="Nền" x="20" y="29" width="6" height="1" />
+        <text id="1:322" name="Báo giá" x="48" y="13" width="54" height="18" />
+      </frame>
+      <frame id="1:323" name="Bảng giá vật tư" x="15" y="251" width="202" height="46">
+        <rounded-rectangle id="1:324" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:325" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:326" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:327" name="Nền" x="20" y="29" width="6" height="1" />
+        <rounded-rectangle id="1:328" name="Nền" x="24" y="15" width="1" height="17" />
+        <text id="1:329" name="Bảng giá vật tư" x="48" y="13" width="109" height="18" />
+      </frame>
+      <frame id="1:330" name="Kho vật tư" x="15" y="306" width="202" height="46">
+        <rounded-rectangle id="1:331" name="Nền" x="16" y="17" width="18" height="15" />
+        <rounded-rectangle id="1:332" name="Nền" x="16" y="21" width="18" height="1" />
+        <rounded-rectangle id="1:333" name="Nền" x="23" y="24" width="5" height="2" />
+        <text id="1:334" name="Kho vật tư" x="48" y="13" width="75" height="18" />
+      </frame>
+      <frame id="1:335" name="Đối chiếu chi phí" x="15" y="361" width="202" height="46">
+        <rounded-rectangle id="1:336" name="Nền" x="16" y="25" width="4" height="7" />
+        <rounded-rectangle id="1:337" name="Nền" x="22" y="16" width="4" height="16" />
+        <rounded-rectangle id="1:338" name="Nền" x="28" y="21" width="4" height="11" />
+        <text id="1:339" name="Đối chiếu chi phí" x="48" y="13" width="120" height="18" />
+      </frame>
+      <rounded-rectangle id="1:340" name="Đường phân cách" x="25" y="875" width="180" height="1" />
+      <frame id="1:341" name="Nhãn • AV" x="25" y="898" width="40" height="40">
+        <text id="1:342" name="AV" x="10" y="11.5" width="20" height="17" />
+      </frame>
+      <text id="1:343" name="Anh Vũ" x="76" y="897" width="53" height="18" />
+      <text id="1:344" name="Quản lý" x="76" y="920" width="47" height="16" />
+    </frame>
+    <frame id="1:354" name="Thanh công cụ" x="232" y="0" width="1208" height="72">
+      <rounded-rectangle id="1:346" name="Nền" x="232" y="0" width="1208" height="72" />
+      <rounded-rectangle id="1:347" name="Đường phân cách" x="232" y="71" width="1208" height="1" />
+      <text id="1:348" name="Không gian làm việc" x="270" y="27" width="135" height="17" />
+      <text id="1:349" name="/" x="430" y="25" width="6" height="20" />
+      <text id="1:350" name="Báo giá" x="451" y="27" width="50" height="17" />
+      <frame id="1:351" name="Nhãn • Dữ liệu mẫu" x="1122" y="21" width="114" height="29">
+        <text id="1:352" name="Dữ liệu mẫu" x="19.5" y="6.5" width="75" height="16" />
+      </frame>
+      <text id="1:353" name="18/01/2027" x="1324" y="27" width="76" height="17" />
+    </frame>
+    <frame id="1:359" name="Tiêu đề" x="272" y="105" width="1128" height="69">
+      <text id="1:355" name="PC-001 cần duyệt lại" x="272" y="105" width="315" height="38" />
+      <text id="1:356" name="Kho lạnh An Phú, 100 m² panel PU. Khách chưa xác nhận báo giá phi" x="273" y="154" width="593" height="20" />
+      <frame id="1:357" name="Nút • Về tổng quan" x="1205" y="111" width="195" height="44">
+        <text id="1:358" name="Về tổng quan" x="49.5" y="13" width="96" height="18" />
+      </frame>
+    </frame>
+    <frame id="1:365" name="Cảnh báo chênh giá" x="272" y="207" width="1128" height="98">
+      <rounded-rectangle id="1:360" name="Nền" x="272" y="207" width="1128" height="98" />
+      <text id="1:361" name="Tỷ lệ còn lại giảm từ 15,00% xuống 9,40%" x="297" y="226" width="445" height="27" />
+      <text id="1:362" name="Giá tôn tăng từ 80.000 lên 88.000 đ/m². Cả 210 m² tôn đều chưa gi" x="297" y="264" width="547" height="20" />
+      <frame id="1:363" name="Nhãn • Dưới ngưỡng 12%" x="1212" y="242" width="162" height="29">
+        <text id="1:364" name="Dưới ngưỡng 12%" x="25.5" y="6.5" width="111" height="16" />
+      </frame>
+    </frame>
+    <frame id="1:395" name="So sánh hai thời điểm" x="272" y="330" width="690" height="599">
+      <rounded-rectangle id="1:366" name="Nền" x="272" y="330" width="690" height="599" />
+      <text id="1:367" name="Giữ nguyên giá bán 30 triệu đồng" x="298" y="358" width="323" height="24" />
+      <rounded-rectangle id="1:368" name="Nền" x="273" y="417" width="688" height="44" />
+      <text id="1:369" name="Khoản mục" x="298" y="431" width="71" height="16" />
+      <text id="1:370" name="Khi báo giá" x="666" y="431" width="70" height="16" />
+      <text id="1:371" name="Giá mua mới" x="856" y="431" width="78" height="16" />
+      <text id="1:372" name="Tôn hai mặt" x="298" y="481" width="84" height="18" />
+      <text id="1:373" name="16.800.000 đ" x="643" y="481" width="93" height="18" />
+      <text id="1:374" name="18.480.000 đ" x="840" y="481" width="94" height="18" />
+      <rounded-rectangle id="1:375" name="Đường phân cách" x="298" y="523" width="637" height="1" />
+      <text id="1:376" name="Lõi, keo và công" x="298" y="543" width="117" height="18" />
+      <text id="1:377" name="8.700.000 đ" x="651" y="543" width="85" height="18" />
+      <text id="1:378" name="8.700.000 đ" x="849" y="543" width="85" height="18" />
+      <rounded-rectangle id="1:379" name="Đường phân cách" x="298" y="585" width="637" height="1" />
+      <text id="1:380" name="Tổng chi phí trực tiếp" x="298" y="605" width="154" height="18" />
+      <text id="1:381" name="25.500.000 đ" x="637" y="605" width="99" height="18" />
+      <text id="1:382" name="27.180.000 đ" x="841" y="605" width="93" height="18" />
+      <rounded-rectangle id="1:383" name="Đường phân cách" x="298" y="647" width="637" height="1" />
+      <text id="1:384" name="Phần còn lại" x="298" y="667" width="88" height="18" />
+      <text id="1:385" name="4.500.000 đ" x="645" y="667" width="91" height="18" />
+      <text id="1:386" name="2.820.000 đ" x="845" y="667" width="89" height="18" />
+      <rounded-rectangle id="1:387" name="Đường phân cách" x="298" y="709" width="637" height="1" />
+      <text id="1:388" name="Tỷ lệ trên giá bán" x="298" y="729" width="124" height="18" />
+      <text id="1:389" name="15,00%" x="683" y="729" width="53" height="18" />
+      <text id="1:390" name="9,40%" x="887" y="729" width="47" height="18" />
+      <rounded-rectangle id="1:391" name="Đường phân cách" x="298" y="771" width="637" height="1" />
+      <text id="1:392" name="Phần chi phí tăng do giá mua" x="298" y="800" width="220" height="20" />
+      <text id="1:393" name="210 m²  ×  8.000 đ/m²" x="298" y="840" width="220" height="26" />
+      <text id="1:394" name="+1.680.000 đ" x="788" y="840" width="145" height="27" />
+    </frame>
+    <frame id="1:412" name="Quyết định của quản lý" x="986" y="330" width="414" height="599">
+      <rounded-rectangle id="1:396" name="Nền" x="986" y="330" width="414" height="599" />
+      <text id="1:397" name="Phương án xử lý" x="1011" y="358" width="156" height="24" />
+      <text id="1:398" name="Giá bán để đạt ngưỡng 12%" x="1011" y="423" width="197" height="18" />
+      <text id="1:399" name="30.887.000 đ" x="1011" y="452" width="204" height="38" />
+      <text id="1:400" name="Làm tròn lên 1.000 đ. Cần tăng 887.000 đ." x="1011" y="506" width="296" height="18" />
+      <rounded-rectangle id="1:401" name="Đường phân cách" x="1011" y="556" width="363" height="1" />
+      <text id="1:402" name="Nếu giữ giá bán cũ" x="1011" y="587" width="162" height="22" />
+      <text id="1:403" name="Quản lý xác nhận lý do và chấp nhận" x="1011" y="628" width="260" height="18" />
+      <text id="1:404" name="mức 9,40% trước khi xưởng nhận đơn." x="1011" y="655" width="270" height="18" />
+      <text id="1:405" name="Lý do đề xuất" x="1011" y="702" width="90" height="17" />
+      <frame id="1:406" name="Ô nhập • Giữ giá cho khách hàng cũ" x="1011" y="730" width="363" height="51">
+        <text id="1:407" name="Giữ giá cho khách hàng cũ" x="15" y="16.5" width="189" height="18" />
+      </frame>
+      <frame id="1:408" name="Nút • Duyệt giữ giá và chuyển kho" x="1011" y="805" width="363" height="44">
+        <text id="1:409" name="Duyệt giữ giá và chuyển kho" x="79" y="13" width="205" height="18" />
+      </frame>
+      <frame id="1:410" name="Nút • Sửa báo giá" x="1011" y="862" width="363" height="44">
+        <text id="1:411" name="Sửa báo giá" x="138.5" y="13" width="86" height="18" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1:27" name="04  /  Nhập bảng giá" x="160" y="1300" width="1440" height="980">
+    <frame id="1:453" name="Thanh điều hướng" x="0" y="0" width="232" height="980">
+      <rounded-rectangle id="1:413" name="Nền" x="0" y="0" width="232" height="980" />
+      <rounded-rectangle id="1:414" name="Nền" x="34.32000732421875" y="31" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:415" name="Nền" x="30.160003662109375" y="40.280029296875" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:416" name="Nền" x="26" y="49.56005859375" width="23.68000030517578" height="6.079999923706055" />
+      <text id="1:417" name="PanelCost" x="69" y="29" width="121" height="29" />
+      <text id="1:418" name="XƯỞNG VŨ ĐẠT" x="26" y="104" width="94" height="15" />
+      <frame id="1:419" name="Tổng quan" x="15" y="141" width="202" height="46">
+        <rounded-rectangle id="1:420" name="Nền" x="16" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:421" name="Nền" x="27" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:422" name="Nền" x="16" y="25" width="7" height="7" />
+        <rounded-rectangle id="1:423" name="Nền" x="27" y="25" width="7" height="7" />
+        <text id="1:424" name="Tổng quan" x="48" y="13" width="77" height="18" />
+      </frame>
+      <frame id="1:425" name="Báo giá" x="15" y="196" width="202" height="46">
+        <rounded-rectangle id="1:426" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:427" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:428" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:429" name="Nền" x="20" y="29" width="6" height="1" />
+        <text id="1:430" name="Báo giá" x="48" y="13" width="54" height="18" />
+      </frame>
+      <frame id="1:431" name="Bảng giá vật tư" x="15" y="251" width="202" height="46">
+        <rounded-rectangle id="1:432" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:433" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:434" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:435" name="Nền" x="20" y="29" width="6" height="1" />
+        <rounded-rectangle id="1:436" name="Nền" x="24" y="15" width="1" height="17" />
+        <text id="1:437" name="Bảng giá vật tư" x="48" y="13" width="109" height="18" />
+      </frame>
+      <frame id="1:438" name="Kho vật tư" x="15" y="306" width="202" height="46">
+        <rounded-rectangle id="1:439" name="Nền" x="16" y="17" width="18" height="15" />
+        <rounded-rectangle id="1:440" name="Nền" x="16" y="21" width="18" height="1" />
+        <rounded-rectangle id="1:441" name="Nền" x="23" y="24" width="5" height="2" />
+        <text id="1:442" name="Kho vật tư" x="48" y="13" width="75" height="18" />
+      </frame>
+      <frame id="1:443" name="Đối chiếu chi phí" x="15" y="361" width="202" height="46">
+        <rounded-rectangle id="1:444" name="Nền" x="16" y="25" width="4" height="7" />
+        <rounded-rectangle id="1:445" name="Nền" x="22" y="16" width="4" height="16" />
+        <rounded-rectangle id="1:446" name="Nền" x="28" y="21" width="4" height="11" />
+        <text id="1:447" name="Đối chiếu chi phí" x="48" y="13" width="120" height="18" />
+      </frame>
+      <rounded-rectangle id="1:448" name="Đường phân cách" x="25" y="875" width="180" height="1" />
+      <frame id="1:449" name="Nhãn • AV" x="25" y="898" width="40" height="40">
+        <text id="1:450" name="AV" x="10" y="11.5" width="20" height="17" />
+      </frame>
+      <text id="1:451" name="Anh Vũ" x="76" y="897" width="53" height="18" />
+      <text id="1:452" name="Quản lý" x="76" y="920" width="47" height="16" />
+    </frame>
+    <frame id="1:462" name="Thanh công cụ" x="232" y="0" width="1208" height="72">
+      <rounded-rectangle id="1:454" name="Nền" x="232" y="0" width="1208" height="72" />
+      <rounded-rectangle id="1:455" name="Đường phân cách" x="232" y="71" width="1208" height="1" />
+      <text id="1:456" name="Không gian làm việc" x="270" y="27" width="135" height="17" />
+      <text id="1:457" name="/" x="430" y="25" width="6" height="20" />
+      <text id="1:458" name="Bảng giá vật tư" x="451" y="27" width="102" height="17" />
+      <frame id="1:459" name="Nhãn • Dữ liệu mẫu" x="1122" y="21" width="114" height="29">
+        <text id="1:460" name="Dữ liệu mẫu" x="19.5" y="6.5" width="75" height="16" />
+      </frame>
+      <text id="1:461" name="18/01/2027" x="1324" y="27" width="76" height="17" />
+    </frame>
+    <frame id="1:467" name="Tiêu đề" x="272" y="105" width="1128" height="69">
+      <text id="1:463" name="Kiểm tra bảng giá vật tư" x="272" y="105" width="361" height="38" />
+      <text id="1:464" name="Đối chiếu mã, quy cách và đơn vị trước khi cập nhật giá mua." x="273" y="154" width="458" height="20" />
+      <frame id="1:465" name="Nút • Xem đơn bị ảnh hưởng" x="1205" y="111" width="195" height="44">
+        <text id="1:466" name="Xem đơn bị ảnh hưởng" x="16" y="13" width="163" height="18" />
+      </frame>
+    </frame>
+    <frame id="1:479" name="Tệp nguồn" x="272" y="207" width="1128" height="112">
+      <rounded-rectangle id="1:468" name="Nền" x="272" y="207" width="1128" height="112" />
+      <rounded-rectangle id="1:469" name="Nền" x="299" y="236" width="50" height="53" />
+      <rounded-rectangle id="1:470" name="Nền" x="316" y="253" width="17" height="19" />
+      <rounded-rectangle id="1:471" name="Nền" x="320" y="258" width="10" height="1" />
+      <rounded-rectangle id="1:472" name="Nền" x="320" y="263" width="10" height="1" />
+      <rounded-rectangle id="1:473" name="Nền" x="320" y="268" width="6" height="1" />
+      <rounded-rectangle id="1:474" name="Nền" x="324" y="254" width="1" height="17" />
+      <text id="1:475" name="Bang-gia-ton-18012027.xlsx" x="366" y="234" width="249" height="22" />
+      <text id="1:476" name="Nhà cung cấp A     /     4 dòng dữ liệu     /     Hiệu lực từ 18/" x="366" y="267" width="470" height="18" />
+      <frame id="1:477" name="Nhãn • Chờ xác nhận" x="1170" y="249" width="181" height="29">
+        <text id="1:478" name="Chờ xác nhận" x="47.5" y="6.5" width="86" height="16" />
+      </frame>
+    </frame>
+    <frame id="1:522" name="Xem trước" x="272" y="344" width="1128" height="411">
+      <rounded-rectangle id="1:480" name="Nền" x="272" y="344" width="1128" height="411" />
+      <text id="1:481" name="Hai dòng hợp lệ, một dòng trùng và một dòng lỗi" x="297" y="369" width="463" height="24" />
+      <frame id="1:482" name="Ô nhập • Dòng" x="273" y="425" width="1126" height="45">
+        <text id="1:483" name="Dòng" x="14" y="14.5" width="34" height="16" />
+      </frame>
+      <text id="1:484" name="Mã vật tư" x="379" y="440" width="60" height="16" />
+      <text id="1:485" name="Đơn vị" x="574" y="440" width="40" height="16" />
+      <text id="1:486" name="Giá cũ" x="848" y="440" width="40" height="16" />
+      <text id="1:487" name="Giá mới" x="1015" y="440" width="48" height="16" />
+      <text id="1:488" name="Kết quả kiểm tra" x="1089" y="440" width="102" height="16" />
+      <rounded-rectangle id="1:489" name="Đường phân cách" x="297" y="470" width="1078" height="1" />
+      <text id="1:490" name="02" x="296" y="493" width="20" height="18" />
+      <text id="1:491" name="TON-045" x="379" y="493" width="67" height="18" />
+      <text id="1:492" name="m²" x="574" y="493" width="20" height="18" />
+      <text id="1:493" name="80.000 đ" x="824" y="493" width="64" height="18" />
+      <text id="1:494" name="88.000 đ" x="999" y="493" width="64" height="18" />
+      <frame id="1:495" name="Nhãn • Đủ dữ liệu" x="1089" y="488" width="123" height="29">
+        <text id="1:496" name="Đủ dữ liệu" x="29.5" y="6.5" width="64" height="16" />
+      </frame>
+      <rounded-rectangle id="1:497" name="Đường phân cách" x="297" y="539" width="1078" height="1" />
+      <text id="1:498" name="03" x="296" y="562" width="20" height="18" />
+      <text id="1:499" name="TON-050" x="379" y="562" width="67" height="18" />
+      <text id="1:500" name="m²" x="574" y="562" width="20" height="18" />
+      <text id="1:501" name="92.000 đ" x="824" y="562" width="64" height="18" />
+      <text id="1:502" name="95.000 đ" x="999" y="562" width="64" height="18" />
+      <frame id="1:503" name="Nhãn • Đủ dữ liệu" x="1089" y="557" width="123" height="29">
+        <text id="1:504" name="Đủ dữ liệu" x="29.5" y="6.5" width="64" height="16" />
+      </frame>
+      <rounded-rectangle id="1:505" name="Đường phân cách" x="297" y="608" width="1078" height="1" />
+      <text id="1:506" name="04" x="296" y="631" width="20" height="18" />
+      <text id="1:507" name="TON-050" x="379" y="631" width="67" height="18" />
+      <text id="1:508" name="m²" x="574" y="631" width="20" height="18" />
+      <text id="1:509" name="92.000 đ" x="824" y="631" width="64" height="18" />
+      <text id="1:510" name="95.000 đ" x="999" y="631" width="64" height="18" />
+      <frame id="1:511" name="Nhãn • Trùng dòng 03" x="1089" y="626" width="146" height="29">
+        <text id="1:512" name="Trùng dòng 03" x="26.5" y="6.5" width="93" height="16" />
+      </frame>
+      <rounded-rectangle id="1:513" name="Nền" x="273" y="677" width="1126" height="69" />
+      <rounded-rectangle id="1:514" name="Đường phân cách" x="297" y="677" width="1078" height="1" />
+      <text id="1:515" name="05" x="296" y="700" width="20" height="18" />
+      <text id="1:516" name="TON-060" x="379" y="700" width="67" height="18" />
+      <text id="1:517" name="kg" x="574" y="700" width="17" height="18" />
+      <text id="1:518" name="110.000 đ/m²" x="794" y="700" width="94" height="18" />
+      <text id="1:519" name="24.000 đ/kg" x="977" y="700" width="86" height="18" />
+      <frame id="1:520" name="Nhãn • Thiếu quy đổi kg sang m²" x="1089" y="695" width="221" height="29">
+        <text id="1:521" name="Thiếu quy đổi kg sang m²" x="31.5" y="6.5" width="158" height="16" />
+      </frame>
+    </frame>
+    <frame id="1:529" name="Quy tắc bỏ dòng" x="272" y="783" width="1128" height="147">
+      <rounded-rectangle id="1:523" name="Nền" x="272" y="783" width="1128" height="147" />
+      <text id="1:524" name="Chỉ cập nhật các dòng đã xác minh" x="298" y="809" width="337" height="24" />
+      <text id="1:525" name="Bỏ qua dòng 04. Dòng 05 cần hệ số quy đổi theo đúng loại tôn." x="298" y="853" width="477" height="20" />
+      <text id="1:526" name="Nhập lại cùng tệp sẽ không tạo thêm phiên bản." x="298" y="882" width="362" height="20" />
+      <frame id="1:527" name="Nút • Áp dụng 2 dòng hợp lệ" x="1094" y="836" width="279" height="44">
+        <text id="1:528" name="Áp dụng 2 dòng hợp lệ" x="57.5" y="13" width="164" height="18" />
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1:28" name="05  /  Đối chiếu chi phí" x="1720" y="1300" width="1440" height="980">
+    <frame id="1:570" name="Thanh điều hướng" x="0" y="0" width="232" height="980">
+      <rounded-rectangle id="1:530" name="Nền" x="0" y="0" width="232" height="980" />
+      <rounded-rectangle id="1:531" name="Nền" x="34.3199462890625" y="31" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:532" name="Nền" x="30.1600341796875" y="40.280029296875" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="1:533" name="Nền" x="26" y="49.56005859375" width="23.68000030517578" height="6.079999923706055" />
+      <text id="1:534" name="PanelCost" x="69" y="29" width="121" height="29" />
+      <text id="1:535" name="XƯỞNG VŨ ĐẠT" x="26" y="104" width="94" height="15" />
+      <frame id="1:536" name="Tổng quan" x="15" y="141" width="202" height="46">
+        <rounded-rectangle id="1:537" name="Nền" x="16" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:538" name="Nền" x="27" y="14" width="7" height="7" />
+        <rounded-rectangle id="1:539" name="Nền" x="16" y="25" width="7" height="7" />
+        <rounded-rectangle id="1:540" name="Nền" x="27" y="25" width="7" height="7" />
+        <text id="1:541" name="Tổng quan" x="48" y="13" width="77" height="18" />
+      </frame>
+      <frame id="1:542" name="Báo giá" x="15" y="196" width="202" height="46">
+        <rounded-rectangle id="1:543" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:544" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:545" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:546" name="Nền" x="20" y="29" width="6" height="1" />
+        <text id="1:547" name="Báo giá" x="48" y="13" width="54" height="18" />
+      </frame>
+      <frame id="1:548" name="Bảng giá vật tư" x="15" y="251" width="202" height="46">
+        <rounded-rectangle id="1:549" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="1:550" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="1:551" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="1:552" name="Nền" x="20" y="29" width="6" height="1" />
+        <rounded-rectangle id="1:553" name="Nền" x="24" y="15" width="1" height="17" />
+        <text id="1:554" name="Bảng giá vật tư" x="48" y="13" width="109" height="18" />
+      </frame>
+      <frame id="1:555" name="Kho vật tư" x="15" y="306" width="202" height="46">
+        <rounded-rectangle id="1:556" name="Nền" x="16" y="17" width="18" height="15" />
+        <rounded-rectangle id="1:557" name="Nền" x="16" y="21" width="18" height="1" />
+        <rounded-rectangle id="1:558" name="Nền" x="23" y="24" width="5" height="2" />
+        <text id="1:559" name="Kho vật tư" x="48" y="13" width="75" height="18" />
+      </frame>
+      <frame id="1:560" name="Đối chiếu chi phí" x="15" y="361" width="202" height="46">
+        <rounded-rectangle id="1:561" name="Nền" x="16" y="25" width="4" height="7" />
+        <rounded-rectangle id="1:562" name="Nền" x="22" y="16" width="4" height="16" />
+        <rounded-rectangle id="1:563" name="Nền" x="28" y="21" width="4" height="11" />
+        <text id="1:564" name="Đối chiếu chi phí" x="48" y="13" width="120" height="18" />
+      </frame>
+      <rounded-rectangle id="1:565" name="Đường phân cách" x="25" y="875" width="180" height="1" />
+      <frame id="1:566" name="Nhãn • AV" x="25" y="898" width="40" height="40">
+        <text id="1:567" name="AV" x="10" y="11.5" width="20" height="17" />
+      </frame>
+      <text id="1:568" name="Anh Vũ" x="76" y="897" width="53" height="18" />
+      <text id="1:569" name="Quản lý" x="76" y="920" width="47" height="16" />
+    </frame>
+    <frame id="1:579" name="Thanh công cụ" x="232" y="0" width="1208" height="72">
+      <rounded-rectangle id="1:571" name="Nền" x="232" y="0" width="1208" height="72" />
+      <rounded-rectangle id="1:572" name="Đường phân cách" x="232" y="71" width="1208" height="1" />
+      <text id="1:573" name="Không gian làm việc" x="270" y="27" width="135" height="17" />
+      <text id="1:574" name="/" x="430" y="25" width="6" height="20" />
+      <text id="1:575" name="Đối chiếu chi phí" x="451" y="27" width="112" height="17" />
+      <frame id="1:576" name="Nhãn • Dữ liệu mẫu" x="1122" y="21" width="114" height="29">
+        <text id="1:577" name="Dữ liệu mẫu" x="19.5" y="6.5" width="75" height="16" />
+      </frame>
+      <text id="1:578" name="18/01/2027" x="1324" y="27" width="76" height="17" />
+    </frame>
+    <frame id="1:584" name="Tiêu đề" x="272" y="105" width="1128" height="69">
+      <text id="1:580" name="Vì sao PC-001 vượt dự toán?" x="272" y="105" width="437" height="38" />
+      <text id="1:581" name="Kho lạnh An Phú. Xưởng đã giao 100 m² panel và giữ nguyên giá bán" x="273" y="154" width="626" height="20" />
+      <frame id="1:582" name="Nút • Về tổng quan" x="1205" y="111" width="195" height="44">
+        <text id="1:583" name="Về tổng quan" x="49.5" y="13" width="96" height="18" />
+      </frame>
+    </frame>
+    <frame id="1:585" name="Kết quả đối chiếu" x="272" y="205" width="1128" height="132">
+      <frame id="1:586" name="Dự toán ban đầu" x="0" y="0" width="362" height="132">
+        <text id="1:587" name="Dự toán ban đầu" x="23" y="19" width="119" height="18" />
+        <text id="1:588" name="25.500.000 đ" x="23" y="44" width="203" height="37" />
+        <text id="1:589" name="210 m² tôn ở giá 80.000 đ/m²" x="23" y="88" width="194" height="17" />
+      </frame>
+      <frame id="1:590" name="Chi phí trực tiếp thực tế" x="383" y="0" width="362" height="132">
+        <text id="1:591" name="Chi phí trực tiếp thực tế" x="23" y="19" width="171" height="18" />
+        <text id="1:592" name="28.060.000 đ" x="23" y="44" width="203" height="37" />
+        <text id="1:593" name="220 m² tôn ở giá 88.000 đ/m²" x="23" y="88" width="196" height="17" />
+      </frame>
+      <frame id="1:594" name="Vượt dự toán" x="766" y="0" width="362" height="132">
+        <text id="1:595" name="Vượt dự toán" x="23" y="19" width="95" height="18" />
+        <text id="1:596" name="2.560.000 đ" x="23" y="44" width="183" height="37" />
+        <text id="1:597" name="Tăng 10,04% so với dự toán" x="23" y="88" width="182" height="17" />
+      </frame>
+    </frame>
+    <frame id="1:611" name="Phân rã chi phí" x="272" y="363" width="1128" height="293">
+      <rounded-rectangle id="1:598" name="Nền" x="272" y="363" width="1128" height="293" />
+      <text id="1:599" name="Hai nguyên nhân làm tăng chi phí" x="298" y="389" width="319" height="24" />
+      <text id="1:600" name="Đơn vị tính bằng đồng" x="1221" y="396" width="146" height="17" />
+      <text id="1:601" name="Giá tôn tăng" x="299" y="461" width="101" height="21" />
+      <text id="1:602" name="210 m² × 8.000 đ/m²" x="299" y="492" width="147" height="18" />
+      <rounded-rectangle id="1:603" name="Nền" x="574" y="474" width="547" height="22" />
+      <rounded-rectangle id="1:604" name="Nền" x="574" y="474" width="547" height="22" />
+      <text id="1:605" name="1.680.000 đ" x="1250" y="470" width="116" height="24" />
+      <text id="1:606" name="Dùng thêm tôn" x="299" y="554" width="122" height="21" />
+      <text id="1:607" name="10 m² × 88.000 đ/m²" x="299" y="585" width="147" height="18" />
+      <rounded-rectangle id="1:608" name="Nền" x="574" y="567" width="547" height="22" />
+      <rounded-rectangle id="1:609" name="Nền" x="574" y="567" width="286.5238037109375" height="22" />
+      <text id="1:610" name="880.000 đ" x="1264" y="563" width="102" height="24" />
+    </frame>
+    <frame id="1:621" name="Số liệu kho" x="272" y="679" width="544" height="255">
+      <rounded-rectangle id="1:612" name="Nền" x="272" y="679" width="544" height="255" />
+      <text id="1:613" name="Phiếu kho của đơn hàng" x="299" y="706" width="231" height="24" />
+      <text id="1:614" name="PX-031   /   Xuất tôn" x="299" y="762" width="151" height="20" />
+      <text id="1:615" name="225 m²" x="732" y="762" width="56" height="20" />
+      <text id="1:616" name="PT-004   /   Trả lại kho" x="299" y="808" width="168" height="20" />
+      <text id="1:617" name="5 m²" x="752" y="808" width="36" height="20" />
+      <rounded-rectangle id="1:618" name="Đường phân cách" x="299" y="853" width="489" height="1" />
+      <text id="1:619" name="Thực dùng" x="299" y="878" width="92" height="22" />
+      <text id="1:620" name="220 m²" x="725" y="878" width="63" height="22" />
+    </frame>
+    <frame id="1:629" name="Biên sau chi phí" x="839" y="679" width="561" height="255">
+      <rounded-rectangle id="1:622" name="Nền" x="839" y="679" width="561" height="255" />
+      <text id="1:623" name="Còn lại sau chi phí trực tiếp" x="869" y="708" width="237" height="22" />
+      <text id="1:624" name="1.940.000 đ" x="869" y="752" width="190" height="39" />
+      <text id="1:625" name="6,47%" x="1275" y="755" width="92" height="37" />
+      <text id="1:626" name="Xác minh vì sao xưởng dùng thêm 10 m² trước khi" x="869" y="819" width="374" height="20" />
+      <text id="1:627" name="thay đổi định mức của đơn sau." x="869" y="846" width="237" height="20" />
+      <text id="1:628" name="Chưa trừ chi phí chung của xưởng." x="869" y="893" width="228" height="17" />
+    </frame>
+  </frame>
+  <frame id="1:31" name="08  /  Thư viện giao diện" x="160" y="2440" width="1040" height="844">
+    <frame id="1:691" name="Tiêu đề" x="45" y="42" width="506" height="77">
+      <text id="1:689" name="PanelCost" x="45" y="42" width="166" height="40" />
+      <text id="1:690" name="Thư viện giao diện cho màn hình quản lý và thiết bị di động" x="46" y="97" width="505" height="22" />
+    </frame>
+    <frame id="1:706" name="Màu" x="45" y="158" width="950" height="188">
+      <rounded-rectangle id="1:692" name="Nền" x="45" y="158" width="950" height="188" />
+      <text id="1:693" name="Màu giao diện" x="68" y="178" width="135" height="24" />
+      <rounded-rectangle id="1:694" name="Nền" x="68" y="226" width="136" height="54" />
+      <text id="1:695" name="#112F3F" x="68" y="295" width="57" height="17" />
+      <rounded-rectangle id="1:696" name="Nền" x="221" y="226" width="136" height="54" />
+      <text id="1:697" name="#007862" x="221" y="295" width="63" height="17" />
+      <rounded-rectangle id="1:698" name="Nền" x="374" y="226" width="136" height="54" />
+      <text id="1:699" name="#83E4C1" x="374" y="295" width="63" height="17" />
+      <rounded-rectangle id="1:700" name="Nền" x="527" y="226" width="136" height="54" />
+      <text id="1:701" name="#E0E8EC" x="527" y="295" width="64" height="17" />
+      <rounded-rectangle id="1:702" name="Nền" x="680" y="226" width="136" height="54" />
+      <text id="1:703" name="#A1470E" x="680" y="295" width="61" height="17" />
+      <rounded-rectangle id="1:704" name="Nền" x="833" y="226" width="136" height="54" />
+      <text id="1:705" name="#B83D36" x="833" y="295" width="65" height="17" />
+    </frame>
+    <frame id="1:715" name="Kiểu chữ" x="45" y="370" width="458" height="411">
+      <rounded-rectangle id="1:707" name="Nền" x="45" y="370" width="458" height="411" />
+      <text id="1:708" name="Kiểu chữ Inter" x="68" y="393" width="136" height="24" />
+      <text id="1:709" name="Báo giá cần duyệt" x="68" y="453" width="242" height="34" />
+      <text id="1:710" name="Tiêu đề mục" x="68" y="514" width="119" height="24" />
+      <text id="1:711" name="Đơn giá cho 1 m² tôn" x="68" y="563" width="157" height="20" />
+      <text id="1:712" name="Ghi chú và thông tin bổ sung" x="68" y="606" width="190" height="17" />
+      <rounded-rectangle id="1:713" name="Đường phân cách" x="68" y="655" width="407" height="1" />
+      <text id="1:714" name="1.680.000 đ" x="68" y="690" width="178" height="37" />
+    </frame>
+    <frame id="1:733" name="Điều khiển" x="528" y="370" width="467" height="411">
+      <rounded-rectangle id="1:716" name="Nền" x="528" y="370" width="467" height="411" />
+      <text id="1:717" name="Thành phần" x="550" y="393" width="115" height="24" />
+      <frame id="1:718" name="Nút • Áp dụng" x="550" y="451" width="197" height="44">
+        <text id="1:719" name="Áp dụng" x="67.5" y="13" width="62" height="18" />
+      </frame>
+      <frame id="1:720" name="Nút • Hủy" x="762" y="451" width="206" height="44">
+        <text id="1:721" name="Hủy" x="88.5" y="13" width="29" height="18" />
+      </frame>
+      <text id="1:722" name="Số lượng" x="550" y="524" width="60" height="17" />
+      <frame id="1:723" name="Ô nhập • 210" x="550" y="550" width="418" height="46">
+        <text id="1:724" name="210" x="15" y="13" width="28" height="20" />
+        <text id="1:725" name="m²" x="384" y="14.5" width="19" height="17" />
+      </frame>
+      <frame id="1:726" name="Nhãn • Đạt ngưỡng" x="550" y="633" width="120" height="29">
+        <text id="1:727" name="Đạt ngưỡng" x="22.5" y="6.5" width="75" height="16" />
+      </frame>
+      <frame id="1:728" name="Nhãn • Cần duyệt" x="681" y="633" width="116" height="29">
+        <text id="1:729" name="Cần duyệt" x="25.5" y="6.5" width="65" height="16" />
+      </frame>
+      <frame id="1:730" name="Nhãn • Thiếu dữ liệu" x="808" y="633" width="132" height="29">
+        <text id="1:731" name="Thiếu dữ liệu" x="25" y="6.5" width="82" height="16" />
+      </frame>
+      <text id="1:732" name="Khoảng cách 8, 16, 24 và 32 px" x="550" y="709" width="222" height="18" />
+    </frame>
+  </frame>
+  <frame id="5:290" name="09  /  Kho vật tư" x="3280" y="1300" width="1440" height="980">
+    <frame id="5:291" name="Thanh điều hướng" x="0" y="0" width="232" height="980">
+      <rounded-rectangle id="5:292" name="Nền" x="0" y="0" width="232" height="980" />
+      <rounded-rectangle id="5:293" name="Nền" x="34.32000732421875" y="31" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="5:294" name="Nền" x="30.160003662109375" y="40.279998779296875" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="5:295" name="Nền" x="26" y="49.55999755859375" width="23.68000030517578" height="6.079999923706055" />
+      <text id="5:296" name="PanelCost" x="69" y="29" width="121" height="29" />
+      <text id="5:297" name="XƯỞNG VŨ ĐẠT" x="26" y="104" width="94" height="15" />
+      <frame id="5:298" name="Tổng quan" x="15" y="141" width="202" height="46">
+        <rounded-rectangle id="5:299" name="Nền" x="16" y="14" width="7" height="7" />
+        <rounded-rectangle id="5:300" name="Nền" x="27" y="14" width="7" height="7" />
+        <rounded-rectangle id="5:301" name="Nền" x="16" y="25" width="7" height="7" />
+        <rounded-rectangle id="5:302" name="Nền" x="27" y="25" width="7" height="7" />
+        <text id="5:303" name="Tổng quan" x="48" y="13" width="77" height="18" />
+      </frame>
+      <frame id="5:304" name="Báo giá" x="15" y="196" width="202" height="46">
+        <rounded-rectangle id="5:305" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="5:306" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="5:307" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="5:308" name="Nền" x="20" y="29" width="6" height="1" />
+        <text id="5:309" name="Báo giá" x="48" y="13" width="54" height="18" />
+      </frame>
+      <frame id="5:310" name="Bảng giá vật tư" x="15" y="251" width="202" height="46">
+        <rounded-rectangle id="5:311" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="5:312" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="5:313" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="5:314" name="Nền" x="20" y="29" width="6" height="1" />
+        <rounded-rectangle id="5:315" name="Nền" x="24" y="15" width="1" height="17" />
+        <text id="5:316" name="Bảng giá vật tư" x="48" y="13" width="109" height="18" />
+      </frame>
+      <frame id="5:317" name="Kho vật tư" x="15" y="306" width="202" height="46">
+        <rounded-rectangle id="5:318" name="Nền" x="16" y="17" width="18" height="15" />
+        <rounded-rectangle id="5:319" name="Nền" x="16" y="21" width="18" height="1" />
+        <rounded-rectangle id="5:320" name="Nền" x="23" y="24" width="5" height="2" />
+        <text id="5:321" name="Kho vật tư" x="48" y="13" width="75" height="18" />
+      </frame>
+      <frame id="5:322" name="Đối chiếu chi phí" x="15" y="361" width="202" height="46">
+        <rounded-rectangle id="5:323" name="Nền" x="16" y="25" width="4" height="7" />
+        <rounded-rectangle id="5:324" name="Nền" x="22" y="16" width="4" height="16" />
+        <rounded-rectangle id="5:325" name="Nền" x="28" y="21" width="4" height="11" />
+        <text id="5:326" name="Đối chiếu chi phí" x="48" y="13" width="120" height="18" />
+      </frame>
+      <rounded-rectangle id="5:327" name="Đường phân cách" x="25" y="875" width="180" height="1" />
+      <frame id="5:328" name="Nhãn • AV" x="25" y="898" width="40" height="40">
+        <text id="5:329" name="AV" x="10" y="11.5" width="20" height="17" />
+      </frame>
+      <text id="5:330" name="Anh Vũ" x="76" y="897" width="53" height="18" />
+      <text id="5:331" name="Quản lý" x="76" y="920" width="47" height="16" />
+    </frame>
+    <frame id="5:332" name="Thanh công cụ" x="232" y="0" width="1208" height="72">
+      <rounded-rectangle id="5:333" name="Nền" x="232" y="0" width="1208" height="72" />
+      <rounded-rectangle id="5:334" name="Đường phân cách" x="232" y="71" width="1208" height="1" />
+      <text id="5:335" name="Không gian làm việc" x="270" y="27" width="135" height="17" />
+      <text id="5:336" name="/" x="430" y="25" width="6" height="20" />
+      <text id="5:337" name="Kho vật tư" x="451" y="27" width="70" height="17" />
+      <frame id="5:338" name="Nhãn • Dữ liệu mẫu" x="1122" y="21" width="114" height="29">
+        <text id="5:339" name="Dữ liệu mẫu" x="19.5" y="6.5" width="75" height="16" />
+      </frame>
+      <text id="5:340" name="18/01/2027" x="1324" y="27" width="76" height="17" />
+    </frame>
+    <frame id="5:341" name="Tổng quan kho" x="272" y="209" width="1128" height="132">
+      <frame id="5:342" name="Vật tư trong kho" x="0" y="0" width="362" height="132">
+        <text id="5:343" name="Vật tư trong kho" x="23" y="19" width="116" height="18" />
+        <text id="5:344" name="5 mã vật tư" x="23" y="44" width="165" height="37" />
+        <text id="5:345" name="5 lô đang theo dõi" x="23" y="88" width="120" height="17" />
+      </frame>
+      <frame id="5:346" name="Dưới mức tối thiểu" x="383" y="0" width="362" height="132">
+        <text id="5:347" name="Dưới mức tối thiểu" x="23" y="19" width="132" height="18" />
+        <text id="5:348" name="1 mã cần nhập" x="23" y="44" width="208" height="37" />
+        <text id="5:349" name="Lõi PU còn có thể xuất 20 m²" x="23" y="88" width="193" height="17" />
+      </frame>
+      <frame id="5:350" name="Tôn 0,45 mm có thể xuất" x="766" y="0" width="362" height="132">
+        <text id="5:351" name="Tôn 0,45 mm có thể xuất" x="23" y="19" width="179" height="18" />
+        <text id="5:352" name="80 m²" x="23" y="44" width="88" height="37" />
+        <text id="5:353" name="Tồn 180 m², đã giữ 100 m²" x="23" y="88" width="174" height="17" />
+      </frame>
+    </frame>
+    <frame id="5:358" name="Tiêu đề" x="272" y="105" width="1128" height="69">
+      <text id="5:359" name="Kho vật tư" x="0" y="0" width="156" height="38" />
+      <text id="5:360" name="Theo dõi tồn kho theo lô và số lượng còn có thể xuất sau khi giữ " x="1" y="49" width="676" height="20" />
+      <frame id="5:361" name="Xem bảng giá vật tư" x="933" y="6" width="195" height="44">
+        <text id="5:362" name="Xem bảng giá vật tư" x="25" y="13" width="145" height="18" />
+      </frame>
+    </frame>
+    <frame id="5:364" name="Đối chiếu đơn hàng" x="272" y="855" width="1128" height="86">
+      <text id="5:365" name="PC-001   /   Kho lạnh An Phú" x="24" y="17" width="230" height="21" />
+      <text id="5:366" name="Đã xuất 225 m² tôn, nhận trả 5 m². Thực dùng 220 m², vượt định mứ" x="24" y="47" width="540" height="18" />
+      <frame id="5:367" name="Đối chiếu PC-001   ›" x="892" y="21" width="208" height="44">
+        <text id="5:368" name="Đối chiếu PC-001   ›" x="32" y="13" width="144" height="18" />
+      </frame>
+    </frame>
+    <frame id="5:444" name="Tồn kho theo lô" x="272" y="366" width="1128" height="463">
+      <frame id="5:445" name="Chuyển chế độ xem" x="1" y="1" width="1126" height="82">
+        <text id="5:446" name="Tồn kho theo lô" x="23" y="28" width="157" height="26" />
+        <frame id="5:447" name="Chế độ xem" x="829" y="21" width="274" height="40">
+          <frame id="5:448" name="Tồn kho" x="3" y="3" width="110" height="34">
+            <text id="5:449" name="Tồn kho" x="28" y="8.5" width="54" height="17" />
+          </frame>
+          <frame id="5:450" name="Nhật ký kho" x="117" y="3" width="154" height="34">
+            <text id="5:451" name="Nhật ký kho" x="36.5" y="8.5" width="81" height="17" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:452" name="Cột dữ liệu" x="1" y="83" width="1126" height="44">
+        <frame id="5:453" name="Mã vật tư" x="23" y="0" width="144" height="44">
+          <text id="5:454" name="Mã vật tư" x="0" y="13.5" width="64" height="17" />
+        </frame>
+        <frame id="5:455" name="Tên vật tư" x="167" y="0" width="212" height="44">
+          <text id="5:456" name="Tên vật tư" x="0" y="13.5" width="68" height="17" />
+        </frame>
+        <frame id="5:457" name="Mã lô" x="379" y="0" width="100" height="44">
+          <text id="5:458" name="Mã lô" x="0" y="13.5" width="37" height="17" />
+        </frame>
+        <frame id="5:459" name="Tồn kho" x="479" y="0" width="128" height="44">
+          <text id="5:460" name="Tồn kho" x="74" y="13.5" width="54" height="17" />
+        </frame>
+        <frame id="5:461" name="Đã giữ" x="607" y="0" width="132" height="44">
+          <text id="5:462" name="Đã giữ" x="88" y="13.5" width="44" height="17" />
+        </frame>
+        <frame id="5:463" name="Có thể xuất" x="739" y="0" width="174" height="44">
+          <text id="5:464" name="Có thể xuất" x="96" y="13.5" width="78" height="17" />
+        </frame>
+        <frame id="5:465" name="Trạng thái" x="913" y="0" width="190" height="44">
+          <text id="5:466" name="Trạng thái" x="61" y="13.5" width="68" height="17" />
+        </frame>
+      </frame>
+      <frame id="5:467" name="TON-045" x="1" y="127" width="1126" height="66">
+        <frame id="5:468" name="Mã vật tư" x="23" y="0" width="144" height="66">
+          <text id="5:469" name="TON-045" x="0" y="24" width="69" height="18" />
+        </frame>
+        <frame id="5:470" name="Tên vật tư" x="167" y="0" width="212" height="66">
+          <text id="5:471" name="Tôn 0,45 mm" x="0" y="24" width="93" height="18" />
+        </frame>
+        <frame id="5:472" name="Mã lô" x="379" y="0" width="100" height="66">
+          <text id="5:473" name="T-012" x="0" y="24" width="41" height="18" />
+        </frame>
+        <frame id="5:474" name="Tồn kho" x="479" y="0" width="128" height="66">
+          <text id="5:475" name="180 m²" x="78" y="24" width="50" height="18" />
+        </frame>
+        <frame id="5:476" name="Đã giữ" x="607" y="0" width="132" height="66">
+          <text id="5:477" name="100 m²" x="82" y="24" width="50" height="18" />
+        </frame>
+        <frame id="5:478" name="Có thể xuất" x="739" y="0" width="174" height="66">
+          <text id="5:479" name="80 m²" x="130" y="24" width="44" height="18" />
+        </frame>
+        <frame id="5:480" name="Trạng thái" x="913" y="0" width="190" height="66">
+          <frame id="5:481" name="Đủ hàng" x="39.5" y="18.5" width="111" height="29">
+            <text id="5:482" name="Đủ hàng" x="29" y="6.5" width="53" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:483" name="TON-050" x="1" y="193" width="1126" height="66">
+        <frame id="5:484" name="Mã vật tư" x="23" y="0.5" width="144" height="66">
+          <text id="5:485" name="TON-050" x="0" y="24" width="69" height="18" />
+        </frame>
+        <frame id="5:486" name="Tên vật tư" x="167" y="0.5" width="212" height="66">
+          <text id="5:487" name="Tôn 0,50 mm" x="0" y="24" width="93" height="18" />
+        </frame>
+        <frame id="5:488" name="Mã lô" x="379" y="0.5" width="100" height="66">
+          <text id="5:489" name="T-015" x="0" y="24" width="41" height="18" />
+        </frame>
+        <frame id="5:490" name="Tồn kho" x="479" y="0.5" width="128" height="66">
+          <text id="5:491" name="300 m²" x="76" y="24" width="52" height="18" />
+        </frame>
+        <frame id="5:492" name="Đã giữ" x="607" y="0.5" width="132" height="66">
+          <text id="5:493" name="100 m²" x="82" y="24" width="50" height="18" />
+        </frame>
+        <frame id="5:494" name="Có thể xuất" x="739" y="0.5" width="174" height="66">
+          <text id="5:495" name="200 m²" x="121" y="24" width="53" height="18" />
+        </frame>
+        <frame id="5:496" name="Trạng thái" x="913" y="0.5" width="190" height="66">
+          <frame id="5:497" name="Đủ hàng" x="39.5" y="18.5" width="111" height="29">
+            <text id="5:498" name="Đủ hàng" x="29" y="6.5" width="53" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:499" name="PU-100" x="1" y="259" width="1126" height="66">
+        <frame id="5:500" name="Mã vật tư" x="23" y="0.5" width="144" height="66">
+          <text id="5:501" name="PU-100" x="0" y="24" width="55" height="18" />
+        </frame>
+        <frame id="5:502" name="Tên vật tư" x="167" y="0.5" width="212" height="66">
+          <text id="5:503" name="Lõi PU 100 mm" x="0" y="24" width="107" height="18" />
+        </frame>
+        <frame id="5:504" name="Mã lô" x="379" y="0.5" width="100" height="66">
+          <text id="5:505" name="P-009" x="0" y="24" width="44" height="18" />
+        </frame>
+        <frame id="5:506" name="Tồn kho" x="479" y="0.5" width="128" height="66">
+          <text id="5:507" name="100 m²" x="78" y="24" width="50" height="18" />
+        </frame>
+        <frame id="5:508" name="Đã giữ" x="607" y="0.5" width="132" height="66">
+          <text id="5:509" name="80 m²" x="89" y="24" width="43" height="18" />
+        </frame>
+        <frame id="5:510" name="Có thể xuất" x="739" y="0.5" width="174" height="66">
+          <text id="5:511" name="20 m²" x="131" y="24" width="43" height="18" />
+        </frame>
+        <frame id="5:512" name="Trạng thái" x="913" y="0.5" width="190" height="66">
+          <frame id="5:513" name="Cần nhập" x="39.5" y="18.5" width="111" height="29">
+            <text id="5:514" name="Cần nhập" x="25.5" y="6.5" width="60" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:515" name="KEO-PU" x="1" y="325" width="1126" height="66">
+        <frame id="5:516" name="Mã vật tư" x="23" y="0.5" width="144" height="66">
+          <text id="5:517" name="KEO-PU" x="0" y="24" width="59" height="18" />
+        </frame>
+        <frame id="5:518" name="Tên vật tư" x="167" y="0.5" width="212" height="66">
+          <text id="5:519" name="Keo dán panel" x="0" y="24" width="101" height="18" />
+        </frame>
+        <frame id="5:520" name="Mã lô" x="379" y="0.5" width="100" height="66">
+          <text id="5:521" name="K-007" x="0" y="24" width="43" height="18" />
+        </frame>
+        <frame id="5:522" name="Tồn kho" x="479" y="0.5" width="128" height="66">
+          <text id="5:523" name="60 kg" x="88" y="24" width="40" height="18" />
+        </frame>
+        <frame id="5:524" name="Đã giữ" x="607" y="0.5" width="132" height="66">
+          <text id="5:525" name="10 kg" x="94" y="24" width="38" height="18" />
+        </frame>
+        <frame id="5:526" name="Có thể xuất" x="739" y="0.5" width="174" height="66">
+          <text id="5:527" name="50 kg" x="133" y="24" width="41" height="18" />
+        </frame>
+        <frame id="5:528" name="Trạng thái" x="913" y="0.5" width="190" height="66">
+          <frame id="5:529" name="Đủ hàng" x="39.5" y="18.5" width="111" height="29">
+            <text id="5:530" name="Đủ hàng" x="29" y="6.5" width="53" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:531" name="NEP-U" x="1" y="391" width="1126" height="66">
+        <frame id="5:532" name="Mã vật tư" x="23" y="0.5" width="144" height="66">
+          <text id="5:533" name="NEP-U" x="0" y="24" width="48" height="18" />
+        </frame>
+        <frame id="5:534" name="Tên vật tư" x="167" y="0.5" width="212" height="66">
+          <text id="5:535" name="Nẹp chữ U" x="0" y="24" width="76" height="18" />
+        </frame>
+        <frame id="5:536" name="Mã lô" x="379" y="0.5" width="100" height="66">
+          <text id="5:537" name="N-003" x="0" y="24" width="47" height="18" />
+        </frame>
+        <frame id="5:538" name="Tồn kho" x="479" y="0.5" width="128" height="66">
+          <text id="5:539" name="30 m" x="91" y="24" width="37" height="18" />
+        </frame>
+        <frame id="5:540" name="Đã giữ" x="607" y="0.5" width="132" height="66">
+          <text id="5:541" name="0 m" x="105" y="24" width="27" height="18" />
+        </frame>
+        <frame id="5:542" name="Có thể xuất" x="739" y="0.5" width="174" height="66">
+          <text id="5:543" name="30 m" x="137" y="24" width="37" height="18" />
+        </frame>
+        <frame id="5:544" name="Trạng thái" x="913" y="0.5" width="190" height="66">
+          <frame id="5:545" name="Đủ hàng" x="39.5" y="18.5" width="111" height="29">
+            <text id="5:546" name="Đủ hàng" x="29" y="6.5" width="53" height="16" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="5:370" name="09b  /  Kho vật tư • Nhật ký" x="3280" y="2440" width="1440" height="980">
+    <frame id="5:371" name="Thanh điều hướng" x="0" y="0" width="232" height="980">
+      <rounded-rectangle id="5:372" name="Nền" x="0" y="0" width="232" height="980" />
+      <rounded-rectangle id="5:373" name="Nền" x="34.32000732421875" y="31" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="5:374" name="Nền" x="30.160003662109375" y="40.279998779296875" width="23.68000030517578" height="6.079999923706055" />
+      <rounded-rectangle id="5:375" name="Nền" x="26" y="49.55999755859375" width="23.68000030517578" height="6.079999923706055" />
+      <text id="5:376" name="PanelCost" x="69" y="29" width="121" height="29" />
+      <text id="5:377" name="XƯỞNG VŨ ĐẠT" x="26" y="104" width="94" height="15" />
+      <frame id="5:378" name="Tổng quan" x="15" y="141" width="202" height="46">
+        <rounded-rectangle id="5:379" name="Nền" x="16" y="14" width="7" height="7" />
+        <rounded-rectangle id="5:380" name="Nền" x="27" y="14" width="7" height="7" />
+        <rounded-rectangle id="5:381" name="Nền" x="16" y="25" width="7" height="7" />
+        <rounded-rectangle id="5:382" name="Nền" x="27" y="25" width="7" height="7" />
+        <text id="5:383" name="Tổng quan" x="48" y="13" width="77" height="18" />
+      </frame>
+      <frame id="5:384" name="Báo giá" x="15" y="196" width="202" height="46">
+        <rounded-rectangle id="5:385" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="5:386" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="5:387" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="5:388" name="Nền" x="20" y="29" width="6" height="1" />
+        <text id="5:389" name="Báo giá" x="48" y="13" width="54" height="18" />
+      </frame>
+      <frame id="5:390" name="Bảng giá vật tư" x="15" y="251" width="202" height="46">
+        <rounded-rectangle id="5:391" name="Nền" x="16" y="14" width="17" height="19" />
+        <rounded-rectangle id="5:392" name="Nền" x="20" y="19" width="10" height="1" />
+        <rounded-rectangle id="5:393" name="Nền" x="20" y="24" width="10" height="1" />
+        <rounded-rectangle id="5:394" name="Nền" x="20" y="29" width="6" height="1" />
+        <rounded-rectangle id="5:395" name="Nền" x="24" y="15" width="1" height="17" />
+        <text id="5:396" name="Bảng giá vật tư" x="48" y="13" width="109" height="18" />
+      </frame>
+      <frame id="5:397" name="Kho vật tư" x="15" y="306" width="202" height="46">
+        <rounded-rectangle id="5:398" name="Nền" x="16" y="17" width="18" height="15" />
+        <rounded-rectangle id="5:399" name="Nền" x="16" y="21" width="18" height="1" />
+        <rounded-rectangle id="5:400" name="Nền" x="23" y="24" width="5" height="2" />
+        <text id="5:401" name="Kho vật tư" x="48" y="13" width="75" height="18" />
+      </frame>
+      <frame id="5:402" name="Đối chiếu chi phí" x="15" y="361" width="202" height="46">
+        <rounded-rectangle id="5:403" name="Nền" x="16" y="25" width="4" height="7" />
+        <rounded-rectangle id="5:404" name="Nền" x="22" y="16" width="4" height="16" />
+        <rounded-rectangle id="5:405" name="Nền" x="28" y="21" width="4" height="11" />
+        <text id="5:406" name="Đối chiếu chi phí" x="48" y="13" width="120" height="18" />
+      </frame>
+      <rounded-rectangle id="5:407" name="Đường phân cách" x="25" y="875" width="180" height="1" />
+      <frame id="5:408" name="Nhãn • AV" x="25" y="898" width="40" height="40">
+        <text id="5:409" name="AV" x="10" y="11.5" width="20" height="17" />
+      </frame>
+      <text id="5:410" name="Anh Vũ" x="76" y="897" width="53" height="18" />
+      <text id="5:411" name="Quản lý" x="76" y="920" width="47" height="16" />
+    </frame>
+    <frame id="5:412" name="Thanh công cụ" x="232" y="0" width="1208" height="72">
+      <rounded-rectangle id="5:413" name="Nền" x="232" y="0" width="1208" height="72" />
+      <rounded-rectangle id="5:414" name="Đường phân cách" x="232" y="71" width="1208" height="1" />
+      <text id="5:415" name="Không gian làm việc" x="270" y="27" width="135" height="17" />
+      <text id="5:416" name="/" x="430" y="25" width="6" height="20" />
+      <text id="5:417" name="Kho vật tư" x="451" y="27" width="70" height="17" />
+      <frame id="5:418" name="Nhãn • Dữ liệu mẫu" x="1122" y="21" width="114" height="29">
+        <text id="5:419" name="Dữ liệu mẫu" x="19.5" y="6.5" width="75" height="16" />
+      </frame>
+      <text id="5:420" name="18/01/2027" x="1324" y="27" width="76" height="17" />
+    </frame>
+    <frame id="5:421" name="Tổng quan kho" x="272" y="209" width="1128" height="132">
+      <frame id="5:422" name="Vật tư trong kho" x="0" y="0" width="362" height="132">
+        <text id="5:423" name="Vật tư trong kho" x="23" y="19" width="116" height="18" />
+        <text id="5:424" name="5 mã vật tư" x="23" y="44" width="165" height="37" />
+        <text id="5:425" name="5 lô đang theo dõi" x="23" y="88" width="120" height="17" />
+      </frame>
+      <frame id="5:426" name="Dưới mức tối thiểu" x="383" y="0" width="362" height="132">
+        <text id="5:427" name="Dưới mức tối thiểu" x="23" y="19" width="132" height="18" />
+        <text id="5:428" name="1 mã cần nhập" x="23" y="44" width="208" height="37" />
+        <text id="5:429" name="Lõi PU còn có thể xuất 20 m²" x="23" y="88" width="193" height="17" />
+      </frame>
+      <frame id="5:430" name="Tôn 0,45 mm có thể xuất" x="766" y="0" width="362" height="132">
+        <text id="5:431" name="Tôn 0,45 mm có thể xuất" x="23" y="19" width="179" height="18" />
+        <text id="5:432" name="80 m²" x="23" y="44" width="88" height="37" />
+        <text id="5:433" name="Tồn 180 m², đã giữ 100 m²" x="23" y="88" width="174" height="17" />
+      </frame>
+    </frame>
+    <frame id="5:434" name="Tiêu đề" x="272" y="105" width="1128" height="69">
+      <text id="5:435" name="Kho vật tư" x="0" y="0" width="156" height="38" />
+      <text id="5:436" name="Theo dõi tồn kho theo lô và số lượng còn có thể xuất sau khi giữ " x="1" y="49" width="676" height="20" />
+      <frame id="5:437" name="Xem bảng giá vật tư" x="933" y="6" width="195" height="44">
+        <text id="5:438" name="Xem bảng giá vật tư" x="25" y="13" width="145" height="18" />
+      </frame>
+    </frame>
+    <frame id="5:439" name="Đối chiếu đơn hàng" x="272" y="855" width="1128" height="86">
+      <text id="5:440" name="PC-001   /   Kho lạnh An Phú" x="24" y="17" width="230" height="21" />
+      <text id="5:441" name="Đã xuất 225 m² tôn, nhận trả 5 m². Thực dùng 220 m², vượt định mứ" x="24" y="47" width="540" height="18" />
+      <frame id="5:442" name="Đối chiếu PC-001   ›" x="892" y="21" width="208" height="44">
+        <text id="5:443" name="Đối chiếu PC-001   ›" x="32" y="13" width="144" height="18" />
+      </frame>
+    </frame>
+    <frame id="5:547" name="Nhật ký giao dịch" x="272" y="366" width="1128" height="463">
+      <frame id="5:548" name="Chuyển chế độ xem" x="1" y="1" width="1126" height="82">
+        <text id="5:549" name="Nhật ký ngày 18/01/2027" x="23" y="28" width="258" height="26" />
+        <frame id="5:550" name="Chế độ xem" x="829" y="21" width="274" height="40">
+          <frame id="5:551" name="Tồn kho" x="3" y="3" width="110" height="34">
+            <text id="5:552" name="Tồn kho" x="28" y="8.5" width="54" height="17" />
+          </frame>
+          <frame id="5:553" name="Nhật ký kho" x="117" y="3" width="154" height="34">
+            <text id="5:554" name="Nhật ký kho" x="36.5" y="8.5" width="81" height="17" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:555" name="Cột dữ liệu" x="1" y="83" width="1126" height="44">
+        <frame id="5:556" name="Giờ" x="23" y="0" width="120" height="44">
+          <text id="5:557" name="Giờ" x="0" y="13.5" width="23" height="17" />
+        </frame>
+        <frame id="5:558" name="Số phiếu" x="143" y="0" width="154" height="44">
+          <text id="5:559" name="Số phiếu" x="0" y="13.5" width="59" height="17" />
+        </frame>
+        <frame id="5:560" name="Mã vật tư" x="297" y="0" width="160" height="44">
+          <text id="5:561" name="Mã vật tư" x="0" y="13.5" width="64" height="17" />
+        </frame>
+        <frame id="5:562" name="Mã lô" x="457" y="0" width="110" height="44">
+          <text id="5:563" name="Mã lô" x="0" y="13.5" width="37" height="17" />
+        </frame>
+        <frame id="5:564" name="Tham chiếu" x="567" y="0" width="180" height="44">
+          <text id="5:565" name="Tham chiếu" x="0" y="13.5" width="78" height="17" />
+        </frame>
+        <frame id="5:566" name="Số lượng" x="747" y="0" width="176" height="44">
+          <text id="5:567" name="Số lượng" x="116" y="13.5" width="60" height="17" />
+        </frame>
+        <frame id="5:568" name="Nghiệp vụ" x="923" y="0" width="180" height="44">
+          <text id="5:569" name="Nghiệp vụ" x="56" y="13.5" width="68" height="17" />
+        </frame>
+      </frame>
+      <frame id="5:570" name="PT-004" x="1" y="127" width="1126" height="66">
+        <frame id="5:571" name="Giờ" x="23" y="0" width="120" height="66">
+          <text id="5:572" name="16:20" x="0" y="24" width="39" height="18" />
+        </frame>
+        <frame id="5:573" name="Số phiếu" x="143" y="0" width="154" height="66">
+          <text id="5:574" name="PT-004" x="0" y="24" width="56" height="18" />
+        </frame>
+        <frame id="5:575" name="Mã vật tư" x="297" y="0" width="160" height="66">
+          <text id="5:576" name="TON-045" x="0" y="24" width="67" height="18" />
+        </frame>
+        <frame id="5:577" name="Mã lô" x="457" y="0" width="110" height="66">
+          <text id="5:578" name="T-012" x="0" y="24" width="41" height="18" />
+        </frame>
+        <frame id="5:579" name="Tham chiếu" x="567" y="0" width="180" height="66">
+          <text id="5:580" name="PC-001" x="0" y="24" width="54" height="18" />
+        </frame>
+        <frame id="5:581" name="Số lượng" x="747" y="0" width="176" height="66">
+          <text id="5:582" name="+5 m²" x="132" y="24" width="44" height="18" />
+        </frame>
+        <frame id="5:583" name="Nghiệp vụ" x="923" y="0" width="180" height="66">
+          <frame id="5:584" name="Trả kho" x="34.5" y="18.5" width="111" height="29">
+            <text id="5:585" name="Trả kho" x="32" y="6.5" width="47" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:586" name="PX-032" x="1" y="193" width="1126" height="66">
+        <frame id="5:587" name="Giờ" x="23" y="0.5" width="120" height="66">
+          <text id="5:588" name="14:30" x="0" y="24" width="40" height="18" />
+        </frame>
+        <frame id="5:589" name="Số phiếu" x="143" y="0.5" width="154" height="66">
+          <text id="5:590" name="PX-032" x="0" y="24" width="56" height="18" />
+        </frame>
+        <frame id="5:591" name="Mã vật tư" x="297" y="0.5" width="160" height="66">
+          <text id="5:592" name="PU-100" x="0" y="24" width="54" height="18" />
+        </frame>
+        <frame id="5:593" name="Mã lô" x="457" y="0.5" width="110" height="66">
+          <text id="5:594" name="P-009" x="0" y="24" width="44" height="18" />
+        </frame>
+        <frame id="5:595" name="Tham chiếu" x="567" y="0.5" width="180" height="66">
+          <text id="5:596" name="PC-001" x="0" y="24" width="54" height="18" />
+        </frame>
+        <frame id="5:597" name="Số lượng" x="747" y="0.5" width="176" height="66">
+          <text id="5:598" name="−100 m²" x="115" y="24" width="61" height="18" />
+        </frame>
+        <frame id="5:599" name="Nghiệp vụ" x="923" y="0.5" width="180" height="66">
+          <frame id="5:600" name="Xuất kho" x="34.5" y="18.5" width="111" height="29">
+            <text id="5:601" name="Xuất kho" x="27.5" y="6.5" width="56" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:602" name="PX-031" x="1" y="259" width="1126" height="66">
+        <frame id="5:603" name="Giờ" x="23" y="0.5" width="120" height="66">
+          <text id="5:604" name="10:15" x="0" y="24" width="37" height="18" />
+        </frame>
+        <frame id="5:605" name="Số phiếu" x="143" y="0.5" width="154" height="66">
+          <text id="5:606" name="PX-031" x="0" y="24" width="54" height="18" />
+        </frame>
+        <frame id="5:607" name="Mã vật tư" x="297" y="0.5" width="160" height="66">
+          <text id="5:608" name="TON-045" x="0" y="24" width="67" height="18" />
+        </frame>
+        <frame id="5:609" name="Mã lô" x="457" y="0.5" width="110" height="66">
+          <text id="5:610" name="T-012" x="0" y="24" width="41" height="18" />
+        </frame>
+        <frame id="5:611" name="Tham chiếu" x="567" y="0.5" width="180" height="66">
+          <text id="5:612" name="PC-001" x="0" y="24" width="54" height="18" />
+        </frame>
+        <frame id="5:613" name="Số lượng" x="747" y="0.5" width="176" height="66">
+          <text id="5:614" name="−225 m²" x="114" y="24" width="62" height="18" />
+        </frame>
+        <frame id="5:615" name="Nghiệp vụ" x="923" y="0.5" width="180" height="66">
+          <frame id="5:616" name="Xuất kho" x="34.5" y="18.5" width="111" height="29">
+            <text id="5:617" name="Xuất kho" x="27.5" y="6.5" width="56" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:618" name="PN-019" x="1" y="325" width="1126" height="66">
+        <frame id="5:619" name="Giờ" x="23" y="0.5" width="120" height="66">
+          <text id="5:620" name="09:00" x="0" y="24" width="42" height="18" />
+        </frame>
+        <frame id="5:621" name="Số phiếu" x="143" y="0.5" width="154" height="66">
+          <text id="5:622" name="PN-019" x="0" y="24" width="55" height="18" />
+        </frame>
+        <frame id="5:623" name="Mã vật tư" x="297" y="0.5" width="160" height="66">
+          <text id="5:624" name="KEO-PU" x="0" y="24" width="58" height="18" />
+        </frame>
+        <frame id="5:625" name="Mã lô" x="457" y="0.5" width="110" height="66">
+          <text id="5:626" name="K-007" x="0" y="24" width="43" height="18" />
+        </frame>
+        <frame id="5:627" name="Tham chiếu" x="567" y="0.5" width="180" height="66">
+          <text id="5:628" name="Mua hàng" x="0" y="24" width="70" height="18" />
+        </frame>
+        <frame id="5:629" name="Số lượng" x="747" y="0.5" width="176" height="66">
+          <text id="5:630" name="+20 kg" x="125" y="24" width="51" height="18" />
+        </frame>
+        <frame id="5:631" name="Nghiệp vụ" x="923" y="0.5" width="180" height="66">
+          <frame id="5:632" name="Nhập kho" x="34.5" y="18.5" width="111" height="29">
+            <text id="5:633" name="Nhập kho" x="25.5" y="6.5" width="60" height="16" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="5:634" name="PN-018" x="1" y="391" width="1126" height="66">
+        <frame id="5:635" name="Giờ" x="23" y="0.5" width="120" height="66">
+          <text id="5:636" name="08:30" x="0" y="24" width="42" height="18" />
+        </frame>
+        <frame id="5:637" name="Số phiếu" x="143" y="0.5" width="154" height="66">
+          <text id="5:638" name="PN-018" x="0" y="24" width="55" height="18" />
+        </frame>
+        <frame id="5:639" name="Mã vật tư" x="297" y="0.5" width="160" height="66">
+          <text id="5:640" name="TON-050" x="0" y="24" width="67" height="18" />
+        </frame>
+        <frame id="5:641" name="Mã lô" x="457" y="0.5" width="110" height="66">
+          <text id="5:642" name="T-015" x="0" y="24" width="41" height="18" />
+        </frame>
+        <frame id="5:643" name="Tham chiếu" x="567" y="0.5" width="180" height="66">
+          <text id="5:644" name="Mua hàng" x="0" y="24" width="70" height="18" />
+        </frame>
+        <frame id="5:645" name="Số lượng" x="747" y="0.5" width="176" height="66">
+          <text id="5:646" name="+50 m²" x="122" y="24" width="54" height="18" />
+        </frame>
+        <frame id="5:647" name="Nghiệp vụ" x="923" y="0.5" width="180" height="66">
+          <frame id="5:648" name="Nhập kho" x="34.5" y="18.5" width="111" height="29">
+            <text id="5:649" name="Nhập kho" x="25.5" y="6.5" width="60" height="16" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</canvas>

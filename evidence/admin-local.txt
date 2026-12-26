@@ -1,0 +1,6 @@
+Local admin login, web proxy, staff directory: OK; 5 accounts, 12 grants
+Logged out, protected endpoint 401: OK
+panelcost c983ac0b614f accounts, quotes, versions, movements, approvals: (5, 5, 5, 0, 0)
+panelcost_before c983ac0b614f accounts, quotes, versions, movements, approvals: (5, 5, 5, 4, 1)
+panelcost_after c983ac0b614f accounts, quotes, versions, movements, approvals: (5, 5, 5, 5, 1)
+Compose config --quiet OK

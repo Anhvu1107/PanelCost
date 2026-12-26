@@ -1,0 +1,70 @@
+No new upgrade operations detected.
+33 files already formatted
+All checks passed!
+...........................................                              [100%]
+43 passed in 16.96s
+
+> typecheck
+> vue-tsc --noEmit
+
+
+> lint
+> eslint src
+
+
+> build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 48 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                              0.41 kB │ gzip:  0.29 kB
+dist/assets/inter-vietnamese-wght-normal-DKY3fCyw.woff2      9.33 kB
+dist/assets/inter-greek-ext-wght-normal-C3crNfvN.woff2      10.53 kB
+dist/assets/inter-cyrillic-wght-normal-D0yUc97B.woff2       18.08 kB
+dist/assets/inter-greek-wght-normal-BtSaepdR.woff2          18.31 kB
+dist/assets/inter-cyrillic-ext-wght-normal-BG0jYTdU.woff2   25.01 kB
+dist/assets/inter-latin-wght-normal-CPo4TwZS.woff2          46.63 kB
+dist/assets/inter-latin-ext-wght-normal-DZcvxkTI.woff2      81.77 kB
+dist/assets/inter-extra-wght-normal-CwWlnjR_.woff2         106.08 kB
+dist/assets/index-l1eq5Aef.css                              24.96 kB │ gzip:  7.35 kB
+dist/assets/index-LLqurNSp.js                              147.19 kB │ gzip: 53.06 kB
+✓ built in 1.63s
+Seed OK
+Seed OK
+
+  VITE v7.3.8  ready in 889 ms
+
+  ➜  Local:   http://127.0.0.1:5174/
+
+Running 8 tests using 1 worker
+
+(node:2820) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2820) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\flow.spec.ts:23:1 › 02 · báo giá từ API (1.6s)
+  ok 2 tests\flow.spec.ts:46:1 › 04 → 01 → 03 · giá vật tư và chốt một phần (2.0s)
+  ok 3 tests\flow.spec.ts:87:1 › 01 · lưu, mở lại và tạo phiên bản (1.6s)
+  ok 4 tests\flow.spec.ts:108:1 › 09 · xuất kho thật, 06 → 07 → 06, kiểm tra nhật ký 09b (2.9s)
+  ok 5 tests\flow.spec.ts:189:1 › 05 · đủ chứng từ, kiểm tra 5 liên kết kho Desktop (1.8s)
+  ok 6 tests\flow.spec.ts:212:1 › Tạo đơn 5 tấm → gửi → duyệt → xuất → trả → đối chiếu (3.8s)
+  ok 7 tests\flow.spec.ts:269:1 › 02 · bỏ phản hồi cũ và chặn gửi hai lần trên màn nhỏ (1.2s)
+  ok 8 tests\flow.spec.ts:313:1 › 02 · báo lỗi nhập liệu và thử lại sau khi mất mạng (1.1s)
+
+  8 passed (18.2s)
+API restart: PC-E2E v2 and PC-001 report present via authenticated HTTP
+01 PASS   PC-001 / giá gốc 
+02 PASS   PC-001 / giá tôn tăng 10% 
+03 PASS   Bằng ngưỡng 12% 
+04 PASS   Hiển thị 12% nhưng biên thực dưới 12% 
+05 PASS   Số tấm giảm một nửa 
+06 PASS   Dữ liệu sai / panels 
+07 PASS   Dữ liệu sai / length_mm 
+08 PASS   Dữ liệu sai / target_pct 
+09 PASS   Dữ liệu sai / sale_vnd 
+10 PASS   Dữ liệu sai / waste_pct 
+11 PASS   Dữ liệu sai / sheet_price_vnd_m2 
+11/11 ca đạt.

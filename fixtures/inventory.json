@@ -1,0 +1,116 @@
+{
+  "local_date": "2027-01-18",
+  "time_zone": "Asia/Ho_Chi_Minh",
+  "lots": [
+    {
+      "sku": "TON-045",
+      "name": "Tôn 0,45 mm",
+      "lot": "T-012",
+      "unit": "m2",
+      "opening": 400,
+      "reserved_for_other_orders": 100,
+      "min_available": 60,
+      "expected_on_hand": 180,
+      "expected_available": 80
+    },
+    {
+      "sku": "TON-050",
+      "name": "Tôn 0,50 mm",
+      "lot": "T-015",
+      "unit": "m2",
+      "opening": 250,
+      "reserved_for_other_orders": 100,
+      "min_available": 60,
+      "expected_on_hand": 300,
+      "expected_available": 200
+    },
+    {
+      "sku": "PU-100",
+      "name": "Lõi PU 100 mm",
+      "lot": "P-009",
+      "unit": "m2",
+      "opening": 200,
+      "reserved_for_other_orders": 80,
+      "min_available": 30,
+      "expected_on_hand": 100,
+      "expected_available": 20
+    },
+    {
+      "sku": "KEO-PU",
+      "name": "Keo dán panel",
+      "lot": "K-007",
+      "unit": "kg",
+      "opening": 40,
+      "reserved_for_other_orders": 10,
+      "min_available": 20,
+      "expected_on_hand": 60,
+      "expected_available": 50
+    },
+    {
+      "sku": "NEP-U",
+      "name": "Nẹp chữ U",
+      "lot": "N-003",
+      "unit": "m",
+      "opening": 30,
+      "reserved_for_other_orders": 0,
+      "min_available": 10,
+      "expected_on_hand": 30,
+      "expected_available": 30
+    }
+  ],
+  "movements": [
+    {
+      "time": "08:30",
+      "reference": "PN-018",
+      "lot": "T-015",
+      "type": "RECEIPT",
+      "quantity": 50,
+      "order": null
+    },
+    {
+      "time": "09:00",
+      "reference": "PN-019",
+      "lot": "K-007",
+      "type": "RECEIPT",
+      "quantity": 20,
+      "order": null
+    },
+    {
+      "time": "10:15",
+      "reference": "PX-031",
+      "lot": "T-012",
+      "type": "ISSUE",
+      "quantity": 225,
+      "order": "PC-001"
+    },
+    {
+      "time": "14:30",
+      "reference": "PX-032",
+      "lot": "P-009",
+      "type": "ISSUE",
+      "quantity": 100,
+      "order": "PC-001"
+    },
+    {
+      "time": "16:20",
+      "reference": "PT-004",
+      "lot": "T-012",
+      "type": "RETURN",
+      "quantity": 5,
+      "order": "PC-001"
+    }
+  ],
+  "expected_PC001": {
+    "estimated_m2": 210,
+    "issued_m2": 225,
+    "returned_m2": 5,
+    "actual_m2": 220,
+    "initial_direct_vnd": 25500000,
+    "actual_direct_vnd": 28060000,
+    "price_variance_vnd": 1680000,
+    "usage_variance_vnd": 880000,
+    "total_variance_vnd": 2560000,
+    "contribution_vnd": 1940000,
+    "margin_pct": "6.47"
+  }
+}

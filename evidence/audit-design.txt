@@ -1,0 +1,9 @@
+01 · Tổng quan | 1440x980 | 01.png | 01-tong-quan.png | images decoded, slider OK
+02 · Lập báo giá | 1440x980 | 02.png | 02-lap-bao-gia.png | images decoded, slider OK
+03 · Duyệt lại | 1440x980 | 03.png | 03-duyet-gia.png | images decoded, slider OK
+04 · Bảng giá | 1440x980 | 04.png | 04-bang-gia.png | images decoded, slider OK
+05 · Đối chiếu | 1440x980 | 05.png | 05-doi-chieu.png | images decoded, slider OK
+09 · Tồn kho | 1440x980 | 09.png | 09-kho-vat-tu.png | images decoded, slider OK
+09b · Nhật ký | 1440x980 | 09b.png | 09b-nhat-ky.png | images decoded, slider OK
+06 · Trả tôn | 390x844 | 06.png | 06-tra-ton.png | images decoded, slider OK
+07 · Xác nhận | 390x844 | 07.png | 07-xac-nhan.png | images decoded, slider OK

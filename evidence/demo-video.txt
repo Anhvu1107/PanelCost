@@ -1,0 +1,60 @@
+Seed OK
+Seed OK
+
+  VITE v7.3.8  ready in 830 ms
+
+  ➜  Local:   http://127.0.0.1:5177/
+Recording 1
+Recording 2
+Recording 3
+Recording 4
+Recording 5
+Recording 6
+Recording 7
+PT-004 requests 200 200 records 1 on hand 180
+Recording 8
+Recording 9
+Recording 10
+
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'evidence/PanelCost-PC001.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:01:30.00, start: 0.000000, bitrate: 642 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080, 640 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080, q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+[out#0/null @ 0000018c60d4adc0] video:932KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2250 fps=988 q=-0.0 Lsize=N/A time=00:01:30.00 bitrate=N/A speed=39.5x elapsed=0:00:02.27    
+
+s=0
+speed=39.3x
+progress=continue
+frame=2250
+fps=988.30
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=90000000
+out_time_ms=90000000
+out_time=00:01:30.000000
+dup_frames=0
+drop_frames=0
+speed=39.5x
+progress=end

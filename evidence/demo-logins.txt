@@ -1,0 +1,16 @@
+review HTTP proxy sales sales OK
+review HTTP proxy manager manager OK
+review HTTP proxy manager2 manager OK
+review HTTP proxy warehouse warehouse OK
+review HTTP proxy admin admin OK
+panelcost_before FastAPI + PostgreSQL sales sales OK
+panelcost_before FastAPI + PostgreSQL manager manager OK
+panelcost_before FastAPI + PostgreSQL manager2 manager OK
+panelcost_before FastAPI + PostgreSQL warehouse warehouse OK
+panelcost_before FastAPI + PostgreSQL admin admin OK
+panelcost_after FastAPI + PostgreSQL sales sales OK
+panelcost_after FastAPI + PostgreSQL manager manager OK
+panelcost_after FastAPI + PostgreSQL manager2 manager OK
+panelcost_after FastAPI + PostgreSQL warehouse warehouse OK
+panelcost_after FastAPI + PostgreSQL admin admin OK
+15/15 logins OK

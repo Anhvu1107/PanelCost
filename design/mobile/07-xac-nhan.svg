@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <g id="s07-g0" data-name="Nền">
+    <rect x="0" y="0" width="390" height="844" fill="#F4F7F9" rx="0"/>
+  </g>
+  <g id="s07-g1" data-name="Thanh ứng dụng">
+    <rect x="0" y="0" width="390" height="98" fill="#112F3F" rx="0"/>
+    <rect x="28.759999999999998" y="41" width="19.24" height="4.94" fill="#FFFFFF" rx="1.5"/>
+    <rect x="25.38" y="48.54" width="19.24" height="4.94" fill="#83E4C1" rx="1.5"/>
+    <rect x="22" y="56.08" width="19.24" height="4.94" fill="#FFFFFF" rx="1.5"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="20" font-weight="700" x="57" y="58.2" fill="#FFFFFF">PanelCost</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="14" font-weight="500" x="366" y="56.44" fill="#C8F2E7">Kho vật tư</text>
+  </g>
+  <g id="s07-g2" data-name="Xác nhận">
+    <rect x="149" y="143" width="92" height="92" fill="#E0F5ED" rx="46"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="44" font-weight="600" x="195" y="201.24" fill="#007862">✓</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="24" font-weight="700" x="195" y="288.04" fill="#122E40">Đã trả 5 m² về kho</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="15" font-weight="400" x="195" y="324.4" fill="#557183">Phiếu PT-004 đã ghi nhận một lần.</text>
+    <rect x="20" y="369" width="350" height="236" fill="#FFFFFF" rx="14" stroke="#E0E8EC" stroke-width="1"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" x="39" y="411.36" fill="#557183">Mã đơn</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="600" x="349" y="411.36" fill="#122E40">PC-001</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" x="39" y="457.36" fill="#557183">Vật tư</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="600" x="349" y="457.36" fill="#122E40">TON-045</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" x="39" y="503.36" fill="#557183">Lô vật tư</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="600" x="349" y="503.36" fill="#122E40">T-012</text>
+    <rect x="39" y="532" width="310" height="1" fill="#E0E8EC" rx="0"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="18" font-weight="400" x="39" y="571.28" fill="#557183">Thực dùng</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="18" font-weight="600" x="349" y="571.28" fill="#007862">220 m²</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="15" font-weight="400" x="195" y="659.4" fill="#557183">Quản lý có thể đối chiếu chi phí.</text>
+    <rect x="21" y="703" width="348" height="50" fill="#007862" rx="8"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="15" font-weight="600" x="195" y="732.4" fill="#FFFFFF">Quay lại phiếu trả</text>
+  </g>
+</svg>

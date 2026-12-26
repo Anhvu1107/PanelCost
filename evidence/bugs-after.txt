@@ -1,0 +1,31 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- E:\panelcost\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\panelcost
+plugins: anyio-4.16.0
+collecting ... collected 22 items
+
+backend/tests/test_regressions.py::test_blank_order_returns_validation_error PASSED [  4%]
+backend/tests/test_regressions.py::test_numeric_confirmation_does_not_replace_consent PASSED [  9%]
+backend/tests/test_regressions.py::test_price_preview_loses_validity_if_prior_price_changes PASSED [ 13%]
+backend/tests/test_regressions.py::test_malformed_price_and_day_are_not_silently_accepted PASSED [ 18%]
+backend/tests/test_regressions.py::test_stale_order_does_not_select_an_unrelated_job PASSED [ 22%]
+backend/tests/test_regressions.py::test_multiple_effective_dates_in_one_file PASSED [ 27%]
+backend/tests/test_stock.py::test_replay_and_units PASSED                [ 31%]
+backend/tests/test_stock.py::test_after_and_retry PASSED                 [ 36%]
+backend/tests/test_stock.py::test_approval_no_movement PASSED            [ 40%]
+backend/tests/test_stock.py::test_oversell_two_connections PASSED        [ 45%]
+backend/tests/test_stock.py::test_return_over_net_wrong_order_and_reserved PASSED [ 50%]
+backend/tests/test_prices.py::test_import[csv] PASSED                    [ 54%]
+backend/tests/test_prices.py::test_import[xlsx] PASSED                   [ 59%]
+backend/tests/test_prices.py::test_conflict PASSED                       [ 63%]
+backend/tests/test_prices.py::test_impact PASSED                         [ 68%]
+backend/tests/test_prices.py::test_unknown_and_future PASSED             [ 72%]
+backend/tests/test_prices.py::test_price_collision_between_preview_and_confirm PASSED [ 77%]
+backend/tests/test_prices.py::test_reject_ambiguous_columns_and_missing_price PASSED [ 81%]
+backend/tests/test_reconcile.py::test_breakdown PASSED                   [ 86%]
+backend/tests/test_reconcile.py::test_fixture_after PASSED               [ 90%]
+backend/tests/test_reconcile.py::test_missing_or_stale PASSED            [ 95%]
+backend/tests/test_reconcile.py::test_separate_scenario PASSED           [100%]
+
+============================= 22 passed in 8.29s ==============================

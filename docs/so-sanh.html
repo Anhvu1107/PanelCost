@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PanelCost · Đối chiếu giao diện</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122e40;background:#f4f7f9;font:16px/1.5 "Segoe UI",sans-serif}
+header{padding:20px 4vw;background:#112f3f;color:white;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+h1{font-size:21px;margin:0}select,button{font:inherit;border:1px solid #cbd8de;border-radius:8px;padding:8px 13px;background:white;color:#112f3f;cursor:pointer}
+header span{color:#83e4c1;margin-left:auto}.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:20px auto;width:min(94%,1000px)}
+input{flex:1;min-width:130px;accent-color:#007862}p{text-align:center;color:#557183;margin:12px}
+figure{margin:0 auto 24px;position:relative;max-width:96vw;outline:1px solid #cbd8de;touch-action:pan-y;cursor:ew-resize}
+img{display:block;width:100%;user-select:none;pointer-events:none}#reference{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+i{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:#00bb92}
+strong{color:#007862}
+</style>
+<header><h1>PanelCost · Đối chiếu giao diện</h1><select aria-label="Chọn màn hình" id="screens"></select><span id="size"></span></header>
+<div class="tools"><button id="design">Chỉ xem thiết kế</button><input aria-label="Vị trí phân cách" id="slider" type="range" min="0" max="100" value="50"><button id="app">Chỉ xem ứng dụng</button></div>
+<p><strong>Trái</strong> là bản xuất từ thư mục design. <strong>Phải</strong> là ảnh chạy Playwright. Kéo đường xanh để so sánh.</p>
+<figure style="--split:50%"><img id="actual" alt="Kết quả Chromium"><img id="reference" alt="Thiết kế"><i></i></figure>
+<script>
+const choices=[['01','Tổng quan','01-tong-quan'],['02','Lập báo giá','02-lap-bao-gia'],['03','Duyệt lại','03-duyet-gia'],['04','Bảng giá','04-bang-gia'],['05','Đối chiếu','05-doi-chieu'],['09','Tồn kho','09-kho-vat-tu'],['09b','Nhật ký','09b-nhat-ky'],['06','Trả tôn','06-tra-ton'],['07','Xác nhận','07-xac-nhan']]
+const el=id=>document.getElementById(id)
+const picker=el('screens'),figure=document.querySelector('figure'),slider=el('slider')
+choices.forEach(([code,title],index)=>picker.add(new Option(code+' · '+title,index)))
+function split(value){slider.value=value;figure.style.setProperty('--split',slider.value+'%');figure.querySelector('i').hidden=['0','100'].includes(slider.value)}
+function change(){
+ const [code,,name]=choices[picker.selectedIndex],mobile=['06','07'].includes(code)
+ figure.style.width=mobile?'390px':'1440px'
+ el('reference').src='../design/'+(mobile?'mobile/':'desktop/')+name+'.png'
+ el('actual').src='../evidence/'+code+'.png'
+ el('actual').onload=()=>el('size').textContent=el('actual').naturalWidth+' × '+el('actual').naturalHeight+' px'
+ split(50)
+}
+function drag(event){const box=figure.getBoundingClientRect();split(Math.round(100*(event.clientX-box.left)/box.width))}
+picker.onchange=change;slider.oninput=()=>split(slider.value);el('design').onclick=()=>split(100);el('app').onclick=()=>split(0)
+figure.onpointerdown=e=>{figure.setPointerCapture(e.pointerId);drag(e)}
+figure.onpointermove=e=>{if(figure.hasPointerCapture(e.pointerId))drag(e)}
+change()
+</script></html>

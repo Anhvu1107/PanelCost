@@ -1,0 +1,12 @@
+pg_ctl: server is running (PID: 16396)
+E:/panelcost/.local/node_modules/@embedded-postgres/windows-x64/native/bin/postgres.exe "-D" "E:/panelcost/.local/data" "-p" "55432" "-h" "127.0.0.1"
+PanelCost demo panelcost_before
+panelcost_before ready
+panelcost_test ready
+Seed OK
+pg_ctl: server is running (PID: 16396)
+E:/panelcost/.local/node_modules/@embedded-postgres/windows-x64/native/bin/postgres.exe "-D" "E:/panelcost/.local/data" "-p" "55432" "-h" "127.0.0.1"
+PanelCost demo panelcost_after
+panelcost_after ready
+panelcost_test ready
+Seed OK

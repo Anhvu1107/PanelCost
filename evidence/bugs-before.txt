@@ -1,0 +1,33 @@
+FFFF.                                                                    [100%]
+================================== FAILURES ===================================
+__________________ test_blank_order_returns_validation_error __________________
+backend\tests\test_regressions.py:26: in test_blank_order_returns_validation_error
+    assert response.status_code == 422
+E   assert 500 == 422
+E    +  where 500 = <Response [500 Internal Server Error]>.status_code
+_____________ test_numeric_confirmation_does_not_replace_consent ______________
+backend\tests\test_regressions.py:44: in test_numeric_confirmation_does_not_replace_consent
+    assert client.post(url, json=body).status_code == 422
+E   AssertionError: assert 200 == 422
+E    +  where 200 = <Response [200 OK]>.status_code
+E    +    where <Response [200 OK]> = post('/api/v1/orders/PC-001/reconciliation', json={'revision': 2, 'reference': 'HD-2', 'actual_price': 88000, 'movement_ids': [3, 4, 5], ...})
+E    +      where post = <starlette.testclient.TestClient object at 0x0000025D7EB07B60>.post
+__________ test_price_preview_loses_validity_if_prior_price_changes ___________
+backend\tests\test_regressions.py:54: in test_price_preview_loses_validity_if_prior_price_changes
+    assert confirm(client, batch).status_code == 409
+E   AssertionError: assert 200 == 409
+E    +  where 200 = <Response [200 OK]>.status_code
+E    +    where <Response [200 OK]> = confirm(<starlette.testclient.TestClient object at 0x0000025D00074980>, {'id': 1, 'name': 'test.csv', 'rows': [{'line': 2, 'sku': 'TON-045', 'unit': 'm2', 'price': '88000', ...}, {'line': 3,...: 'TON-050', 'unit': 'm2', 'price': '95000', ...}, {'line': 5, 'sku': 'TON-060', 'unit': 'kg', 'price': '24000', ...}]})
+___________ test_malformed_price_and_day_are_not_silently_accepted ____________
+backend\tests\test_regressions.py:64: in test_malformed_price_and_day_are_not_silently_accepted
+    assert [r["status"] for r in batch["rows"]] == ["invalid", "invalid"]
+E   AssertionError: assert ['valid', 'valid'] == ['invalid', 'invalid']
+E     
+E     At index 0 diff: 'valid' != 'invalid'
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED backend/tests/test_regressions.py::test_blank_order_returns_validation_error
+FAILED backend/tests/test_regressions.py::test_numeric_confirmation_does_not_replace_consent
+FAILED backend/tests/test_regressions.py::test_price_preview_loses_validity_if_prior_price_changes
+FAILED backend/tests/test_regressions.py::test_malformed_price_and_day_are_not_silently_accepted
+4 failed, 1 passed in 5.10s

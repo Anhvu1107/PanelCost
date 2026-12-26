@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- E:\panelcost\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\panelcost
+plugins: anyio-4.16.0
+collecting ... collected 8 items
+
+backend/tests/test_regressions.py::test_blank_order_returns_validation_error PASSED [ 12%]
+backend/tests/test_regressions.py::test_numeric_confirmation_does_not_replace_consent PASSED [ 25%]
+backend/tests/test_regressions.py::test_price_preview_loses_validity_if_prior_price_changes PASSED [ 37%]
+backend/tests/test_regressions.py::test_malformed_price_and_day_are_not_silently_accepted PASSED [ 50%]
+backend/tests/test_regressions.py::test_stale_order_does_not_select_an_unrelated_job PASSED [ 62%]
+backend/tests/test_regressions.py::test_multiple_effective_dates_in_one_file PASSED [ 75%]
+backend/tests/test_regressions.py::test_issue_rollback_after_both_writes PASSED [ 87%]
+backend/tests/test_regressions.py::test_reconciliation_summary_respects_stock_grant PASSED [100%]
+
+============================== 8 passed in 3.76s ==============================

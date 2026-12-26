@@ -1,0 +1,66 @@
+{
+  "as_of": "2027-01-18",
+  "currency": "VND",
+  "material": "TON-045",
+  "price_before": 80000,
+  "price_after": 88000,
+  "threshold_pct": "12.00",
+  "quotes": [
+    {
+      "code": "PC-001",
+      "project": "Kho lạnh An Phú",
+      "sale_vnd": 30000000,
+      "initial_direct_vnd": 25500000,
+      "sheet_m2": 210,
+      "locked_m2": 0,
+      "expected_delta_vnd": 1680000,
+      "expected_review": true
+    },
+    {
+      "code": "PC-002",
+      "project": "Kho mát Bình An",
+      "sale_vnd": 20000000,
+      "initial_direct_vnd": 17200000,
+      "sheet_m2": 80,
+      "locked_m2": 0,
+      "expected_delta_vnd": 640000,
+      "expected_review": true
+    },
+    {
+      "code": "PC-003",
+      "project": "Kho số 3",
+      "sale_vnd": 25000000,
+      "initial_direct_vnd": 21000000,
+      "sheet_m2": 100,
+      "locked_m2": 0,
+      "expected_delta_vnd": 800000,
+      "expected_review": false
+    },
+    {
+      "code": "PC-004",
+      "project": "Xưởng Minh Tâm",
+      "sale_vnd": 40000000,
+      "initial_direct_vnd": 32800000,
+      "sheet_m2": 150,
+      "locked_m2": 0,
+      "expected_delta_vnd": 1200000,
+      "expected_review": false
+    },
+    {
+      "code": "PC-005",
+      "project": "Kho lạnh Tân Bình",
+      "sale_vnd": 16000000,
+      "initial_direct_vnd": 13600000,
+      "sheet_m2": 100,
+      "locked_m2": 100,
+      "expected_delta_vnd": 0,
+      "expected_review": false
+    }
+  ],
+  "alternative_PC001": {
+    "locked_m2": 100,
+    "expected_delta_vnd": 880000,
+    "expected_margin_pct": "12.07",
+    "expected_review": false
+  }
+}

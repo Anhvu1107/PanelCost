@@ -1,0 +1,56 @@
+Found 11 errors (11 fixed, 0 remaining).
+7 files reformatted, 24 files left unchanged
+All checks passed!
+.......................................                                  [100%]
+39 passed in 16.84s
+
+> typecheck
+> vue-tsc --noEmit
+
+
+> lint
+> eslint src
+
+
+> build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 48 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                              0.37 kB │ gzip:  0.28 kB
+dist/assets/inter-vietnamese-wght-normal-DKY3fCyw.woff2      9.33 kB
+dist/assets/inter-greek-ext-wght-normal-C3crNfvN.woff2      10.53 kB
+dist/assets/inter-cyrillic-wght-normal-D0yUc97B.woff2       18.08 kB
+dist/assets/inter-greek-wght-normal-BtSaepdR.woff2          18.31 kB
+dist/assets/inter-cyrillic-ext-wght-normal-BG0jYTdU.woff2   25.01 kB
+dist/assets/inter-latin-wght-normal-CPo4TwZS.woff2          46.63 kB
+dist/assets/inter-latin-ext-wght-normal-DZcvxkTI.woff2      81.77 kB
+dist/assets/inter-extra-wght-normal-CwWlnjR_.woff2         106.08 kB
+dist/assets/index-B8-ZsiSa.css                              23.53 kB │ gzip:  7.00 kB
+dist/assets/index-scamHqQz.js                              145.91 kB │ gzip: 52.66 kB
+✓ built in 1.67s
+Seed OK
+Seed OK
+
+  VITE v7.3.8  ready in 1002 ms
+
+  ➜  Local:   http://127.0.0.1:5174/
+
+Running 6 tests using 1 worker
+
+(node:19620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:19620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\flow.spec.ts:23:1 › 02 · báo giá từ API (1.4s)
+  ok 2 tests\flow.spec.ts:52:1 › 04 → 01 → 03 · giá vật tư và chốt một phần (2.0s)
+  ok 3 tests\flow.spec.ts:93:1 › 01 · lưu, mở lại và tạo phiên bản (1.6s)
+  ok 4 tests\flow.spec.ts:112:1 › 09 · xuất kho thật, 06 → 07 → 06, kiểm tra nhật ký 09b (3.1s)
+  ok 5 tests\flow.spec.ts:193:1 › 05 · đủ chứng từ, kiểm tra 5 liên kết kho Desktop (1.8s)
+  ok 6 tests\flow.spec.ts:216:1 › Tạo đơn 5 tấm → gửi → duyệt → xuất → trả → đối chiếu (3.2s)
+
+  6 passed (15.5s)
+API restart: PC-E2E v2 present

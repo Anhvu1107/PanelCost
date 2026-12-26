@@ -1,0 +1,27 @@
+.venv/
+.local/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.log
+
+PanelCost-ban-giao.zip
+
+# Local tracker may hold workshop observations.
+PanelCost-TienDo.xlsx
+~$*.xlsx
+
+# Local input bundles and presentation originals
+/PanelCost-Codex-6-Giai-Doan.zip
+/PanelCost-Frontend.sketch
+/PanelCost-Preview-v2.html
+/PanelCost*.pptx

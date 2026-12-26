@@ -1,0 +1,12 @@
+01 PASS   PC-001 / giá gốc 
+02 PASS   PC-001 / giá tôn tăng 10% 
+03 PASS   Bằng ngưỡng 12% 
+04 PASS   Hiển thị 12% nhưng biên thực dưới 12% 
+05 PASS   Số tấm giảm một nửa 
+06 PASS   Dữ liệu sai / panels 
+07 PASS   Dữ liệu sai / length_mm 
+08 PASS   Dữ liệu sai / target_pct 
+09 PASS   Dữ liệu sai / sale_vnd 
+10 PASS   Dữ liệu sai / waste_pct 
+11 PASS   Dữ liệu sai / sheet_price_vnd_m2 
+11/11 ca đạt.

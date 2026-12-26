@@ -1,0 +1,542 @@
+[
+  {
+    "code": "01",
+    "title": "Tổng quan báo giá",
+    "width": 1440,
+    "height": 980,
+    "route": "/bao-gia",
+    "figma_id": "1:24",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-24",
+    "png": "design/desktop/01-tong-quan.png",
+    "svg": "design/desktop/01-tong-quan.svg",
+    "png_origin": "figma_export",
+    "links": [
+      {
+        "x": 15,
+        "y": 196,
+        "w": 202,
+        "h": 46,
+        "label": "Báo giá",
+        "to": "02"
+      },
+      {
+        "x": 15,
+        "y": 251,
+        "w": 202,
+        "h": 46,
+        "label": "Bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 15,
+        "y": 306,
+        "w": 202,
+        "h": 46,
+        "label": "Kho vật tư",
+        "to": "09"
+      },
+      {
+        "x": 15,
+        "y": 361,
+        "w": 202,
+        "h": 46,
+        "label": "Đối chiếu chi phí",
+        "to": "05"
+      },
+      {
+        "x": 1205,
+        "y": 111,
+        "w": 195,
+        "h": 44,
+        "label": "+   Tạo báo giá",
+        "to": "02"
+      },
+      {
+        "x": 273,
+        "y": 492,
+        "w": 1126,
+        "h": 66,
+        "label": "Xem PC-001",
+        "to": "03"
+      },
+      {
+        "x": 1192,
+        "y": 875,
+        "w": 180,
+        "h": 44,
+        "label": "Xem PC-001   ›",
+        "to": "03"
+      }
+    ]
+  },
+  {
+    "code": "02",
+    "title": "Lập báo giá",
+    "width": 1440,
+    "height": 980,
+    "route": "/bao-gia/tao",
+    "figma_id": "1:25",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-25",
+    "png": "design/desktop/02-lap-bao-gia.png",
+    "svg": "design/desktop/02-lap-bao-gia.svg",
+    "png_origin": "figma_export",
+    "links": [
+      {
+        "x": 15,
+        "y": 141,
+        "w": 202,
+        "h": 46,
+        "label": "Tổng quan",
+        "to": "01"
+      },
+      {
+        "x": 15,
+        "y": 251,
+        "w": 202,
+        "h": 46,
+        "label": "Bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 15,
+        "y": 306,
+        "w": 202,
+        "h": 46,
+        "label": "Kho vật tư",
+        "to": "09"
+      },
+      {
+        "x": 15,
+        "y": 361,
+        "w": 202,
+        "h": 46,
+        "label": "Đối chiếu chi phí",
+        "to": "05"
+      },
+      {
+        "x": 1205,
+        "y": 111,
+        "w": 195,
+        "h": 44,
+        "label": "Lưu và xem tác động",
+        "to": "03"
+      }
+    ]
+  },
+  {
+    "code": "03",
+    "title": "Duyệt lại PC-001",
+    "width": 1440,
+    "height": 980,
+    "route": "/bao-gia/PC-001/duyet",
+    "figma_id": "1:26",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-26",
+    "png": "design/desktop/03-duyet-gia.png",
+    "svg": "design/desktop/03-duyet-gia.svg",
+    "png_origin": "figma_export",
+    "links": [
+      {
+        "x": 15,
+        "y": 141,
+        "w": 202,
+        "h": 46,
+        "label": "Tổng quan",
+        "to": "01"
+      },
+      {
+        "x": 15,
+        "y": 196,
+        "w": 202,
+        "h": 46,
+        "label": "Báo giá",
+        "to": "02"
+      },
+      {
+        "x": 15,
+        "y": 251,
+        "w": 202,
+        "h": 46,
+        "label": "Bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 15,
+        "y": 306,
+        "w": 202,
+        "h": 46,
+        "label": "Kho vật tư",
+        "to": "09"
+      },
+      {
+        "x": 15,
+        "y": 361,
+        "w": 202,
+        "h": 46,
+        "label": "Đối chiếu chi phí",
+        "to": "05"
+      },
+      {
+        "x": 1205,
+        "y": 111,
+        "w": 195,
+        "h": 44,
+        "label": "Về tổng quan",
+        "to": "01"
+      },
+      {
+        "x": 1011,
+        "y": 805,
+        "w": 363,
+        "h": 44,
+        "label": "Duyệt giữ giá và chuyển kho",
+        "to": "09"
+      },
+      {
+        "x": 1011,
+        "y": 862,
+        "w": 363,
+        "h": 44,
+        "label": "Sửa báo giá",
+        "to": "02"
+      }
+    ]
+  },
+  {
+    "code": "04",
+    "title": "Nhập bảng giá",
+    "width": 1440,
+    "height": 980,
+    "route": "/vat-tu/nhap-gia",
+    "figma_id": "1:27",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-27",
+    "png": "design/desktop/04-bang-gia.png",
+    "svg": "design/desktop/04-bang-gia.svg",
+    "png_origin": "render_from_design_source",
+    "links": [
+      {
+        "x": 15,
+        "y": 141,
+        "w": 202,
+        "h": 46,
+        "label": "Tổng quan",
+        "to": "01"
+      },
+      {
+        "x": 15,
+        "y": 196,
+        "w": 202,
+        "h": 46,
+        "label": "Báo giá",
+        "to": "02"
+      },
+      {
+        "x": 15,
+        "y": 306,
+        "w": 202,
+        "h": 46,
+        "label": "Kho vật tư",
+        "to": "09"
+      },
+      {
+        "x": 15,
+        "y": 361,
+        "w": 202,
+        "h": 46,
+        "label": "Đối chiếu chi phí",
+        "to": "05"
+      },
+      {
+        "x": 1205,
+        "y": 111,
+        "w": 195,
+        "h": 44,
+        "label": "Xem đơn bị ảnh hưởng",
+        "to": "01"
+      },
+      {
+        "x": 1094,
+        "y": 836,
+        "w": 279,
+        "h": 44,
+        "label": "Áp dụng 2 dòng hợp lệ",
+        "to": "01"
+      }
+    ]
+  },
+  {
+    "code": "05",
+    "title": "Đối chiếu chi phí",
+    "width": 1440,
+    "height": 980,
+    "route": "/don-hang/PC-001/doi-chieu",
+    "figma_id": "1:28",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-28",
+    "png": "design/desktop/05-doi-chieu.png",
+    "svg": "design/desktop/05-doi-chieu.svg",
+    "png_origin": "render_from_design_source",
+    "links": [
+      {
+        "x": 15,
+        "y": 141,
+        "w": 202,
+        "h": 46,
+        "label": "Tổng quan",
+        "to": "01"
+      },
+      {
+        "x": 15,
+        "y": 196,
+        "w": 202,
+        "h": 46,
+        "label": "Báo giá",
+        "to": "02"
+      },
+      {
+        "x": 15,
+        "y": 251,
+        "w": 202,
+        "h": 46,
+        "label": "Bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 15,
+        "y": 306,
+        "w": 202,
+        "h": 46,
+        "label": "Kho vật tư",
+        "to": "09"
+      },
+      {
+        "x": 1205,
+        "y": 111,
+        "w": 195,
+        "h": 44,
+        "label": "Về tổng quan",
+        "to": "01"
+      }
+    ]
+  },
+  {
+    "code": "09",
+    "title": "Kho vật tư",
+    "width": 1440,
+    "height": 980,
+    "route": "/kho/ton-kho",
+    "figma_id": "5:290",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=5-290",
+    "png": "design/desktop/09-kho-vat-tu.png",
+    "svg": "design/desktop/09-kho-vat-tu.svg",
+    "png_origin": "figma_export",
+    "links": [
+      {
+        "x": 15,
+        "y": 141,
+        "w": 202,
+        "h": 46,
+        "label": "Tổng quan",
+        "to": "01"
+      },
+      {
+        "x": 15,
+        "y": 196,
+        "w": 202,
+        "h": 46,
+        "label": "Báo giá",
+        "to": "02"
+      },
+      {
+        "x": 15,
+        "y": 251,
+        "w": 202,
+        "h": 46,
+        "label": "Bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 15,
+        "y": 361,
+        "w": 202,
+        "h": 46,
+        "label": "Đối chiếu chi phí",
+        "to": "05"
+      },
+      {
+        "x": 1205,
+        "y": 111,
+        "w": 195,
+        "h": 44,
+        "label": "Xem bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 1164,
+        "y": 876,
+        "w": 208,
+        "h": 44,
+        "label": "Đối chiếu PC-001",
+        "to": "05"
+      },
+      {
+        "x": 1219,
+        "y": 391,
+        "w": 154,
+        "h": 34,
+        "label": "Nhật ký kho",
+        "to": "09b"
+      }
+    ]
+  },
+  {
+    "code": "09b",
+    "title": "Nhật ký kho",
+    "width": 1440,
+    "height": 980,
+    "route": "/kho/nhat-ky",
+    "figma_id": "5:370",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=5-370",
+    "png": "design/desktop/09b-nhat-ky.png",
+    "svg": "design/desktop/09b-nhat-ky.svg",
+    "png_origin": "render_from_design_source",
+    "links": [
+      {
+        "x": 15,
+        "y": 141,
+        "w": 202,
+        "h": 46,
+        "label": "Tổng quan",
+        "to": "01"
+      },
+      {
+        "x": 15,
+        "y": 196,
+        "w": 202,
+        "h": 46,
+        "label": "Báo giá",
+        "to": "02"
+      },
+      {
+        "x": 15,
+        "y": 251,
+        "w": 202,
+        "h": 46,
+        "label": "Bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 15,
+        "y": 306,
+        "w": 202,
+        "h": 46,
+        "label": "Kho vật tư",
+        "to": "09"
+      },
+      {
+        "x": 15,
+        "y": 361,
+        "w": 202,
+        "h": 46,
+        "label": "Đối chiếu chi phí",
+        "to": "05"
+      },
+      {
+        "x": 1205,
+        "y": 111,
+        "w": 195,
+        "h": 44,
+        "label": "Xem bảng giá vật tư",
+        "to": "04"
+      },
+      {
+        "x": 1164,
+        "y": 876,
+        "w": 208,
+        "h": 44,
+        "label": "Đối chiếu PC-001",
+        "to": "05"
+      },
+      {
+        "x": 1105,
+        "y": 391,
+        "w": 110,
+        "h": 34,
+        "label": "Tồn kho",
+        "to": "09"
+      }
+    ]
+  },
+  {
+    "code": "06",
+    "title": "Phiếu trả tôn",
+    "width": 390,
+    "height": 844,
+    "route": "/m/kho/tra/PC-001",
+    "figma_id": "1:29",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-29",
+    "png": "design/mobile/06-tra-ton.png",
+    "svg": "design/mobile/06-tra-ton.svg",
+    "png_origin": "render_from_design_source",
+    "links": [
+      {
+        "x": 21,
+        "y": 728,
+        "w": 348,
+        "h": 54,
+        "label": "Xác nhận trả 5 m²",
+        "to": "07"
+      }
+    ]
+  },
+  {
+    "code": "07",
+    "title": "Xác nhận trả tôn",
+    "width": 390,
+    "height": 844,
+    "route": "/m/kho/phieu/PT-004",
+    "figma_id": "1:30",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-30",
+    "png": "design/mobile/07-xac-nhan.png",
+    "svg": "design/mobile/07-xac-nhan.svg",
+    "png_origin": "render_from_design_source",
+    "links": [
+      {
+        "x": 21,
+        "y": 703,
+        "w": 348,
+        "h": 50,
+        "label": "Quay lại phiếu trả",
+        "to": "06"
+      }
+    ]
+  },
+  {
+    "code": "08",
+    "title": "Thư viện giao diện",
+    "width": 1040,
+    "height": 844,
+    "route": null,
+    "figma_id": "1:31",
+    "figma": "https://www.figma.com/design/HmUK3XSbqjoZZf1iZ1I8cu/PanelCost?node-id=1-31",
+    "png": "design/styles/08-thu-vien.png",
+    "svg": "design/styles/08-thu-vien.svg",
+    "png_origin": "render_from_design_source",
+    "links": [
+      {
+        "x": 550,
+        "y": 451,
+        "w": 197,
+        "h": 44,
+        "label": "Áp dụng",
+        "to": "01"
+      },
+      {
+        "x": 762,
+        "y": 451,
+        "w": 206,
+        "h": 44,
+        "label": "Hủy",
+        "to": "01"
+      }
+    ]
+  }
+]

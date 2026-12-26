@@ -1,0 +1,26 @@
+Extracted handover ZIP. Docker Compose with fresh .env and independent admin/demo passwords. Temporary test ports on loopback and empty PostgreSQL on tmpfs.
+NAME                             STATUS                    PORTS
+panelcost-zip-e14b42ca77-api-1   Up 6 seconds (healthy)    127.0.0.1:18000->8000/tcp
+panelcost-zip-e14b42ca77-db-1    Up 10 seconds (healthy)   5432/tcp
+panelcost-zip-e14b42ca77-web-1   Up Less than a second     127.0.0.1:15173->5173/tcp
+Unlisted web origin 15174 denied: HTTP 403
+API 18000 health OK. Web 15173 with auto-configured WEB_ORIGINS.
+200 /api/v1/auth/session
+200 /api/v1/auth/login
+PASS admin /quan-tri/nhan-vien 
+200 /api/v1/admin/users
+200 /api/v1/auth/session
+200 /api/v1/auth/login
+200 /api/v1/quotes/preview
+200 /api/v1/prices/preview
+200 /api/v1/prices/1/confirm
+200 /api/v1/quotes
+200 /api/v1/quotes/PC-001
+200 /api/v1/quotes/PC-001/approvals
+PASS manager /bao-gia/tao PC-001 quote, CSV import, review filter, price recommendation
+200 /api/v1/auth/session
+200 /api/v1/auth/login
+200 /api/v1/stock
+PASS warehouse /kho/ton-kho 
+
+PASS from fresh ZIP with Docker and Chromium.

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+  <g id="s06-g0" data-name="Nền">
+    <rect x="0" y="0" width="390" height="844" fill="#F4F7F9" rx="0"/>
+  </g>
+  <g id="s06-g1" data-name="Thanh ứng dụng">
+    <rect x="0" y="0" width="390" height="98" fill="#112F3F" rx="0"/>
+    <rect x="28.759999999999998" y="41" width="19.24" height="4.94" fill="#FFFFFF" rx="1.5"/>
+    <rect x="25.38" y="48.54" width="19.24" height="4.94" fill="#83E4C1" rx="1.5"/>
+    <rect x="22" y="56.08" width="19.24" height="4.94" fill="#FFFFFF" rx="1.5"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="20" font-weight="700" x="57" y="58.2" fill="#FFFFFF">PanelCost</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="14" font-weight="500" x="366" y="56.44" fill="#C8F2E7">Kho vật tư</text>
+  </g>
+  <g id="s06-g2" data-name="Phiếu kho">
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="25" font-weight="700" x="21" y="149" fill="#122E40">Trả tôn về kho</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="15" font-weight="500" x="21" y="181.4" fill="#557183">PC-001  /  Kho lạnh An Phú</text>
+    <rect x="20" y="212" width="350" height="164" fill="#FFFFFF" rx="14" stroke="#E0E8EC" stroke-width="1"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="18" font-weight="650" x="39" y="248.28" fill="#122E40">Tôn 0,45 mm</text>
+    <rect x="246" y="230" width="103" height="29" fill="#E3EFF9" rx="14"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="13" font-weight="600" x="297.5" y="248.48" fill="#27638D">Lô T-012</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" x="39" y="301.36" fill="#557183">Đã xuất cho đơn</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="600" x="349" y="301.36" fill="#122E40">225 m²</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" x="39" y="345.36" fill="#557183">Định mức</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="600" x="349" y="345.36" fill="#122E40">210 m²</text>
+  </g>
+  <g id="s06-g3" data-name="Nhập số lượng">
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="14" font-weight="500" x="21" y="420.44" fill="#557183">Số lượng trả lại</text>
+    <rect x="21" y="433" width="348" height="53" fill="#FFFFFF" rx="7" stroke="#CBD8DE" stroke-width="1"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="500" x="35" y="461.36" fill="#122E40">5</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="end" font-size="14" font-weight="500" x="355" y="459.44" fill="#557183">m²</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="14" font-weight="500" x="21" y="526.44" fill="#557183">Ghi chú</text>
+    <rect x="21" y="539" width="348" height="53" fill="#FFFFFF" rx="7" stroke="#CBD8DE" stroke-width="1"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="500" x="35" y="567.36" fill="#122E40">Tôn dư còn sử dụng được</text>
+    <rect x="21" y="622" width="348" height="74" fill="#E0F5ED" rx="10"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="14" font-weight="500" x="38" y="648.44" fill="#007862">Thực dùng sau khi trả</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="start" font-size="20" font-weight="700" x="38" y="677.2" fill="#007862">220 m²</text>
+    <rect x="21" y="728" width="348" height="54" fill="#007862" rx="8"/>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="15" font-weight="600" x="195" y="759.4" fill="#FFFFFF">Xác nhận trả 5 m²</text>
+    <text font-family="Inter, Arial, sans-serif" text-anchor="middle" font-size="14" font-weight="500" x="195" y="815.44" fill="#557183">Phiếu PT-004</text>
+  </g>
+</svg>

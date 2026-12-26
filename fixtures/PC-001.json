@@ -1,0 +1,231 @@
+{
+  "endpoint": "/api/v1/quotes/preview",
+  "cases": [
+    {
+      "name": "PC-001 / giá gốc",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected": {
+        "area_m2": "100.00",
+        "sheet_m2": "210.00",
+        "sheet_cost_vnd": "16800000",
+        "core_cost_vnd": "6500000",
+        "direct_cost_vnd": "25500000",
+        "contribution_vnd": "4500000",
+        "margin_pct": "15.00",
+        "requires_review": false,
+        "min_sale_vnd": "28978000"
+      }
+    },
+    {
+      "name": "PC-001 / giá tôn tăng 10%",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "88000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected": {
+        "area_m2": "100.00",
+        "sheet_m2": "210.00",
+        "sheet_cost_vnd": "18480000",
+        "core_cost_vnd": "6500000",
+        "direct_cost_vnd": "27180000",
+        "contribution_vnd": "2820000",
+        "margin_pct": "9.40",
+        "requires_review": true,
+        "min_sale_vnd": "30887000"
+      }
+    },
+    {
+      "name": "Bằng ngưỡng 12%",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "2400000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected": {
+        "area_m2": "100.00",
+        "sheet_m2": "210.00",
+        "sheet_cost_vnd": "16800000",
+        "core_cost_vnd": "6500000",
+        "direct_cost_vnd": "26400000",
+        "contribution_vnd": "3600000",
+        "margin_pct": "12.00",
+        "requires_review": false,
+        "min_sale_vnd": "30000000"
+      }
+    },
+    {
+      "name": "Hiển thị 12% nhưng biên thực dưới 12%",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "2400001",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected": {
+        "area_m2": "100.00",
+        "sheet_m2": "210.00",
+        "sheet_cost_vnd": "16800000",
+        "core_cost_vnd": "6500000",
+        "direct_cost_vnd": "26400001",
+        "contribution_vnd": "3599999",
+        "margin_pct": "12.00",
+        "requires_review": true,
+        "min_sale_vnd": "30001000"
+      }
+    },
+    {
+      "name": "Số tấm giảm một nửa",
+      "request": {
+        "panels": 25,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected": {
+        "area_m2": "50.00",
+        "sheet_m2": "105.00",
+        "sheet_cost_vnd": "8400000",
+        "core_cost_vnd": "3250000",
+        "direct_cost_vnd": "13850000",
+        "contribution_vnd": "16150000",
+        "margin_pct": "53.83",
+        "requires_review": false,
+        "min_sale_vnd": "15739000"
+      }
+    },
+    {
+      "name": "Dữ liệu sai / panels",
+      "request": {
+        "panels": 0,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected_status": 422
+    },
+    {
+      "name": "Dữ liệu sai / length_mm",
+      "request": {
+        "panels": 50,
+        "length_mm": -1,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected_status": 422
+    },
+    {
+      "name": "Dữ liệu sai / target_pct",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "100"
+      },
+      "expected_status": 422
+    },
+    {
+      "name": "Dữ liệu sai / sale_vnd",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "0",
+        "target_pct": "12.00"
+      },
+      "expected_status": 422
+    },
+    {
+      "name": "Dữ liệu sai / waste_pct",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "-1",
+        "sheet_price_vnd_m2": "80000",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected_status": 422
+    },
+    {
+      "name": "Dữ liệu sai / sheet_price_vnd_m2",
+      "request": {
+        "panels": 50,
+        "length_mm": 2000,
+        "width_mm": 1000,
+        "waste_pct": "5.00",
+        "sheet_price_vnd_m2": "-1",
+        "core_price_vnd_m2": "65000",
+        "glue_vnd": "700000",
+        "labor_vnd": "1500000",
+        "sale_vnd": "30000000",
+        "target_pct": "12.00"
+      },
+      "expected_status": 422
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+Server 29.10.2, OS linux
+Docker Compose version v5.8.1
+
+docker compose -p panelcost-audit-27 up --build -d --wait --wait-timeout 180
+ Image panelcost-audit-27-web Built 
+ Container panelcost-audit-27-db-1 Running 
+ Container panelcost-audit-27-api-1 Recreate 
+ Container panelcost-audit-27-api-1 Recreated 
+ Container panelcost-audit-27-web-1 Recreate 
+ Container panelcost-audit-27-web-1 Recreated 
+ Container panelcost-audit-27-db-1 Waiting 
+ Container panelcost-audit-27-db-1 Healthy 
+ Container panelcost-audit-27-api-1 Starting 
+ Container panelcost-audit-27-api-1 Started 
+ Container panelcost-audit-27-api-1 Waiting 
+ Container panelcost-audit-27-api-1 Healthy 
+ Container panelcost-audit-27-web-1 Starting 
+ Container panelcost-audit-27-web-1 Started 
+ Container panelcost-audit-27-api-1 Waiting 
+ Container panelcost-audit-27-web-1 Waiting 
+ Container panelcost-audit-27-db-1 Waiting 
+ Container panelcost-audit-27-web-1 Healthy 
+ Container panelcost-audit-27-db-1 Healthy 
+ Container panelcost-audit-27-api-1 Healthy 
+Before down. Cluster ID | quotes | users | Alembic version
+NAME                       STATUS                   PORTS
+panelcost-audit-27-api-1   Up 7 seconds (healthy)   127.0.0.1:8000->8000/tcp
+panelcost-audit-27-db-1    Up 4 minutes (healthy)   5432/tcp
+panelcost-audit-27-web-1   Up 1 second              127.0.0.1:5173->5173/tcp
+Web 5173 -> FastAPI /api/v1/auth/session OK (anonymous)
+01 PASS   PC-001 / giá gốc 
+02 PASS   PC-001 / giá tôn tăng 10% 
+03 PASS   Bằng ngưỡng 12% 
+04 PASS   Hiển thị 12% nhưng biên thực dưới 12% 
+05 PASS   Số tấm giảm một nửa 
+06 PASS   Dữ liệu sai / panels 
+07 PASS   Dữ liệu sai / length_mm 
+08 PASS   Dữ liệu sai / target_pct 
+09 PASS   Dữ liệu sai / sale_vnd 
+10 PASS   Dữ liệu sai / waste_pct 
+11 PASS   Dữ liệu sai / sheet_price_vnd_m2 
+11/11 ca đạt.
+7723733483649343526|5|5|c983ac0b614f
+Container panelcost-audit-27-web-1 Stopping 
+ Container panelcost-audit-27-web-1 Stopped 
+ Container panelcost-audit-27-web-1 Removing 
+ Container panelcost-audit-27-web-1 Removed 
+ Container panelcost-audit-27-api-1 Stopping 
+ Container panelcost-audit-27-api-1 Stopped 
+ Container panelcost-audit-27-api-1 Removing 
+ Container panelcost-audit-27-api-1 Removed 
+ Container panelcost-audit-27-db-1 Stopping 
+ Container panelcost-audit-27-db-1 Stopped 
+ Container panelcost-audit-27-db-1 Removing 
+ Container panelcost-audit-27-db-1 Removed 
+ Network panelcost-audit-27_default Removing 
+ Network panelcost-audit-27_default Removed
+Network panelcost-audit-27_default Creating 
+ Network panelcost-audit-27_default Created 
+ Container panelcost-audit-27-db-1 Creating 
+ Container panelcost-audit-27-db-1 Created 
+ Container panelcost-audit-27-api-1 Creating 
+ Container panelcost-audit-27-api-1 Created 
+ Container panelcost-audit-27-web-1 Creating 
+ Container panelcost-audit-27-web-1 Created 
+ Container panelcost-audit-27-db-1 Starting 
+ Container panelcost-audit-27-db-1 Started 
+ Container panelcost-audit-27-db-1 Waiting 
+ Container panelcost-audit-27-db-1 Healthy 
+ Container panelcost-audit-27-api-1 Starting 
+ Container panelcost-audit-27-api-1 Started 
+ Container panelcost-audit-27-api-1 Waiting 
+ Container panelcost-audit-27-api-1 Healthy 
+ Container panelcost-audit-27-web-1 Starting 
+ Container panelcost-audit-27-web-1 Started 
+ Container panelcost-audit-27-web-1 Waiting 
+ Container panelcost-audit-27-db-1 Waiting 
+ Container panelcost-audit-27-api-1 Waiting 
+ Container panelcost-audit-27-db-1 Healthy 
+ Container panelcost-audit-27-web-1 Healthy 
+ Container panelcost-audit-27-api-1 Healthy
+After up. Cluster ID | quotes | users | Alembic version
+NAME                       STATUS                    PORTS
+panelcost-audit-27-api-1   Up 6 seconds (healthy)    127.0.0.1:8000->8000/tcp
+panelcost-audit-27-db-1    Up 10 seconds (healthy)   5432/tcp
+panelcost-audit-27-web-1   Up Less than a second     127.0.0.1:5173->5173/tcp
+Web 5173 -> FastAPI /api/v1/auth/session OK (anonymous)
+01 PASS   PC-001 / giá gốc 
+02 PASS   PC-001 / giá tôn tăng 10% 
+03 PASS   Bằng ngưỡng 12% 
+04 PASS   Hiển thị 12% nhưng biên thực dưới 12% 
+05 PASS   Số tấm giảm một nửa 
+06 PASS   Dữ liệu sai / panels 
+07 PASS   Dữ liệu sai / length_mm 
+08 PASS   Dữ liệu sai / target_pct 
+09 PASS   Dữ liệu sai / sale_vnd 
+10 PASS   Dữ liệu sai / waste_pct 
+11 PASS   Dữ liệu sai / sheet_price_vnd_m2 
+11/11 ca đạt.
+7723733483649343526|5|5|c983ac0b614f
+PASS: same cluster, counts and revision after down/up.

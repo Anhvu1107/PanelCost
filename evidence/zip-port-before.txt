@@ -1,0 +1,47 @@
+Extracted handover ZIP. Docker Compose with fresh .env and independent admin/demo passwords. Temporary test ports on loopback and empty PostgreSQL on tmpfs.
+NAME                             STATUS                    PORTS
+panelcost-zip-871c58e548-api-1   Up 6 seconds (healthy)    127.0.0.1:58891->8000/tcp
+panelcost-zip-871c58e548-db-1    Up 10 seconds (healthy)   5432/tcp
+panelcost-zip-871c58e548-web-1   Up Less than a second     127.0.0.1:58900->5173/tcp
+
+.call(target, ...args);
+                       ^
+
+A [Error]: expect(locator).toBeVisible() failed
+
+Locator: getByRole('button', { name: /Tạo tài khoản/ })
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "to.be.visible" with timeout 5000ms
+  - waiting for getByRole('button', { name: /Tạo tài khoản/ })
+
+    at Proxy.<anonymous> (E:\panelcost\frontend\node_modules\playwright\lib\matchers\expect.js:224:24)
+    at file:///E:/panelcost/.local/zip-browser.mjs:13:63 {
+  matcherResult: {
+    message: 'expect(locator).toBeVisible() failed\n' +
+      '\n' +
+      "Locator: getByRole('button', { name: /Tạo tài khoản/ })\n" +
+      'Expected: visible\n' +
+      'Timeout: 5000ms\n' +
+      'Error: element(s) not found\n' +
+      '\n' +
+      'Call log:\n' +
+      '  - Expect "to.be.visible" with timeout 5000ms\n' +
+      "  - waiting for getByRole('button', { name: /Tạo tài khoản/ })\n",
+    pass: false,
+    actual: undefined,
+    name: 'toBeVisible',
+    expected: 'visible',
+    log: [
+      '  - Expect "to.be.visible" with timeout 5000ms',
+      "  - waiting for getByRole('button', { name: /Tạo tài khoản/ })"
+    ],
+    timeout: 5000
+  }
+}
+
+Node.js v24.18.0
+

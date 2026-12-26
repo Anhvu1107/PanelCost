@@ -1,0 +1,33 @@
+/* PanelCost • Giá trị tham chiếu từ thiết kế, chuyển sang theme của ứng dụng nếu cần. */
+:root {
+  --pc-font: 'Inter', Arial, sans-serif;
+  --pc-sidebar: #112f3f;
+  --pc-sidebar-active: #205364;
+  --pc-accent: #83e4c1;
+  --pc-ink: #122e40;
+  --pc-secondary: #557183;
+  --pc-surface: #ffffff;
+  --pc-page: #f4f7f9;
+  --pc-line: #e0e8ec;
+  --pc-control: #cbd8de;
+  --pc-primary: #007862;
+  --pc-positive-bg: #e0f5ed;
+  --pc-warning: #a1470e;
+  --pc-warning-bg: #fff1db;
+  --pc-negative: #b83d36;
+  --pc-negative-bg: #fde9e7;
+  --pc-info: #27638d;
+  --pc-info-bg: #e3eff9;
+  --pc-space-1: 8px;
+  --pc-space-2: 16px;
+  --pc-space-3: 24px;
+  --pc-space-4: 32px;
+  --pc-radius-button: 8px;
+  --pc-radius-card: 14px;
+  --pc-nav-width: 232px;
+  --pc-toolbar-height: 72px;
+  --pc-page-padding: 40px;
+  --pc-font-label: 14px;
+  --pc-font-body: 16px;
+  --pc-font-title: 31px;
+}

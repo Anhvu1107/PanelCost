@@ -1,0 +1,18 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______________ test_reconciliation_summary_respects_stock_grant _______________
+backend\tests\test_regressions.py:134: in test_reconciliation_summary_respects_stock_grant
+    assert set(item) == {"reference","kind","quantity","lot","sku","unit"}
+E   AssertionError: assert {'available',... 'order', ...} == {'kind', 'lot...'sku', 'unit'}
+E     
+E     Extra items in the left set:
+E     'available'
+E     'used'
+E     'note'
+E     'on_hand'
+E     'order'...
+E     
+E     ...Full output truncated, use '-vv' to show
+=========================== short test summary info ===========================
+FAILED backend/tests/test_regressions.py::test_reconciliation_summary_respects_stock_grant
+1 failed, 7 deselected in 5.41s

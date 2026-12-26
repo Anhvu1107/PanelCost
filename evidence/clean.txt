@@ -1,0 +1,73 @@
+Using CPython 3.12.14 interpreter at: E:\panelcost\.venv\Scripts\python.exe
+Creating virtual environment at: .venv
+Activate with: .venv\Scripts\activate
+Resolved 41 packages in 20ms
+Installed 41 packages in 3.55s
+ + alembic==1.20.1
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + argon2-cffi==25.1.0
+ + argon2-cffi-bindings==26.2.0
+ + cffi==2.1.1
+ + click==8.5.1
+ + colorama==0.4.6
+ + defusedxml==0.7.1
+ + et-xmlfile==2.0.0
+ + fastapi==0.168.5
+ + greenlet==3.5.6
+ + h11==0.16.0
+ + httpcore2==2.18.2
+ + httpx2==2.18.2
+ + idna==3.22
+ + iniconfig==2.3.1
+ + mako==1.4.3
+ + markupsafe==3.0.4
+ + openpyxl==3.1.5
+ + opentelemetry-api==1.46.2
+ + packaging==26.4
+ + pluggy==1.7.0
+ + psycopg==3.3.11
+ + psycopg-binary==3.3.11
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.1
+ + pytest==9.2.0
+ + python-dotenv==1.2.5
+ + python-multipart==0.0.37
+ + ruff==0.17.8
+ + sqlalchemy==2.0.59
+ + starlette==1.11.2
+ + truststore==0.10.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + uvicorn==0.58.0
+npm warn deprecated eslint@9.39.5: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 188 packages, and audited 195 packages in 8s
+
+51 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn allow-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn allow-scripts
+npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+Clean Python + node_modules installed
+Seed OK
+Seed OK
+
+  VITE v7.3.8  ready in 1167 ms
+
+  ➜  Local:   http://127.0.0.1:5176/
+INFO:     Started server process [7364]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8012 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65065 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65071 - "POST /api/v1/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65074 - "GET /api/v1/orders/PC-001/reconciliation HTTP/1.1" 200 OK
+Clean start, migrations, repeated seed, Vite proxy, login and reconciliation OK

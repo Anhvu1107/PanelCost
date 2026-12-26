@@ -1,0 +1,46 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: panel
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required}
+      POSTGRES_DB: panelcost
+    volumes: [paneldata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U panel -d panelcost"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg://panel:${POSTGRES_PASSWORD}@db/panelcost
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?required}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:?required}
+      APP_ENV: development
+      WEB_ORIGINS: "http://127.0.0.1:${PANELCOST_WEB_PORT:-5173},http://localhost:${PANELCOST_WEB_PORT:-5173}"
+      ALLOW_SHARED_DEMO_PASSWORD: ${ALLOW_SHARED_DEMO_PASSWORD:-0}
+      DEMO_DATE: ${DEMO_DATE:-2027-01-18}
+      SCENARIO: ${SCENARIO:-review}
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh","-c","alembic upgrade head && python -m backend.seed && exec uvicorn backend.main:app --host 0.0.0.0"]
+    ports: ["127.0.0.1:${PANELCOST_API_PORT:-8000}:8000"]
+    healthcheck:
+      test: ["CMD","python","-c","from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  web:
+    build: frontend
+    ports: ["127.0.0.1:${PANELCOST_WEB_PORT:-5173}:5173"]
+    environment:
+      API_PROXY: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  paneldata:

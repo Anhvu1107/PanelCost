@@ -1,0 +1,74 @@
+name: PanelCost
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      APP_ENV: development
+      DEMO_DATE: "2027-01-18"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Create local test configuration
+        run: |
+          password=$(openssl rand -hex 24)
+          demo=$(openssl rand -hex 24)
+          admin=$(openssl rand -hex 24)
+          echo "::add-mask::$admin"
+          echo "ADMIN_PASSWORD=$admin" >> "$GITHUB_ENV"
+          echo "::add-mask::$password"
+          echo "::add-mask::$demo"
+          echo "POSTGRES_PASSWORD=$password" >> "$GITHUB_ENV"
+          echo "DEMO_PASSWORD=$demo" >> "$GITHUB_ENV"
+          echo "DATABASE_URL=postgresql+psycopg://panel:$password@127.0.0.1:55432/panelcost" >> "$GITHUB_ENV"
+          echo "TEST_DATABASE_URL=postgresql+psycopg://panel:$password@127.0.0.1:55432/panelcost_test" >> "$GITHUB_ENV"
+      - name: Install
+        run: |
+          python -m pip install -r backend/requirements.txt
+          npm --prefix frontend ci
+          cd frontend
+          npx playwright install --with-deps chromium --only-shell
+      - name: PostgreSQL
+        run: |
+          docker run -d --name paneldb -e POSTGRES_USER=panel -e POSTGRES_PASSWORD -p 127.0.0.1:55432:5432 postgres:17
+          for i in {1..30}; do docker exec paneldb pg_isready -U panel -h 127.0.0.1 && break || sleep 1; done
+          python scripts/databases.py
+          alembic upgrade head
+          alembic check
+      - name: Backend
+        run: |
+          ruff check backend scripts
+          ruff format --check backend scripts
+          python -m pytest -q
+      - name: Vue
+        working-directory: frontend
+        run: |
+          npm run lint
+          npm run typecheck
+          npm run build
+      - name: Chromium and PostgreSQL
+        run: python scripts/browser.py
+      - name: Compose smoke test
+        run: |
+          docker compose config --quiet
+          docker compose up --build --wait --wait-timeout 180
+          python scripts/check_authenticated.py
+          curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:5173/api/v1/auth/session
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chromium
+          path: evidence/*.png
