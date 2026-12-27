@@ -2,7 +2,7 @@
 
 Ngày kiểm tra tại máy **27/12/2026**. Dữ liệu minh họa dùng ngày nghiệp vụ **18/01/2027**. Đã đọc sáu sheet của PanelCost-TienDo.xlsx. Bản nguồn ghi 30 việc “Chưa làm”, 15 ca “Chưa thử” và chưa có cặp đo tại xưởng. Tổng quan và Lịch tuần phản ánh các ô đó. Giữ nguyên bảng tính và lịch dự kiến. Báo cáo này ghi riêng kết quả đã kiểm chứng, không thay cho tự đánh giá ở sheet Kỹ năng.
 
-**25/30 việc có đủ bằng chứng.** Hai việc đã thực hiện tại máy và còn điều kiện kiểm chứng bên ngoài. Ba việc cần sự tham gia và dữ liệu được phép từ xưởng. [Tất cả 15 ca Excel](../evidence/T01-T15.txt) đều đạt trên PostgreSQL thử riêng.
+**26/30 việc có đủ bằng chứng.** Việc 27 còn cần một người khác tự cài theo README. Ba việc cần sự tham gia và dữ liệu được phép từ xưởng. [Tất cả 15 ca Excel](../evidence/T01-T15.txt) đều đạt trên PostgreSQL thử riêng.
 
 ## 30 việc theo thứ tự sheet Công việc
 
@@ -33,7 +33,7 @@ Ngày kiểm tra tại máy **27/12/2026**. Dữ liệu minh họa dùng ngày n
 | 23 | Đạt | [Mở phiếu nguồn](../evidence/05-source.png) và [xác minh phiếu phát sinh](../evidence/05-recheck.png). T13 không kết luận khi còn thiếu. |
 | 24 | Đạt | [Log theo mã T01–T15](../evidence/T01-T15.txt) và [hồi quy](../evidence/audit-tests.txt). |
 | 25 | Đạt | [Báo cáo lỗi trước và sau sửa](TESTS.md). Không còn ca thất bại trong các bộ đã chạy. |
-| 26 | Một phần | [Workflow](../.github/workflows/ci.yml) có các bước chặn khi kiểm thử lỗi. Lệnh tại máy từng [dừng khi lỗi](../evidence/audit-restart-before.txt), đã [chạy lại đạt](../evidence/audit-tests.txt). [Lần chạy đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) dừng khi cài Playwright trên Ubuntu 26.04. Máy chạy CI đã chuyển sang Ubuntu 24.04. [Theo dõi kết quả](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml). |
+| 26 | Đạt | [Workflow](../.github/workflows/ci.yml) có các bước chặn khi kiểm thử lỗi. Lệnh tại máy từng [dừng khi lỗi](../evidence/audit-restart-before.txt), đã [chạy lại đạt](../evidence/audit-tests.txt). [Lần chạy đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) dừng khi cài Playwright trên Ubuntu 26.04. [Lần chạy lại trên Ubuntu 24.04](https://github.com/Anhvu1107/PanelCost/actions/runs/52131727548) đạt từ checkout sạch. [Trích log](../evidence/github-actions.txt). |
 | 27 | Một phần | [Compose chạy ở máy hiện tại](../evidence/docker-audit.txt), giữ volume qua down/up. [Giải nén ZIP và chạy Chromium với DB mới](../evidence/zip-final.txt) đạt. Chưa có người thứ hai xác nhận cài theo [README](../README.md). |
 | 28 | Chờ xưởng | Chưa có 10 đơn đủ điều kiện và lịch được xác nhận. [Kế hoạch đo theo cặp](PILOT.md). |
 | 29 | Đạt | [Video 90 giây](../evidence/PanelCost-PC001.mp4) và [mẫu CV](CV.md). |
@@ -69,4 +69,4 @@ Mỗi mã dưới đây khớp tên hàm trong [bộ kiểm thử](../backend/te
 
 Dùng được cho demo cục bộ trên Windows và Docker. Bộ dữ liệu mẫu cho một cấu hình panel hai mặt. Đối chiếu hiện xét một giá tôn thực mua, chưa chốt trước và chi phí ngoài tôn giữ nguyên. Chưa đo hiệu quả vận hành. Màn di động được thử bằng Chromium ở kích thước điện thoại.
 
-Bước còn lại là xác nhận quyền dùng dữ liệu và phỏng vấn ba vai trò, tổ chức phép đo theo [kế hoạch](PILOT.md), thử cài độc lập và xác minh kết quả GitHub Actions sau khi sửa cấu hình. Sheet Kỹ năng có 11 mục tự đánh giá. Dùng [câu hỏi phỏng vấn](DEMO.md), [SQL](quote-history.sql), video và log để tự chạy lại từng phần trước khi đánh dấu.
+Bước còn lại là xác nhận quyền dùng dữ liệu và phỏng vấn ba vai trò, tổ chức phép đo theo [kế hoạch](PILOT.md) và thử cài độc lập. Sheet Kỹ năng có 11 mục tự đánh giá. Dùng [câu hỏi phỏng vấn](DEMO.md), [SQL](quote-history.sql), video và log để tự chạy lại từng phần trước khi đánh dấu.

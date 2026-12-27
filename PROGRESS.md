@@ -9,7 +9,7 @@ Khởi đầu tại E:\panelcost, chỉ có tài liệu và fixture, chưa có G
 |3|CSV/XLSX, hiệu lực, tác động giá, màn 03–04|Đạt cục bộ|
 |4|Phiên đăng nhập, quyền, duyệt cạnh tranh|Đạt cục bộ|
 |5|Giao dịch kho, khóa, chống lặp, 09/09b và 06/07|Đạt cục bộ|
-|6|Đối chiếu 05, E2E, CI, tài liệu và chạy sạch|Đạt cục bộ và Docker. [Theo dõi CI](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml)|
+|6|Đối chiếu 05, E2E, CI, tài liệu và chạy sạch|Đạt cục bộ, Docker và [GitHub Actions](https://github.com/Anhvu1107/PanelCost/actions/runs/52131727548)|
 
 [Đối chiếu Excel](docs/AUDIT.md) · [Video PC-001](evidence/PanelCost-PC001.mp4) · [Báo cáo cuối](docs/TESTS.md) · [Hướng dẫn chạy](README.md) · [Ảnh đối chiếu](docs/so-sanh.html). Các mục bên dưới là nhật ký từng vòng chạy.
 
@@ -86,3 +86,5 @@ Khởi đầu tại E:\panelcost, chỉ có tài liệu và fixture, chưa có G
 
 - Đã tạo [kho riêng tư](https://github.com/Anhvu1107/PanelCost) theo yêu cầu mới và đẩy nhánh main. Đối chiếu bằng git ls-remote xác nhận commit 2e10b54. Không đưa .env, cơ sở dữ liệu cục bộ, sổ theo dõi Excel hoặc tệp ZIP lên Git. Không triển khai công khai.
 - [Lần chạy GitHub Actions đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) dừng khi Playwright 1.57.0 không hỗ trợ Chromium headless shell trên Ubuntu 26.04. Chuyển sang Ubuntu 24.04 được phiên bản này hỗ trợ. Chỉ lưu ảnh từ lượt kiểm thử trình duyệt của chính lần chạy đó.
+
+- [GitHub Actions trên a498b64](https://github.com/Anhvu1107/PanelCost/actions/runs/52131727548) đạt đủ các bước từ checkout đến Docker Compose. [Trích log](evidence/github-actions.txt) xác nhận 78 pytest, 15 ca Chromium và 11/11 ca HTTP. Việc 26 đạt, tổng 26/30. Còn việc 1, 2, 28 tại xưởng và việc 27 cần người cài độc lập.

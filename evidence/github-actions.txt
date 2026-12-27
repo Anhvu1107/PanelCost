@@ -1,0 +1,18 @@
+https://github.com/Anhvu1107/PanelCost/actions/runs/52131727548
+a498b64d4a71498cddb8628aee8b45d4d4e748d0
+Runner: ubuntu-24.04
+Job: success
+
+Trích log GitHub Actions (UTC)
+
+2026-12-27T15:40:23.0484820Z ##[group]Run actions/checkout@v4
+2026-12-27T15:41:28.6008709Z No new upgrade operations detected.
+2026-12-27T15:41:28.7567797Z All checks passed!
+2026-12-27T15:41:47.7746200Z 78 passed in 18.38s
+2026-12-27T15:41:48.0552062Z > eslint src
+2026-12-27T15:41:49.5665960Z > vue-tsc --noEmit
+2026-12-27T15:41:54.3585070Z ✓ built in 1.20s
+2026-12-27T15:42:26.3826678Z   15 passed (27.0s)
+2026-12-27T15:42:27.6661800Z API restart: PC-E2E v2 and PC-001 report present via authenticated HTTP
+2026-12-27T15:42:27.7264124Z ##[group]Run docker compose config --quiet
+2026-12-27T15:42:55.3757140Z 11/11 ca đạt.

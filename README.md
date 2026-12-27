@@ -6,6 +6,8 @@
 
 [Đối chiếu 30 đầu việc và T01–T15](docs/AUDIT.md) · [Video PC-001, 90 giây](evidence/PanelCost-PC001.mp4) · [Mẫu CV](docs/CV.md) · [Quy trình thử tại xưởng](docs/PILOT.md)
 
+[GitHub Actions](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml) kiểm tra ứng dụng từ một bản mã nguồn mới trên Ubuntu 24.04 mỗi khi có push hoặc pull request. Xem [trích log](evidence/github-actions.txt) trong gói bàn giao.
+
 ## Chạy nhanh trên Windows x64
 
 Cần PowerShell, Node.js 24 kèm npm, [uv](https://docs.astral.sh/uv/) và mạng cho lần cài đầu. Mở PowerShell trong thư mục có `compose.yaml`. Trên máy hiện tại thư mục này là `E:\panelcost`.

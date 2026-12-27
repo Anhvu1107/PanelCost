@@ -75,6 +75,8 @@ Màn 08 chỉ là thư viện tham khảo. Chênh lệch nội dung có chủ ý
 
 [Chạy lần đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) trên nhánh main đã dừng ở bước cài đặt. Playwright 1.57.0 không có Chromium headless shell cho Ubuntu 26.04. Các bước kiểm thử phía sau chưa chạy ở lần này. Đã ghim Ubuntu 24.04 và tách ảnh đã lưu trong kho khỏi ảnh do mỗi lần chạy mới tạo ra. [Lịch sử chạy trên GitHub](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml).
 
+[Lần chạy thành công trên commit a498b64](https://github.com/Anhvu1107/PanelCost/actions/runs/52131727548) dùng Ubuntu 24.04. Kết quả gồm 78 kiểm thử pytest, 15 luồng Chromium, đọc lại dữ liệu qua HTTP sau khi khởi động lại API và 11/11 ca HTTP sau khi dựng Docker Compose. Kiểm tra migration, Ruff, ESLint, vue-tsc và Vite build đều đạt. Xem [trích log từ GitHub](../evidence/github-actions.txt). Workflow chạy khi push hoặc mở pull request, dừng các bước kiểm thử tiếp theo khi một bước thất bại. Chưa đặt quy tắc bắt buộc CI trước khi hợp nhất vào main.
+
 ## Phần chưa xác minh
 
 Docker đã chạy tại máy. Chưa có xác nhận từ người thứ hai cài đặt theo README trên máy khác. [Workflow GitHub Actions](../.github/workflows/ci.yml) đã cấu hình kiểm tra PostgreSQL, Vue, Playwright và Compose. Kho GitHub ở chế độ riêng tư. Chưa triển khai công khai. Chưa thử trên chứng từ xưởng hoặc máy điện thoại vật lý.
