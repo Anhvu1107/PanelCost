@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PanelCost · Nghiệm thu mô phỏng</title><style>
+*{box-sizing:border-box}body{background:#f0f5f7;color:#20384c;margin:0;font:16px/1.52 "Segoe UI",Arial,sans-serif}
+main{max-width:1140px;background:#fff;margin:30px auto;padding:3.5% 4%;border-top:6px solid #08766d}
+header,section{margin-bottom:30px}header small,h2 span{color:#08766d;font-weight:700;letter-spacing:.05em}
+h1,h2,h3{line-height:1.22;margin:0 0 12px;color:#132f46}h1{font-size:clamp(27px,4vw,40px);margin-top:14px}
+h2{font-size:23px;border-top:1px solid #cedae1;padding-top:22px}h2 span{padding-right:14px}
+h3{font-size:17px;margin:22px 0 8px}p{margin:8px 0 14px}ul{padding-left:1.3em}
+b,strong{font-weight:650}a{color:#005ca3;text-underline-offset:3px}nav{display:flex;gap:8px 24px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:#12324b;color:#f1fafb;margin:20px 0}
+.stats div{padding:16px 20px;font-size:14px}.stats b{display:block;color:#95f4dd;font-size:29px}
+aside{background:#eaf6f3;padding:12px 16px;border-left:4px solid #13806e}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}
+th{color:#fff;background:#22455f;text-align:left}th,td{padding:9px 11px;border-bottom:1px solid #dae4ea;vertical-align:top}
+td:first-child{font-weight:650;white-space:nowrap;color:#10595d}tbody tr:nth-child(even){background:#f4f8fa}
+.numeric{font-variant-numeric:tabular-nums}.numeric :is(th,td):not(:first-child){text-align:right;white-space:nowrap}
+code{display:block;padding:10px;background:#edf3f6;overflow-wrap:anywhere;font-size:.92em}
+footer{border-top:1px solid #cedae1;padding-top:18px;color:#496273;font-size:14px}
+@media(max-width:750px){main{margin:0;padding:20px}.stats{grid-template-columns:repeat(2,1fr)}.stats div{padding:12px}table{min-width:680px}h2{font-size:21px}}
+@page{size:A4;margin:13mm}
+@media print{body{background:white;font-size:10pt;print-color-adjust:exact}main{margin:0;padding:0;max-width:none}
+.stats div{font-size:9pt;padding:7pt}.stats b{font-size:17pt}table{font-size:8pt;min-width:0}th,td{padding:4pt}
+h1{font-size:23pt}h2{font-size:15pt;padding-top:10pt}section,header{margin-bottom:12pt}h3{font-size:11pt;margin:10pt 0 5pt}
+.scroll{overflow:visible}.new{break-before:page}tr,aside,h2,h3{break-inside:avoid}nav{display:none}p{margin:5pt 0 7pt}}
+</style></head><body><main>
+<header><small>PANELCOST &nbsp; / &nbsp; BẢN DEMO &nbsp; · &nbsp; 27/12/2026 · 23:27:51 (GMT+7)</small>
+<h1>Đối chiếu 10 đơn mô phỏng</h1>
+<p>Đã hoàn tất 30 việc trong phạm vi demo. Có 26 việc đã kiểm chứng và 4 việc dùng kịch bản mô phỏng. Đơn hàng, chứng từ, trao đổi và số phút đều là giả lập. Ứng dụng chạy với FastAPI và PostgreSQL thật.</p>
+<div class="stats"><div><b>10/10</b>đơn khớp chi phí</div><div><b>10/10</b>cảnh báo khớp</div><div><b>15/15</b>ca trong Excel đạt</div><div><b>78/78</b>ca pytest đạt</div></div>
+<nav><a href="#scope">Phạm vi</a><a href="#install">Cài đặt</a><a href="#orders">Kết quả từng đơn</a><a href="#source">Dữ liệu và nhật ký</a></nav></header>
+<section id="scope"><h2><span>01</span>Phạm vi dùng hồ sơ AN-01</h2>
+<p><b>Quyết định giả lập của quản lý</b> – Cho phép dùng AN-01 để thử báo giá, xuất trả và đối chiếu nội bộ. Kinh doanh xem quy cách và báo giá, kho xem lô và phiếu, quản lý kiểm tra giá và duyệt. Hồ sơ chỉ gồm mã giả, quy cách, lượng, giá, chi phí và chứng từ do chương trình tạo.</p>
+<p>Đã kiểm tra dữ liệu lưu không có tên khách và tên dự án chỉ gồm “Mô phỏng” kèm mã đơn. Bộ thử không chứa thông tin liên hệ hoặc bảng quy đổi sang khách thật. Hệ thống dọn vùng dữ liệu thử sau mỗi lần chạy. Giữ bộ mẫu và nhật ký cục bộ để tái hiện demo. Kịch bản này không cấp quyền dùng hồ sơ thật.</p></section>
+<section><h2><span>02</span>Phỏng vấn mô phỏng ba vai trò</h2><div class="scroll"><table class=""><thead><tr><th>Vai trò</th><th>Câu hỏi mô phỏng</th><th>Quyết định trong kịch bản</th><th>Chứng từ đối chiếu</th></tr></thead><tbody><tr><td>Kinh doanh</td><td>Có thể đổi giá trên bản đã gửi không?</td><td>Giữ nguyên bản đã gửi. Nếu thay giá, lập phiên bản mới và đối chiếu lượng đã chốt.</td><td>Yêu cầu quy cách, báo giá đã gửi, phiếu chốt giá.</td></tr><tr><td>Quản lý</td><td>Khi nào cần duyệt lại báo giá?</td><td>So sánh biên chưa làm tròn với 12%. Dưới mức này phải duyệt lại và ghi lý do nếu giữ giá.</td><td>Bảng giá hiệu lực, báo giá, lịch sử duyệt và hóa đơn mua tôn.</td></tr><tr><td>Thủ kho</td><td>Có thể trả 6 m² cho đơn vừa xuất 5 m² không?</td><td>Từ chối và kiểm tra lô, đơn vị, lượng xuất trừ các lần đã trả. Chỉ ghi một phiếu khi gửi lại.</td><td>Tồn lô, số lượng đã giữ, phiếu xuất và trả theo đơn.</td></tr></tbody></table></div></section>
+<section id="install"><h2><span>27</span>Mô phỏng người cài độc lập</h2>
+<p>Tự động tải bản công khai <b>d581ebf</b> vào thư mục mới trên cùng máy Windows 10, dùng Docker Compose 5.8.1, tệp cấu hình mới và PostgreSQL trống. Đã kiểm tra theo README bằng Chromium với cổng web 15173 và API 18000. Cổng 15174 ngoài danh sách cho phép bị từ chối với HTTP 403.</p>
+<p>Quản trị mở danh sách nhân viên. Quản lý tính báo giá, nhập bảng giá và mở PC-001. Thủ kho mở tồn kho. Cả ba đăng nhập thành công. Đã dọn các dịch vụ thử sau khi chạy. Đây là kiểm thử tự động trên cùng máy, chưa có người thứ hai tự cài. <a href="docker-clean.txt">Nhật ký cài đặt</a></p></section>
+<section id="orders" class="new"><h2><span>28</span>Chạy thử quy trình với 10 đơn giả lập</h2>
+<p><b>Lịch mô phỏng tháng 01/2027</b> – Ngày 25 thống nhất hồ sơ và vai trò. Ngày 26 thử AN-01 đến AN-04. Ngày 27 thử AN-05 đến AN-08. Ngày 28 thử AN-09 và AN-10. Ngày 29 tổng kết. Đơn lẻ thử cách cũ trước, đơn chẵn thử ứng dụng trước. Ngày giá trong hệ thống là 18/01/2027. Lần chạy tự động diễn ra ngày 27/12/2026.</p>
+<aside><b>10/10 đơn đủ phiếu.</b> Có 5 đơn cần duyệt và 5 đơn không cần duyệt lại. Không có đơn lệch chi phí, cảnh báo nhầm hoặc bỏ sót. Kết luận chỉ áp dụng cho 10 tình huống đã chạy.</aside>
+<h3>Chi phí sau xuất trả và cảnh báo tại thời điểm báo giá</h3><div class="scroll"><table class="numeric"><thead><tr><th>Mã đơn</th><th>Thử trước</th><th>Xuất − trả (m²)</th><th>Giá mua (đ/m²)</th><th>Tính riêng (đ)</th><th>API (đ)</th><th>Lệch (đ)</th><th>Cần duyệt</th><th>API báo</th></tr></thead><tbody><tr><td>AN-01</td><td>Cách cũ</td><td>225 − 5</td><td>88.000</td><td>28.060.000</td><td>28.060.000</td><td>0</td><td>Có</td><td>Có</td></tr><tr><td>AN-02</td><td>Ứng dụng</td><td>212 − 2</td><td>88.000</td><td>26.400.000</td><td>26.400.000</td><td>0</td><td>Không</td><td>Không</td></tr><tr><td>AN-03</td><td>Cách cũ</td><td>211 − 1</td><td>88.000</td><td>26.400.001</td><td>26.400.001</td><td>0</td><td>Có</td><td>Có</td></tr><tr><td>AN-04</td><td>Ứng dụng</td><td>69 − 4</td><td>83.000</td><td>7.985.000</td><td>7.985.000</td><td>0</td><td>Không</td><td>Không</td></tr><tr><td>AN-05</td><td>Cách cũ</td><td>186 − 6</td><td>90.500</td><td>23.620.000</td><td>23.620.000</td><td>0</td><td>Có</td><td>Có</td></tr><tr><td>AN-06</td><td>Ứng dụng</td><td>96 − 8</td><td>86.000</td><td>11.206.000</td><td>11.206.000</td><td>0</td><td>Không</td><td>Không</td></tr><tr><td>AN-07</td><td>Cách cũ</td><td>129 − 3</td><td>91.500</td><td>16.473.000</td><td>16.473.000</td><td>0</td><td>Có</td><td>Có</td></tr><tr><td>AN-08</td><td>Ứng dụng</td><td>74 − 5</td><td>80.000</td><td>8.473.000</td><td>8.473.000</td><td>0</td><td>Không</td><td>Không</td></tr><tr><td>AN-09</td><td>Cách cũ</td><td>269 − 11</td><td>89.200</td><td>33.583.600</td><td>33.583.600</td><td>0</td><td>Có</td><td>Có</td></tr><tr><td>AN-10</td><td>Ứng dụng</td><td>48 − 4</td><td>85.700</td><td>5.650.800</td><td>5.650.800</td><td>0</td><td>Không</td><td>Không</td></tr></tbody></table></div>
+<p>Mỗi đơn đi qua tạo và gửi báo giá, đọc tác động khi giá thay đổi, duyệt, xuất, trả, xác nhận hóa đơn và đối chiếu. Mỗi mã có một phiếu PX, một phiếu PT và một mã HD tương ứng. Các cột “Tính riêng” và “Cần duyệt” được tính độc lập trước khi đọc kết quả của API.</p>
+<h3>Điểm vướng đã kiểm tra</h3>
+<ul><li><b>AN-01</b> – Thủ kho không được duyệt (403). Từ chối trả quá lượng xuất (409). Gửi lại phiếu trả vẫn chỉ có một phiếu trả. Sau khi trả 5 m² từ 225 m² đã xuất, chi phí là 28.060.000 đ cho 220 m² tôn và các chi phí trực tiếp còn lại.</li>
+<li><b>AN-02 và AN-03</b> – Cả hai cùng hiển thị biên 12,00%. AN-02 đúng ngưỡng. AN-03 có chi phí cao hơn 1 đ nên cần duyệt. Cần xem số tiền gốc trước khi quyết định.</li>
+<li><b>Thiếu phiếu hoặc chưa xác nhận</b> – T13 giữ trạng thái chờ. Chỉ sau khi có đủ hai phiếu và đã xác nhận hóa đơn, API mới trả chi phí đối chiếu trong 10 đơn.</li></ul>
+<h3>Quy tắc tính</h3>
+<p>Diện tích panel bằng số tấm nhân chiều dài và chiều rộng đã đổi sang mét. Tôn dự kiến bằng diện tích nhân hai mặt rồi cộng hao hụt. Tôn gốc 80.000 đ/m², giá cập nhật 88.000 đ/m², lượng chốt trước bằng 0. Lõi 65.000 đ/m². Cộng thêm keo và công, làm tròn từng khoản đến đồng, trước VAT.</p>
+<p>Đánh dấu cần duyệt khi chi phí dự kiến sau đổi giá vượt 88% giá bán. Khi đối chiếu sau sản xuất, thay tiền tôn dự kiến bằng lượng xuất trừ lượng trả nhân giá mua. Các khoản còn lại giữ nguyên.</p></section>
+<section id="source" class="new"><h2>Đầu vào và cách chạy lại</h2>
+<p>Mọi kích thước, đơn giá và số phút dưới đây được tạo để thử ứng dụng và công thức trong bảng tính. Không dùng số phút giả lập để đánh giá năng suất tại xưởng.</p><div class="scroll"><table class="numeric"><thead><tr><th>Mã đơn</th><th>Số tấm</th><th>Dài × rộng (mm)</th><th>Hao hụt</th><th>Keo (đ)</th><th>Công (đ)</th><th>Bán (đ)</th><th>Phút cũ / mới</th></tr></thead><tbody><tr><td>AN-01</td><td>50</td><td>2000 × 1000</td><td>5%</td><td>700.000</td><td>1.500.000</td><td>30.000.000</td><td>18 / 12</td></tr><tr><td>AN-02</td><td>50</td><td>2000 × 1000</td><td>5%</td><td>700.000</td><td>720.000</td><td>30.000.000</td><td>22 / 15</td></tr><tr><td>AN-03</td><td>50</td><td>2000 × 1000</td><td>5%</td><td>700.000</td><td>720.001</td><td>30.000.000</td><td>16 / 12</td></tr><tr><td>AN-04</td><td>20</td><td>1500 × 1000</td><td>5%</td><td>230.000</td><td>410.000</td><td>9.800.000</td><td>21 / 20</td></tr><tr><td>AN-05</td><td>36</td><td>2500 × 1000</td><td>0%</td><td>490.000</td><td>990.000</td><td>24.800.000</td><td>25 / 19</td></tr><tr><td>AN-06</td><td>12</td><td>3000 × 1200</td><td>4%</td><td>410.000</td><td>420.000</td><td>14.000.000</td><td>17 / 17</td></tr><tr><td>AN-07</td><td>24</td><td>2400 × 1000</td><td>6%</td><td>360.000</td><td>840.000</td><td>17.000.000</td><td>24 / 19</td></tr><tr><td>AN-08</td><td>18</td><td>2000 × 950</td><td>3%</td><td>250.000</td><td>480.000</td><td>11.500.000</td><td>15 / 16</td></tr><tr><td>AN-09</td><td>60</td><td>2000 × 1000</td><td>7%</td><td>900.000</td><td>1.870.000</td><td>36.100.000</td><td>28 / 19</td></tr><tr><td>AN-10</td><td>16</td><td>1250 × 1100</td><td>2%</td><td>180.000</td><td>270.000</td><td>7.000.000</td><td>23 / 15</td></tr></tbody></table></div>
+<h3>Nhật ký và dữ liệu</h3>
+<ul><li><a href="mock.json">Đầu vào, chứng từ giả lập và kết quả API cho từng đơn</a></li>
+<li><a href="t-verify.txt">15 ca T01–T15</a> nằm trong <a href="pytest.txt">78 ca pytest</a>. Hai lượt chạy không cộng dồn.</li>
+<li><a href="docker-clean.txt">Bản tải mới, Docker và ba vai trò trên Chromium</a></li>
+<li><a href="run_mock.py">Mã chạy thử 10 đơn và phép tính độc lập</a></li></ul>
+<h3>Chạy lại trên Windows</h3>
+<p>Trong thư mục dự án đã cài theo README, giữ PostgreSQL đang chạy và cấu hình TEST_DATABASE_URL trỏ vào cơ sở dữ liệu thử riêng có tên kết thúc bằng _test. Chạy hai lệnh sau trong PowerShell.</p>
+<code>.&#92;.venv&#92;Scripts&#92;python.exe -m pytest -q<br>.&#92;.venv&#92;Scripts&#92;python.exe .&#92;Nghiem-thu-PanelCost&#92;run_mock.py</code>
+<p>Lệnh thứ hai tạo vùng thử riêng, chạy qua FastAPI TestClient và ghi lại mock.json khi tất cả kiểm tra đạt. Tệp HTML và bảng tính ghi nhận lần chạy nêu ở đầu báo cáo.</p></section>
+<footer>PanelCost · Bản demo mô phỏng · 27/12/2026 · Không có phỏng vấn, đo thời gian hay xác nhận thực địa.</footer>
+</main></body></html>

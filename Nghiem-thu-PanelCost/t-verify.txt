@@ -1,0 +1,42 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- E:\panelcost\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\panelcost
+plugins: anyio-4.16.0
+collecting ... collected 15 items
+
+backend/tests/test_acceptance.py::test_T01_original {'area_m2': '100.00', 'sheet_m2': '210.00', 'sheet_cost_vnd': '16800000', 'core_cost_vnd': '6500000', 'glue_vnd': '700000', 'labor_vnd': '1500000', 'direct_cost_vnd': '25500000', 'contribution_vnd': '4500000', 'margin_pct': '15.00', 'requires_review': False, 'min_sale_vnd': '28978000'}
+PASSED
+backend/tests/test_acceptance.py::test_T02_higher_price {'direct_cost_vnd': '27180000', 'contribution_vnd': '2820000', 'margin_pct': '9.40', 'requires_review': True, 'min_sale_vnd': '30887000', 'verify': False, 'review': True, 'active': True, 'price_id': 4, 'unit_price': '88000', 'effective_date': '2027-01-18', 'delta': '1680000', 'change': '8000', 'exposed': '210.00', 'held': '0', 'other': '8700000', 'steel': '18480000', 'increase': '887000'}
+PASSED
+backend/tests/test_acceptance.py::test_T03_locked_portion {'direct_cost_vnd': '26380000', 'contribution_vnd': '3620000', 'margin_pct': '12.07', 'requires_review': False, 'min_sale_vnd': '29978000', 'verify': False, 'review': False, 'active': True, 'price_id': 4, 'unit_price': '88000', 'effective_date': '2027-01-18', 'delta': '880000', 'change': '8000', 'exposed': '110.00', 'held': '100', 'other': '8700000', 'steel': '17680000', 'increase': '0'}
+PASSED
+backend/tests/test_acceptance.py::test_T04_minimum_sale 30887000 12.00 False
+30886000 12.00 True
+PASSED
+backend/tests/test_acceptance.py::test_T05_sent_and_signed /api/v1/quotes/PC-001 sent 30000000 25500000
+/api/v1/quotes/PC-002 signed 20000000 17200000
+PASSED
+backend/tests/test_acceptance.py::test_T06_wrong_unit {'line': 5, 'sku': 'TON-060', 'unit': 'kg', 'price': '24000', 'day': '2027-01-18', 'expected_unit': 'm2', 'status': 'invalid', 'note': 'Thiếu quy đổi kg sang m²', 'old': '110000'}
+PASSED
+backend/tests/test_acceptance.py::test_T07_duplicate {'line': 4, 'sku': 'TON-050', 'unit': 'm2', 'price': '95000', 'day': '2027-01-18', 'expected_unit': 'm2', 'status': 'duplicate', 'note': 'Trùng dòng 03', 'old': '92000'}
+PASSED
+backend/tests/test_acceptance.py::test_T08_no_warehouse_approval 403 sent
+PASSED
+backend/tests/test_acceptance.py::test_T09_reason_and_audit {'user': 'manager', 'at': '2026-12-27T23:17:56.277412+07:00', 'before': 'sent', 'after': 'approved', 'version': 1, 'reason': 'Giữ giá cho khách hàng cũ', 'margin': '9.40', 'price_id': 4}
+PASSED
+backend/tests/test_acceptance.py::test_T10_concurrent_issues [200, 409] recorded 1 remaining 2
+PASSED
+backend/tests/test_acceptance.py::test_T11_return_replay PT-004 1 {'reference': 'PT-004', 'kind': 'RETURN', 'lot': 'T-012', 'unit': 'm2', 'quantity': '5', 'order': 'PC-001', 'note': 'Tôn dư còn sử dụng được', 'sku': 'TON-045', 'time': '2027-01-18T23:17:57.419900+07:00', 'username': 'warehouse', 'on_hand': '180', 'available': '80', 'used': '220'}
+PASSED
+backend/tests/test_acceptance.py::test_T12_cost_split {'used': '220', 'price_part': '1680000', 'usage_part': '880000', 'delta': '2560000', 'actual': '28060000', 'contribution_vnd': '1940000', 'margin_pct': '6.47'}
+PASSED
+backend/tests/test_acceptance.py::test_T13_unconfirmed pending Thiếu phiếu xuất hoặc phiếu trả tôn.
+pending Cần xác nhận đủ phiếu và đơn giá mua thực tế.
+PASSED
+backend/tests/test_acceptance.py::test_T14_return_six_after_issuing_five issued 5 returned 6 409 on hand 395
+PASSED
+backend/tests/test_acceptance.py::test_T15_equal_threshold {'area_m2': '100.00', 'sheet_m2': '210.00', 'sheet_cost_vnd': '16800000', 'core_cost_vnd': '6500000', 'glue_vnd': '700000', 'labor_vnd': '2400000', 'direct_cost_vnd': '26400000', 'contribution_vnd': '3600000', 'margin_pct': '12.00', 'requires_review': False, 'min_sale_vnd': '30000000'}
+PASSED
+
+============================= 15 passed in 8.40s ==============================

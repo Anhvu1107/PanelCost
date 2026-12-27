@@ -1,18 +1,18 @@
 # Đối chiếu PanelCost với bảng tiến độ
 
-Ngày kiểm tra tại máy **27/12/2026**. Dữ liệu minh họa dùng ngày nghiệp vụ **18/01/2027**. Đã đọc sáu sheet của PanelCost-TienDo.xlsx. Bản nguồn ghi 30 việc “Chưa làm”, 15 ca “Chưa thử” và chưa có cặp đo tại xưởng. Tổng quan và Lịch tuần phản ánh các ô đó. Giữ nguyên bảng tính và lịch dự kiến. Báo cáo này ghi riêng kết quả đã kiểm chứng, không thay cho tự đánh giá ở sheet Kỹ năng.
+Ngày kiểm tra tại máy **27/12/2026**. Dữ liệu minh họa dùng ngày nghiệp vụ **18/01/2027**. Đã cập nhật kết quả vào bảng tính cục bộ, giữ nguyên lịch dự kiến và phần tự đánh giá ở sheet Kỹ năng.
 
-**26/30 việc có đủ bằng chứng.** Việc 27 còn cần một người khác tự cài theo README. Ba việc cần sự tham gia và dữ liệu được phép từ xưởng. [Tất cả 15 ca Excel](../evidence/T01-T15.txt) đều đạt trên PostgreSQL thử riêng.
+**30/30 việc hoàn tất trong phạm vi demo**, gồm 26 việc đã kiểm chứng và 4 việc theo [kịch bản mô phỏng](../Nghiem-thu-PanelCost/Bao-cao-mo-phong.html). [15 ca Excel](../Nghiem-thu-PanelCost/t-verify.txt) thuộc [78 ca pytest](../Nghiem-thu-PanelCost/pytest.txt) đều đạt trên PostgreSQL thử riêng.
 
 ## 30 việc theo thứ tự sheet Công việc
 
 | Ngày | Trạng thái | Kết quả và bằng chứng |
 |---:|---|---|
-| 1 | Chờ xưởng | Chưa có xác nhận phạm vi dùng hồ sơ và bản đã ẩn danh. [Mẫu chuẩn bị](PILOT.md). |
-| 2 | Chờ xưởng | Chưa phỏng vấn ba vai trò. Đã chuẩn bị [câu hỏi theo chứng từ](PILOT.md). |
+| 1 | Đạt mô phỏng | Xác định phạm vi sử dụng AN-01, kiểm tra bản lưu không có tên khách thật. |
+| 2 | Đạt mô phỏng | Kịch bản hỏi đáp kinh doanh, quản lý và kho nêu quyết định và chứng từ liên quan. |
 | 3 | Đạt | [Công thức và đơn vị](ARCHITECTURE.md), so sánh trước làm tròn. |
 | 4 | Đạt | Bản tính tay PC-001 bên dưới, đối chiếu [đầu vào](../fixtures/PC-001.json) và T01. |
-| 5 | Đạt | Đã đẩy nhánh main lên [kho GitHub riêng tư](https://github.com/Anhvu1107/PanelCost). [Sơ đồ quan hệ](ARCHITECTURE.md), [khóa và bảng](schema.sql). |
+| 5 | Đạt | Đã đẩy nhánh main lên [kho GitHub công khai](https://github.com/Anhvu1107/PanelCost). [Sơ đồ quan hệ](ARCHITECTURE.md), [khóa và bảng](schema.sql). |
 | 6 | Đạt | [Migration, seed hai lần, đăng nhập và mở chứng từ](../evidence/audit-clean.txt) trên schema mới. [Compose](../evidence/docker-audit.txt) chạy PostgreSQL riêng. |
 | 7 | Đạt | [Hàm Decimal](../backend/pricing.py), [biên và làm tròn](../backend/tests/test_preview.py). |
 | 8 | Đạt | [CSV](../fixtures/bang-gia.csv) và [kiểm thử CSV, XLSX](../backend/tests/test_prices.py). |
@@ -34,8 +34,8 @@ Ngày kiểm tra tại máy **27/12/2026**. Dữ liệu minh họa dùng ngày n
 | 24 | Đạt | [Log theo mã T01–T15](../evidence/T01-T15.txt) và [hồi quy](../evidence/audit-tests.txt). |
 | 25 | Đạt | [Báo cáo lỗi trước và sau sửa](TESTS.md). Không còn ca thất bại trong các bộ đã chạy. |
 | 26 | Đạt | [Workflow](../.github/workflows/ci.yml) có các bước chặn khi kiểm thử lỗi. Lệnh tại máy từng [dừng khi lỗi](../evidence/audit-restart-before.txt), đã [chạy lại đạt](../evidence/audit-tests.txt). [Lần chạy đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) dừng khi cài Playwright trên Ubuntu 26.04. [Lần chạy lại trên Ubuntu 24.04](https://github.com/Anhvu1107/PanelCost/actions/runs/52131727548) đạt từ checkout sạch. [Trích log](../evidence/github-actions.txt). |
-| 27 | Một phần | [Compose chạy ở máy hiện tại](../evidence/docker-audit.txt), giữ volume qua down/up. [Giải nén ZIP và chạy Chromium với DB mới](../evidence/zip-final.txt) đạt. Chưa có người thứ hai xác nhận cài theo [README](../README.md). |
-| 28 | Chờ xưởng | Chưa có 10 đơn đủ điều kiện và lịch được xác nhận. [Kế hoạch đo theo cặp](PILOT.md). |
+| 27 | Đạt mô phỏng | [Tự động cài bản tải mới từ GitHub](../Nghiem-thu-PanelCost/docker-clean.txt) theo README trên cùng máy, ba vai trò đăng nhập thành công. [Compose](../evidence/docker-audit.txt) giữ volume sau khi khởi động lại. [Kiểm tra bản ZIP](../evidence/zip-final.txt) đạt. |
+| 28 | Đạt mô phỏng | [10 đơn AN-01 đến AN-10](../Nghiem-thu-PanelCost/mock.json) có đủ phiếu. Chi phí khớp 10/10, cảnh báo khớp 10/10. Thời gian là giả định. |
 | 29 | Đạt | [Video 90 giây](../evidence/PanelCost-PC001.mp4) và [mẫu CV](CV.md). |
 | 30 | Đạt | [Mã và cách chạy](../README.md), [API](API.md), [kiến trúc](ARCHITECTURE.md), [báo cáo](TESTS.md), giới hạn và việc tiếp theo bên dưới. |
 
@@ -69,4 +69,4 @@ Mỗi mã dưới đây khớp tên hàm trong [bộ kiểm thử](../backend/te
 
 Dùng được cho demo cục bộ trên Windows và Docker. Bộ dữ liệu mẫu cho một cấu hình panel hai mặt. Đối chiếu hiện xét một giá tôn thực mua, chưa chốt trước và chi phí ngoài tôn giữ nguyên. Chưa đo hiệu quả vận hành. Màn di động được thử bằng Chromium ở kích thước điện thoại.
 
-Bước còn lại là xác nhận quyền dùng dữ liệu và phỏng vấn ba vai trò, tổ chức phép đo theo [kế hoạch](PILOT.md) và thử cài độc lập. Sheet Kỹ năng có 11 mục tự đánh giá. Dùng [câu hỏi phỏng vấn](DEMO.md), [SQL](quote-history.sql), video và log để tự chạy lại từng phần trước khi đánh dấu.
+Nếu mở rộng sang nghiệm thu thực địa, cần xác nhận quyền dùng dữ liệu, phỏng vấn ba vai trò, tổ chức phép đo theo [kế hoạch](PILOT.md) và nhờ một người khác tự cài. Sheet Kỹ năng có 11 mục tự đánh giá. Dùng [câu hỏi phỏng vấn](DEMO.md), [SQL](quote-history.sql), video và log để tự chạy lại từng phần trước khi đánh dấu.

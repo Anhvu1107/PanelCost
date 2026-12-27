@@ -6,6 +6,8 @@
 
 [Đối chiếu 30 đầu việc và T01–T15](docs/AUDIT.md) · [Video PC-001, 90 giây](evidence/PanelCost-PC001.mp4) · [Mẫu CV](docs/CV.md) · [Quy trình thử tại xưởng](docs/PILOT.md)
 
+Đã hoàn tất **30/30 việc trong phạm vi demo**. Có 26 việc đã kiểm chứng và 4 việc mô phỏng. [Báo cáo 10 đơn](Nghiem-thu-PanelCost/Bao-cao-mo-phong.html) ghi chi phí, cảnh báo và chứng từ giả lập. Các số phút trong bảng tính là giả định. Để chạy lại sau khi cài dự án, dùng `.\.venv\Scripts\python.exe .\Nghiem-thu-PanelCost\run_mock.py` từ thư mục gốc với PostgreSQL đang chạy và `TEST_DATABASE_URL` trỏ đến cơ sở dữ liệu thử riêng có tên kết thúc bằng `_test`. Lệnh này ghi lại `mock.json` và dọn schema thử.
+
 [GitHub Actions](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml) kiểm tra ứng dụng từ một bản mã nguồn mới trên Ubuntu 24.04 mỗi khi có push hoặc pull request. Xem [trích log](evidence/github-actions.txt) trong gói bàn giao.
 
 ## Chạy nhanh trên Windows x64

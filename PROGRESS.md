@@ -88,3 +88,11 @@ Khởi đầu tại E:\panelcost, chỉ có tài liệu và fixture, chưa có G
 - [Lần chạy GitHub Actions đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) dừng khi Playwright 1.57.0 không hỗ trợ Chromium headless shell trên Ubuntu 26.04. Chuyển sang Ubuntu 24.04 được phiên bản này hỗ trợ. Chỉ lưu ảnh từ lượt kiểm thử trình duyệt của chính lần chạy đó.
 
 - [GitHub Actions trên a498b64](https://github.com/Anhvu1107/PanelCost/actions/runs/52131727548) đạt đủ các bước từ checkout đến Docker Compose. [Trích log](evidence/github-actions.txt) xác nhận 78 pytest, 15 ca Chromium và 11/11 ca HTTP. Việc 26 đạt, tổng 26/30. Còn việc 1, 2, 28 tại xưởng và việc 27 cần người cài độc lập.
+
+## Đối chiếu bản demo ngày 27/12/2026
+
+- Kho GitHub đã chuyển sang công khai. Tải mới bản `d581ebf` và cài tự động theo README với PostgreSQL trống, Docker Compose và Chromium. Đăng nhập, kiểm tra chức năng của quản trị, quản lý và kho đều đạt. Đây là kịch bản thay cho người cài độc lập ở việc 27.
+- Đã chạy lại T01–T15 trên Windows với PostgreSQL riêng. Cả 15 ca đạt. Đã chạy thêm 10 đơn giả lập AN-01 đến AN-10 qua FastAPI và PostgreSQL trong schema tạm. Chi phí khớp 10/10, cảnh báo khớp 10/10 với phép tính độc lập. Schema đã được dọn sau khi thực hiện.
+- Theo yêu cầu dùng dữ liệu giả lập, việc 01, 02, 27 và 28 được xét trong phạm vi mô phỏng. Phạm vi này không xác nhận quyền sử dụng hồ sơ thật, phỏng vấn, cài đặt bởi bên thứ ba hoặc đo thời gian tại xưởng.
+- Đã cập nhật sổ Excel gốc lên **30/30 việc trong phạm vi demo**, bổ sung liên kết minh chứng, giữ nguyên tự đánh giá và ngày kế hoạch. Đã kiểm tra lại bằng Microsoft Excel với dữ liệu thay đổi tạm thời. Toàn bộ 446 công thức được giữ nguyên. Đã kiểm tra 56 liên kết và đối chiếu từng dòng với [dữ liệu chạy thử](Nghiem-thu-PanelCost/mock.json).
+- [78/78 ca pytest đạt](Nghiem-thu-PanelCost/pytest.txt) trong 25,41 giây, bao gồm [15 ca của bảng tính](Nghiem-thu-PanelCost/t-verify.txt). [Báo cáo mô phỏng](Nghiem-thu-PanelCost/Bao-cao-mo-phong.html) có phạm vi, lịch minh họa, kết quả 10 đơn, ba tình huống kiểm tra kho và hướng dẫn chạy lại.
