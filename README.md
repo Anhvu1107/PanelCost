@@ -1,6 +1,6 @@
 # PanelCost
 
-Ứng dụng quản lý báo giá, thay đổi giá mua và chi phí trực tiếp của xưởng panel. Bộ mẫu giả lập ngày 18/01/2027, theo giờ TP.HCM. Các giá trị bằng VND trước VAT. Phần còn lại sau chi phí trực tiếp chưa trừ chi phí chung.
+Ứng dụng quản lý báo giá, thay đổi giá mua và chi phí trực tiếp của xưởng panel. Bộ mẫu giả lập ngày 26/12/2027, theo giờ TP.HCM. Các giá trị bằng VND trước VAT. Phần còn lại sau chi phí trực tiếp chưa trừ chi phí chung.
 
 [Kiến trúc và sơ đồ dữ liệu](docs/ARCHITECTURE.md) · [API](docs/API.md) · [Kết quả kiểm thử](docs/TESTS.md) · [Demo phỏng vấn](docs/DEMO.md) · [Tiến độ](PROGRESS.md) · [So sánh với thiết kế](docs/so-sanh.html)
 
