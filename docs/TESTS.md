@@ -36,7 +36,7 @@ Windows x64, CPython 3.12.14, PostgreSQL 17.12, Node 24.18.0, Vue 3, Playwright 
 | [3 · Giá mua](../evidence/m3.txt) | 27 | 3 | Đạt CSV và XLSX. Hai hợp lệ, một trùng, một sai đơn vị. Nhập lại không tăng số bản. Cảnh báo PC-001 và PC-002, tổng 2.320.000 đ. |
 | [4 · Quyền](../evidence/m4.txt) | 30 | 3 | Đạt 401, 403, hết hạn, đăng xuất, lý do bắt buộc, hai quản lý đồng thời nhận 200 và 409. [Preview đã đăng nhập](../evidence/auth-preview.txt) đạt 11/11. |
 | [5 · Kho](../evidence/m5.txt) | 35 | 4 | Đạt giao dịch và luồng hai thiết bị. Đủ 5 liên kết kho từ Desktop được xác minh ở vòng 6. |
-| [6 · Đối chiếu](../evidence/m6.txt) | 39 | 6 | Đạt nghiệp vụ. Đã bổ sung kiểm thử và chạy lại thành [43 và 8](../evidence/verification.txt). Đã kiểm tra container ở vòng Excel. CI từ xa chưa chạy. |
+| [6 · Đối chiếu](../evidence/m6.txt) | 39 | 6 | Đạt nghiệp vụ. Đã bổ sung kiểm thử và chạy lại thành [43 và 8](../evidence/verification.txt). Đã kiểm tra container ở vòng Excel. Xem phần GitHub Actions bên dưới. |
 
 ## Mật khẩu demo cục bộ
 
@@ -71,8 +71,12 @@ Mở [trang so sánh có thanh kéo](so-sanh.html) sau khi giải nén đầy đ
 
 Màn 08 chỉ là thư viện tham khảo. Chênh lệch nội dung có chủ ý gồm mã báo giá mới chưa được cấp, số phiên bản, tên tệp do người dùng chọn, nhãn tài khoản theo phiên và các thông báo liên quan chứng từ.
 
+## GitHub Actions
+
+[Chạy lần đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) trên nhánh main đã dừng ở bước cài đặt. Playwright 1.57.0 không có Chromium headless shell cho Ubuntu 26.04. Các bước kiểm thử phía sau chưa chạy ở lần này. Đã ghim Ubuntu 24.04 và tách ảnh đã lưu trong kho khỏi ảnh do mỗi lần chạy mới tạo ra. [Lịch sử chạy trên GitHub](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml).
+
 ## Phần chưa xác minh
 
-Docker đã chạy tại máy. Chưa có xác nhận từ người thứ hai cài đặt theo README trên máy khác. [Workflow GitHub Actions](../.github/workflows/ci.yml) đã cấu hình kiểm tra PostgreSQL, Vue, Playwright và Compose. Chưa đẩy repo, chưa chạy CI từ xa và chưa triển khai công khai. Chưa thử trên chứng từ xưởng hoặc máy điện thoại vật lý.
+Docker đã chạy tại máy. Chưa có xác nhận từ người thứ hai cài đặt theo README trên máy khác. [Workflow GitHub Actions](../.github/workflows/ci.yml) đã cấu hình kiểm tra PostgreSQL, Vue, Playwright và Compose. Kho GitHub ở chế độ riêng tư. Chưa triển khai công khai. Chưa thử trên chứng từ xưởng hoặc máy điện thoại vật lý.
 
 Để lặp lại, dùng lệnh trong [README](../README.md). Chạy `.\scripts\verify.ps1` khi web và API đã hoạt động. Mỗi lần chạy browser.py tạo dữ liệu thử riêng và cập nhật ảnh. Không dùng phiên demo đang làm việc để chạy kịch bản ghi phiếu.

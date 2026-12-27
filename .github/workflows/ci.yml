@@ -4,7 +4,8 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Playwright 1.57 ships Chromium headless shell for Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 18
     env:
       APP_ENV: development
@@ -60,7 +61,12 @@ jobs:
           npm run typecheck
           npm run build
       - name: Chromium and PostgreSQL
-        run: python scripts/browser.py
+        id: browser
+        run: |
+          # Keep the screenshots shipped in the repo out of this run's artifact.
+          mv evidence "$RUNNER_TEMP/checked-in-evidence"
+          mkdir evidence
+          python scripts/browser.py
       - name: Compose smoke test
         run: |
           docker compose config --quiet
@@ -68,7 +74,7 @@ jobs:
           python scripts/check_authenticated.py
           curl --retry 8 --retry-connrefused -fsS http://127.0.0.1:5173/api/v1/auth/session
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && (steps.browser.outcome == 'success' || steps.browser.outcome == 'failure')
         with:
           name: chromium
           path: evidence/*.png

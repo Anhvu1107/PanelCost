@@ -9,7 +9,7 @@ Khởi đầu tại E:\panelcost, chỉ có tài liệu và fixture, chưa có G
 |3|CSV/XLSX, hiệu lực, tác động giá, màn 03–04|Đạt cục bộ|
 |4|Phiên đăng nhập, quyền, duyệt cạnh tranh|Đạt cục bộ|
 |5|Giao dịch kho, khóa, chống lặp, 09/09b và 06/07|Đạt cục bộ|
-|6|Đối chiếu 05, E2E, CI, tài liệu và chạy sạch|Đạt cục bộ và Docker, chưa chạy CI từ xa|
+|6|Đối chiếu 05, E2E, CI, tài liệu và chạy sạch|Đạt cục bộ và Docker. [Theo dõi CI](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml)|
 
 [Đối chiếu Excel](docs/AUDIT.md) · [Video PC-001](evidence/PanelCost-PC001.mp4) · [Báo cáo cuối](docs/TESTS.md) · [Hướng dẫn chạy](README.md) · [Ảnh đối chiếu](docs/so-sanh.html). Các mục bên dưới là nhật ký từng vòng chạy.
 
@@ -81,3 +81,8 @@ Khởi đầu tại E:\panelcost, chỉ có tài liệu và fixture, chưa có G
 - Đã thử giải nén ZIP vào thư mục mới và dựng PostgreSQL trống. [Chẩn đoán lỗi 403 khi đổi cổng web](evidence/zip-install.txt) dẫn tới cập nhật compose.yaml. [Bản chạy lại](evidence/zip-final.txt) đạt với PANELCOST_WEB_PORT=15173, PANELCOST_API_PORT=18000, từ chối cổng 15174. Kiểm tra cấu hình mặc định vẫn là 5173 và 8000. Không đổi Web hay API của phiên đang dùng. Thư mục và dịch vụ chạy thử ZIP đã được dọn.
 
 - Đã chạy lại `.\scripts\verify.ps1` với bản Windows sau khi kiểm tra cổng Docker. [Kết quả](evidence/audit-windows.txt) đạt 78 pytest, 15 Chromium, 11/11 HTTP, migration, định dạng, lint, kiểm tra kiểu, build và khởi động lại API. [9 cặp ảnh](evidence/audit-design.txt) đúng kích thước. Đã đối chiếu 29 tệp tham chiếu gốc, kiểm tra ZIP, liên kết và tách .env, dữ liệu PostgreSQL cục bộ, bảng tính gốc khỏi bản bàn giao. Ứng dụng review tại http://127.0.0.1:5173 và Swagger tại http://127.0.0.1:8000/docs.
+
+## Đưa mã nguồn lên GitHub
+
+- Đã tạo [kho riêng tư](https://github.com/Anhvu1107/PanelCost) theo yêu cầu mới và đẩy nhánh main. Đối chiếu bằng git ls-remote xác nhận commit 2e10b54. Không đưa .env, cơ sở dữ liệu cục bộ, sổ theo dõi Excel hoặc tệp ZIP lên Git. Không triển khai công khai.
+- [Lần chạy GitHub Actions đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) dừng khi Playwright 1.57.0 không hỗ trợ Chromium headless shell trên Ubuntu 26.04. Chuyển sang Ubuntu 24.04 được phiên bản này hỗ trợ. Chỉ lưu ảnh từ lượt kiểm thử trình duyệt của chính lần chạy đó.

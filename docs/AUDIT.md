@@ -12,7 +12,7 @@ Ngày kiểm tra tại máy **27/12/2026**. Dữ liệu minh họa dùng ngày n
 | 2 | Chờ xưởng | Chưa phỏng vấn ba vai trò. Đã chuẩn bị [câu hỏi theo chứng từ](PILOT.md). |
 | 3 | Đạt | [Công thức và đơn vị](ARCHITECTURE.md), so sánh trước làm tròn. |
 | 4 | Đạt | Bản tính tay PC-001 bên dưới, đối chiếu [đầu vào](../fixtures/PC-001.json) và T01. |
-| 5 | Đạt | Khởi tạo Git cục bộ nhánh main, chưa commit hoặc thêm remote. [Sơ đồ quan hệ](ARCHITECTURE.md), [khóa và bảng](schema.sql). |
+| 5 | Đạt | Đã đẩy nhánh main lên [kho GitHub riêng tư](https://github.com/Anhvu1107/PanelCost). [Sơ đồ quan hệ](ARCHITECTURE.md), [khóa và bảng](schema.sql). |
 | 6 | Đạt | [Migration, seed hai lần, đăng nhập và mở chứng từ](../evidence/audit-clean.txt) trên schema mới. [Compose](../evidence/docker-audit.txt) chạy PostgreSQL riêng. |
 | 7 | Đạt | [Hàm Decimal](../backend/pricing.py), [biên và làm tròn](../backend/tests/test_preview.py). |
 | 8 | Đạt | [CSV](../fixtures/bang-gia.csv) và [kiểm thử CSV, XLSX](../backend/tests/test_prices.py). |
@@ -33,7 +33,7 @@ Ngày kiểm tra tại máy **27/12/2026**. Dữ liệu minh họa dùng ngày n
 | 23 | Đạt | [Mở phiếu nguồn](../evidence/05-source.png) và [xác minh phiếu phát sinh](../evidence/05-recheck.png). T13 không kết luận khi còn thiếu. |
 | 24 | Đạt | [Log theo mã T01–T15](../evidence/T01-T15.txt) và [hồi quy](../evidence/audit-tests.txt). |
 | 25 | Đạt | [Báo cáo lỗi trước và sau sửa](TESTS.md). Không còn ca thất bại trong các bộ đã chạy. |
-| 26 | Một phần | [Workflow](../.github/workflows/ci.yml) có các bước chặn khi kiểm thử lỗi. Lệnh tại máy từng [dừng khi lỗi](../evidence/audit-restart-before.txt), đã [chạy lại đạt](../evidence/audit-tests.txt). Chưa có lần chạy GitHub Actions từ checkout sạch. Không push. |
+| 26 | Một phần | [Workflow](../.github/workflows/ci.yml) có các bước chặn khi kiểm thử lỗi. Lệnh tại máy từng [dừng khi lỗi](../evidence/audit-restart-before.txt), đã [chạy lại đạt](../evidence/audit-tests.txt). [Lần chạy đầu](https://github.com/Anhvu1107/PanelCost/actions/runs/52021384721) dừng khi cài Playwright trên Ubuntu 26.04. Máy chạy CI đã chuyển sang Ubuntu 24.04. [Theo dõi kết quả](https://github.com/Anhvu1107/PanelCost/actions/workflows/ci.yml). |
 | 27 | Một phần | [Compose chạy ở máy hiện tại](../evidence/docker-audit.txt), giữ volume qua down/up. [Giải nén ZIP và chạy Chromium với DB mới](../evidence/zip-final.txt) đạt. Chưa có người thứ hai xác nhận cài theo [README](../README.md). |
 | 28 | Chờ xưởng | Chưa có 10 đơn đủ điều kiện và lịch được xác nhận. [Kế hoạch đo theo cặp](PILOT.md). |
 | 29 | Đạt | [Video 90 giây](../evidence/PanelCost-PC001.mp4) và [mẫu CV](CV.md). |
@@ -69,4 +69,4 @@ Mỗi mã dưới đây khớp tên hàm trong [bộ kiểm thử](../backend/te
 
 Dùng được cho demo cục bộ trên Windows và Docker. Bộ dữ liệu mẫu cho một cấu hình panel hai mặt. Đối chiếu hiện xét một giá tôn thực mua, chưa chốt trước và chi phí ngoài tôn giữ nguyên. Chưa đo hiệu quả vận hành. Màn di động được thử bằng Chromium ở kích thước điện thoại.
 
-Bước còn lại là xác nhận quyền dùng dữ liệu và phỏng vấn ba vai trò, tổ chức phép đo theo [kế hoạch](PILOT.md), thử cài độc lập và xác minh GitHub Actions khi được phép. Sheet Kỹ năng có 11 mục tự đánh giá. Dùng [câu hỏi phỏng vấn](DEMO.md), [SQL](quote-history.sql), video và log để tự chạy lại từng phần trước khi đánh dấu.
+Bước còn lại là xác nhận quyền dùng dữ liệu và phỏng vấn ba vai trò, tổ chức phép đo theo [kế hoạch](PILOT.md), thử cài độc lập và xác minh kết quả GitHub Actions sau khi sửa cấu hình. Sheet Kỹ năng có 11 mục tự đánh giá. Dùng [câu hỏi phỏng vấn](DEMO.md), [SQL](quote-history.sql), video và log để tự chạy lại từng phần trước khi đánh dấu.
